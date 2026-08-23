@@ -4,21 +4,28 @@ import { SiteChrome, Services, TechStack, FaqSection } from "@/components/Portfo
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — THERUINS · AI Websites, Mobile Apps & Autonomous Agents" },
+      {
+        title:
+          "Services — THERUINS · AI Websites, Mobile Apps, Automations & AI Ads",
+      },
       {
         name: "description",
         content:
-          "Explore services by THERUINS: Custom Web Apps, Flutter Mobile Apps, AI Agents, Workflow Automations, Growth Infrastructure, and Brand Identity.",
+          "Engineering services by THERUINS: Custom AI Web Apps, Flutter Mobile Apps, Autonomous AI Agents, Workflow Automations, and AI Ad Campaign Systems.",
       },
       {
         name: "keywords",
         content:
-          "AI web development services, Flutter app development, AI agent development, workflow automation services, SaaS engineering, THERUINS services",
+          "AI web development services, Flutter mobile app development, AI agent engineering, workflow automation, AI ads automation, Meta ad creative generation, SaaS engineering, THERUINS services",
       },
-      { property: "og:title", content: "Services — THERUINS" },
+      {
+        property: "og:title",
+        content: "Services — THERUINS · AI Websites, Apps, Automations & Ads",
+      },
       {
         property: "og:description",
-        content: "Products, platforms, and agents. Engineered end-to-end by THERUINS.",
+        content:
+          "AI websites, Flutter mobile apps, autonomous AI agents, workflow automations, and AI ad creative systems engineered by THERUINS.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/services" },

@@ -77,39 +77,55 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "THERUINS — AI Startup Studio · Software Engineering · Automations & Agents" },
+      {
+        title:
+          "THERUINS — AI Startup Studio · Custom AI Websites · Mobile Apps · Automations & AI Ads",
+      },
       {
         name: "description",
         content:
-          "THERUINS builds AI websites, mobile apps, intelligent automations, and autonomous AI agents — complete digital infrastructure for businesses scaling globally.",
+          "THERUINS is an AI startup studio & software engineering group. We build custom AI websites, mobile apps, intelligent automations, autonomous AI agents, and AI ad systems built to scale businesses globally.",
       },
       {
         name: "keywords",
         content:
-          "AI startup studio, software engineering, AI automation, AI agents, Flutter mobile apps, React, Next.js, custom web apps, growth infrastructure, THERUINS",
+          "THERUINS, AI startup studio, AI websites, AI web development, AI mobile apps, Flutter mobile apps, mobile app development cost, local vs offshore app developers, intelligent automations, AI agents, AI ads, Meta ads automation, recruitment ads, ATS screening AI, custom software engineering, growth infrastructure",
       },
       { name: "author", content: "THERUINS" },
       { name: "publisher", content: "THERUINS" },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
+      { name: "googlebot", content: "index, follow, max-snippet:-1, max-image-preview:large" },
+      { name: "bingbot", content: "index, follow, max-snippet:-1, max-image-preview:large" },
+      { name: "geo.region", content: "IN-TN" },
+      { name: "geo.placename", content: "Chennai" },
+      { name: "geo.position", content: "13.0827;80.2707" },
+      { name: "ICBM", content: "13.0827, 80.2707" },
       { name: "theme-color", content: "#0B0D12" },
       { name: "google-site-verification", content: "eVIySESIDtP8QQjRBde9c_lMWFbBI7BP-b61db3iSOU" },
       { property: "og:site_name", content: "THERUINS" },
       { property: "og:locale", content: "en_US" },
-      { property: "og:title", content: "THERUINS — The Birthplace of Tomorrow" },
+      {
+        property: "og:title",
+        content: "THERUINS — AI Startup Studio · Websites · Apps · Automations & Ads",
+      },
       {
         property: "og:description",
         content:
-          "AI websites, mobile apps, intelligent automations, and AI agents — built for businesses that scale globally.",
+          "AI websites, mobile apps, intelligent automations, AI agents, and AI ad systems — built for businesses scaling globally.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@theruins" },
       { name: "twitter:creator", content: "@theruins" },
-      { name: "twitter:title", content: "THERUINS — The Birthplace of Tomorrow" },
+      {
+        name: "twitter:title",
+        content: "THERUINS — AI Startup Studio · Websites · Apps · Automations & Ads",
+      },
       {
         name: "twitter:description",
-        content: "AI startup studio building the digital infrastructure of tomorrow.",
+        content:
+          "AI startup studio building digital infrastructure: custom web platforms, mobile apps, autonomous AI agents, automations, and AI ad creatives.",
       },
     ],
     links: [
@@ -150,24 +166,121 @@ function RootShell({ children }: { children: ReactNode }) {
         "email": "hello@theruins.in",
         "sameAs": ["https://github.com/Senthil-Achievements"],
         "description":
-          "THERUINS is an AI startup studio building AI websites, custom web apps, Flutter mobile apps, intelligent automations, and autonomous AI agents.",
+          "THERUINS is an AI startup studio and software engineering group that builds custom AI websites, mobile apps, intelligent automations, autonomous AI agents, and AI ad systems.",
+        "knowsAbout": [
+          "AI Startup Studio",
+          "AI Web Development",
+          "Custom Web Applications",
+          "Flutter Mobile Apps",
+          "AI Automations",
+          "Autonomous AI Agents",
+          "AI Ads & Creative Campaigns",
+          "Meta & Facebook Recruitment Ads",
+          "Software Engineering",
+        ],
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://theruins.in/#website",
+        "url": "https://theruins.in/",
+        "name": "THERUINS",
+        "description":
+          "AI startup studio and software engineering firm specializing in AI websites, custom web apps, mobile apps, intelligent automations, and AI ad systems.",
+        "publisher": {
+          "@id": "https://theruins.in/#organization",
+        },
       },
       {
         "@type": "ProfessionalService",
         "@id": "https://theruins.in/#service",
-        "name": "THERUINS — Software Engineering & AI Studio",
+        "name": "THERUINS — AI & Software Engineering Studio",
         "url": "https://theruins.in/",
         "priceRange": "$$",
         "email": "hello@theruins.in",
         "areaServed": "Worldwide",
-        "knowsAbout": [
-          "AI Startup Studio",
-          "Software Engineering",
-          "AI Automations",
-          "AI Agents",
-          "Flutter Mobile Apps",
-          "Custom Web Development",
-          "Growth Infrastructure",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "THERUINS Core Engineering Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "AI Websites & Custom Web Platforms",
+                "description":
+                  "Conversion-focused web applications built with React, Next.js, and embedded AI capabilities.",
+              },
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Flutter Mobile App Development",
+                "description":
+                  "Cross-platform iOS and Android mobile apps engineered with single-codebase Flutter technology.",
+              },
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Intelligent Workflow Automations",
+                "description":
+                  "Automated pipelines built on n8n, Make, and Python to streamline business operations.",
+              },
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Autonomous AI Agents",
+                "description":
+                  "24/7 autonomous agents that handle lead qualification, customer inquiries, and system operations.",
+              },
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "AI Ads & Marketing Automation",
+                "description":
+                  "Automated ad copy, high-converting creative generation, and Facebook/Meta recruitment ad campaigns.",
+              },
+            },
+          ],
+        },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://theruins.in/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does THERUINS do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text":
+                "THERUINS is an AI startup studio and software engineering group that builds custom AI websites, mobile apps (Flutter), intelligent automations, autonomous AI agents, and AI ad campaign systems for scaling businesses worldwide.",
+            },
+          },
+          {
+            "@type": "Question",
+            "name": "How does THERUINS build AI websites and mobile apps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text":
+                "THERUINS builds full-stack AI web applications using React, Next.js, and TypeScript, and cross-platform mobile apps using Flutter. Every product incorporates intelligent search, automated workflows, and vector-based AI capabilities.",
+            },
+          },
+          {
+            "@type": "Question",
+            "name": "Can THERUINS automate business operations and AI ads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text":
+                "Yes. THERUINS engineers automated n8n and Make pipelines for operations, autonomous 24/7 AI agents, and automated AI ad creative generation for Meta, Facebook, and Google recruitment/marketing campaigns.",
+            },
+          },
         ],
       },
     ],

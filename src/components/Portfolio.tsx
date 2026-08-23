@@ -84,18 +84,20 @@ const GITHUB_URL = "https://github.com/Senthil-Achievements";
 
 const MARQUEE_WORDS = [
   "AI Startup Studio",
+  "AI Websites",
+  "Flutter Mobile Apps",
+  "Intelligent Automations",
+  "AI Ads & Campaigns",
+  "Autonomous AI Agents",
   "Software Engineering",
-  "AI Automation",
   "Growth Infrastructure",
-  "Global Delivery",
-  "Product Design",
 ];
 
 const SERVICES = [
   {
     icon: Globe,
     title: "AI Websites",
-    desc: "Conversion-focused sites with intelligent content, search, and lead capture built in.",
+    desc: "Conversion-focused web applications with intelligent content, vector search, and automated lead capture.",
   },
   {
     icon: Code2,
@@ -105,32 +107,32 @@ const SERVICES = [
   {
     icon: Smartphone,
     title: "Flutter Mobile Apps",
-    desc: "Cross-platform mobile products with a single codebase and native-grade UX.",
+    desc: "Cross-platform iOS and Android mobile apps built with a single codebase and native performance.",
   },
   {
     icon: Bot,
-    title: "AI Agents",
-    desc: "Autonomous agents that book, respond, qualify, and operate 24/7 across your channels.",
+    title: "Autonomous AI Agents",
+    desc: "24/7 intelligent agents that qualify leads, answer candidate queries, and execute multi-step workflows.",
   },
   {
     icon: Workflow,
-    title: "Workflow Automation",
-    desc: "n8n and Make pipelines that remove repetitive work from every corner of the business.",
+    title: "Intelligent Automations",
+    desc: "n8n, Make, and Python pipelines that remove repetitive operational busywork across your business.",
+  },
+  {
+    icon: Sparkle,
+    title: "AI Ads & Campaign Systems",
+    desc: "Automated ad creative generation, high-converting copy, and Meta/Facebook recruitment & marketing ad campaigns.",
   },
   {
     icon: Boxes,
     title: "Business Systems",
-    desc: "CRM, dashboards, admin panels, and internal tools — designed around how you actually work.",
-  },
-  {
-    icon: Sparkle,
-    title: "AI Marketing Assets",
-    desc: "On-brand creative, content, and campaign systems powered by modern generative models.",
+    desc: "Custom CRM, admin dashboards, and internal tools designed around your exact operational workflows.",
   },
   {
     icon: Palette,
-    title: "Brand Identity",
-    desc: "Logo, visual system, and brand guidelines built to look premium across every surface.",
+    title: "Brand & Digital Identity",
+    desc: "Logos, visual systems, and brand guidelines built to stand out across web, mobile, and ad channels.",
   },
 ];
 
@@ -334,8 +336,8 @@ const OUTCOMES = [
   },
   {
     icon: TrendingUp,
-    title: "Generate more qualified leads",
-    desc: "AI-powered funnels, sites, and agents that convert while you sleep.",
+    title: "Generate more qualified leads & candidates",
+    desc: "AI-powered funnels, mobile apps, sites, and AI ad campaigns that convert.",
   },
   {
     icon: LineChart,
@@ -394,28 +396,28 @@ const TESTIMONIALS = [
 
 const FAQ = [
   {
+    q: "What core services does THERUINS provide?",
+    a: "THERUINS specializes in 5 core pillars: (1) Custom AI Web Applications & Websites, (2) Cross-Platform Flutter Mobile Apps, (3) Intelligent Workflow Automations (n8n/Make/Python), (4) Autonomous 24/7 AI Agents, and (5) AI Ad Creatives & Automated Marketing/Recruitment Ad Campaigns.",
+  },
+  {
+    q: "How does THERUINS build AI websites and mobile apps?",
+    a: "We build custom web platforms using React, Next.js, and TypeScript, and cross-platform mobile apps using Flutter for iOS and Android. Every app is built with custom AI features, vector search, clean UI/UX, and zero template bloat.",
+  },
+  {
+    q: "Can THERUINS create automated AI Ads for recruitment and marketing?",
+    a: "Yes. THERUINS designs automated AI ad systems, Meta/Facebook ad campaign creatives, automated ad copywriting, and high-converting candidate intake funnels that outperform traditional job boards.",
+  },
+  {
     q: "Who does THERUINS work with?",
-    a: "Founders, growing companies, and enterprise teams across the United States, Canada, United Kingdom, Australia, Europe, UAE, and Singapore. We're remote-first and operate across time zones.",
+    a: "Founders, scaling companies, and enterprise teams across the US, UK, Canada, Australia, Europe, UAE, and Singapore. We operate remote-first across time zones.",
   },
   {
-    q: "How long does a project take?",
-    a: "MVPs typically ship in 4–8 weeks. Full platforms and multi-surface systems run 8–16 weeks depending on scope. Automations often go live within days.",
+    q: "How long does a project take to ship?",
+    a: "MVPs typically ship in 4–8 weeks. Full platforms and multi-surface web/mobile apps run 8–16 weeks. Automations and AI ad pipelines often go live within days.",
   },
   {
-    q: "What technologies do you use?",
-    a: "React, Next.js, Flutter, TypeScript, Node.js, Python, Supabase, PostgreSQL, Firebase, n8n, Make, and modern AI providers (OpenAI, Anthropic). We pick the stack that fits the problem — not the trend.",
-  },
-  {
-    q: "Do you offer ongoing support?",
-    a: "Yes. Every launch includes monitoring, a runbook, and a support agreement. Most clients continue with us for iteration, scaling, and new features after launch.",
-  },
-  {
-    q: "How does pricing work?",
-    a: "Fixed-scope pricing for defined projects and monthly retainers for continuous product work. We share a detailed proposal after the discovery call — no surprises.",
-  },
-  {
-    q: "How do we get started?",
-    a: "Book a discovery call. We'll spend 30 minutes understanding your business, the outcome you want, and whether we're the right fit. If we are, you'll get a proposal within a week.",
+    q: "How do we get started with THERUINS?",
+    a: "Book a strategy call or send an email to hello@theruins.in. We spend 30 minutes understanding your business goals and deliver a clear proposal within days.",
   },
 ];
 

@@ -4,31 +4,40 @@ import Portfolio from "@/components/Portfolio";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "THERUINS — AI Startup Studio · Software Engineering · Automations & Agents" },
+      {
+        title:
+          "THERUINS — AI Startup Studio · AI Websites, Mobile Apps, Automations & AI Ads",
+      },
       {
         name: "description",
         content:
-          "THERUINS builds AI websites, custom web apps, mobile apps, intelligent automations, and autonomous AI agents — digital infrastructure built to scale globally.",
+          "THERUINS builds custom AI websites, mobile apps, intelligent automations, autonomous AI agents, and AI ad creative systems — engineered to scale businesses globally.",
       },
       {
         name: "keywords",
         content:
-          "AI startup studio, AI web development, AI agents, software engineering, Flutter mobile apps, custom web development, AI automation, THERUINS",
+          "THERUINS, AI startup studio, AI websites, AI web development, AI mobile apps, Flutter mobile apps, intelligent automations, AI agents, AI ads, Meta recruitment ads, automated ad campaigns, software engineering studio",
       },
-      { property: "og:title", content: "THERUINS — The Birthplace of Tomorrow" },
+      {
+        property: "og:title",
+        content: "THERUINS — AI Startup Studio · Websites · Mobile Apps · Automations & AI Ads",
+      },
       {
         property: "og:description",
         content:
-          "AI websites, mobile apps, automations, and agents — built for businesses that scale globally.",
+          "Custom AI websites, Flutter mobile apps, intelligent automations, autonomous AI agents, and AI ad creative engines built to scale.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "THERUINS — The Birthplace of Tomorrow" },
+      {
+        name: "twitter:title",
+        content: "THERUINS — AI Startup Studio · Websites · Mobile Apps · Automations & AI Ads",
+      },
       {
         name: "twitter:description",
         content:
-          "AI websites, mobile apps, automations, and agents — built for businesses that scale globally.",
+          "Custom AI websites, Flutter mobile apps, intelligent automations, autonomous AI agents, and AI ad creative engines built to scale.",
       },
     ],
     links: [{ rel: "canonical", href: "https://theruins.in/" }],

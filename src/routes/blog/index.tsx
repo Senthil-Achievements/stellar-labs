@@ -37,7 +37,16 @@ function BlogHubPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
   const [query, setQuery] = useState<string>("");
 
-  const categories = ["All", "AI & Automation", "Hiring Tech & SaaS", "AI Engineering", "Small Business & Growth"];
+  const categories = [
+    "All",
+    "Mobile App Development",
+    "Web Development",
+    "AI & Automation",
+    "AI Ads & Growth",
+    "Hiring Tech & SaaS",
+    "AI Engineering",
+    "Small Business & Growth",
+  ];
 
   const filteredPosts = BLOG_POSTS.filter((post) => {
     const matchesCategory = selectedCategory === "All" || post.category === selectedCategory;

@@ -2,5 +2,17 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://theruins.in/sitemap.xml
-Sitemap: https://stellar-labs.vercel.app/sitemap.xml
+
