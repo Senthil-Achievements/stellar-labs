@@ -6,17 +6,17 @@ export const Route = createFileRoute("/")({
     meta: [
       {
         title:
-          "THERUINS — AI Startup Studio · AI Websites, Mobile Apps, Automations & AI Ads",
+          "THERUINS (The Ruins) — AI Startup Studio · AI Websites, Mobile Apps, Automations & AI Ads",
       },
       {
         name: "description",
         content:
-          "THERUINS builds custom AI websites, mobile apps, intelligent automations, autonomous AI agents, and AI ad creative systems — engineered to scale businesses globally.",
+          "THERUINS (The Ruins) is an AI startup studio. We build custom AI websites, mobile apps, intelligent automations, autonomous AI agents, and AI ad systems.",
       },
       {
         name: "keywords",
         content:
-          "THERUINS, AI startup studio, AI websites, AI web development, AI mobile apps, Flutter mobile apps, intelligent automations, AI agents, AI ads, Meta recruitment ads, automated ad campaigns, software engineering studio",
+          "THERUINS, The Ruins, The Ruins AI, The Ruins AI Apps, The Ruins Studio, theruins.in, AI startup studio, AI websites, AI web development, AI mobile apps, Flutter mobile apps, intelligent automations, AI agents, AI ads, Meta recruitment ads, automated ad campaigns, software engineering studio",
       },
       {
         property: "og:title",

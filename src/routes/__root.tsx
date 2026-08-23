@@ -89,7 +89,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "keywords",
         content:
-          "THERUINS, AI startup studio, AI websites, AI web development, AI mobile apps, Flutter mobile apps, mobile app development cost, local vs offshore app developers, intelligent automations, AI agents, AI ads, Meta ads automation, recruitment ads, ATS screening AI, custom software engineering, growth infrastructure",
+          "THERUINS, The Ruins, The Ruins AI, The Ruins AI Apps, The Ruins Studio, theruins.in, AI startup studio, AI websites, AI web development, AI mobile apps, Flutter mobile apps, mobile app development cost, local vs offshore app developers, intelligent automations, AI agents, AI ads, Meta ads automation, recruitment ads, ATS screening AI, custom software engineering, growth infrastructure",
       },
       { name: "author", content: "THERUINS" },
       { name: "publisher", content: "THERUINS" },
@@ -102,16 +102,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "ICBM", content: "13.0827, 80.2707" },
       { name: "theme-color", content: "#0B0D12" },
       { name: "google-site-verification", content: "eVIySESIDtP8QQjRBde9c_lMWFbBI7BP-b61db3iSOU" },
-      { property: "og:site_name", content: "THERUINS" },
+      { property: "og:site_name", content: "THERUINS — The Ruins AI Studio" },
       { property: "og:locale", content: "en_US" },
       {
         property: "og:title",
-        content: "THERUINS — AI Startup Studio · Websites · Apps · Automations & Ads",
+        content: "THERUINS (The Ruins) — AI Startup Studio · Websites · Apps · Automations & Ads",
       },
       {
         property: "og:description",
         content:
-          "AI websites, mobile apps, intelligent automations, AI agents, and AI ad systems — built for businesses scaling globally.",
+          "The Ruins (THERUINS) builds custom AI websites, mobile apps, intelligent automations, autonomous AI agents, and AI ad systems.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/" },
@@ -120,12 +120,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:creator", content: "@theruins" },
       {
         name: "twitter:title",
-        content: "THERUINS — AI Startup Studio · Websites · Apps · Automations & Ads",
+        content: "THERUINS (The Ruins) — AI Startup Studio · Websites · Apps · Automations & Ads",
       },
       {
         name: "twitter:description",
         content:
-          "AI startup studio building digital infrastructure: custom web platforms, mobile apps, autonomous AI agents, automations, and AI ad creatives.",
+          "The Ruins AI startup studio building digital infrastructure: custom web platforms, mobile apps, autonomous AI agents, automations, and AI ad creatives.",
       },
     ],
     links: [
@@ -161,6 +161,14 @@ function RootShell({ children }: { children: ReactNode }) {
         "@id": "https://theruins.in/#organization",
         "name": "THERUINS",
         "legalName": "THERUINS AI Startup Studio",
+        "alternateName": [
+          "The Ruins",
+          "The Ruins AI",
+          "The Ruins Studio",
+          "The Ruins AI Apps",
+          "THERUINS AI",
+          "theruins.in"
+        ],
         "url": "https://theruins.in/",
         "logo": "https://theruins.in/favicon.ico",
         "email": "hello@theruins.in",
