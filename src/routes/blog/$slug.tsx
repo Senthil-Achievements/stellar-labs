@@ -219,10 +219,19 @@ function BlogPostDetailPage() {
             <p className="mt-2 text-xs sm:text-sm text-[var(--text-secondary)]">
               THERUINS builds custom AI agents, web applications, and workflow pipelines.
             </p>
-            <div className="mt-6 flex justify-center">
-              <MagneticButton href="mailto:hello@theruins.in" primary>
-                Get Started with THERUINS
-              </MagneticButton>
+            <div className="mt-6 flex flex-wrap justify-center gap-3">
+              <RouterLink
+                to="/services"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#F5C76A] px-5 py-3 text-xs font-semibold text-black transition-all hover:bg-[#e0b255] hover:scale-105"
+              >
+                Explore AI Services & Pricing
+              </RouterLink>
+              <RouterLink
+                to="/contact"
+                className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.05)] px-5 py-3 text-xs font-semibold text-white transition-all hover:bg-[rgba(255,255,255,0.1)]"
+              >
+                Contact Engineering Team
+              </RouterLink>
             </div>
           </div>
         </div>
