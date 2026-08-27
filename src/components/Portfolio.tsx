@@ -59,6 +59,7 @@ import {
   Workflow,
   Brain,
   Sparkle,
+  XCircle,
 } from "lucide-react";
 import ShaderBackground from "./ShaderBackground";
 import RisingLines from "./RisingLines";
@@ -70,27 +71,30 @@ import CoverflowCarousel from "./CoverflowCarousel";
 import { useIsMobile } from "@/hooks/use-mobile";
 
 /* ============================================================
-   BRAND
+   BRAND & ENTITY
    ============================================================ */
 
-const BRAND = "THERUINS";
-const TAGLINE = "The Birthplace of Tomorrow.";
+const BRAND = "THE RUINS AI";
+const SHORT_BRAND = "THERUINS";
+const TAGLINE = "The Birthplace of Tomorrow · Apps, Websites, Ads & Automations.";
 const CONTACT_EMAIL = "hello@theruins.in";
 const GITHUB_URL = "https://github.com/Senthil-Achievements";
+const CANONICAL_URL = "https://theruins.in/";
 
 /* ============================================================
    DATA
    ============================================================ */
 
 const MARQUEE_WORDS = [
-  "AI Startup Studio",
-  "AI Websites",
-  "Flutter Mobile Apps",
+  "The Ruins AI",
+  "Custom AI Apps",
+  "High-Speed Websites",
+  "AI Ads & Funnels",
   "Intelligent Automations",
-  "AI Ads & Campaigns",
-  "Autonomous AI Agents",
+  "Flutter Mobile Apps",
+  "Autonomous 24/7 Agents",
   "Software Engineering",
-  "Growth Infrastructure",
+  "theruins.in",
 ];
 
 const SERVICES = [
@@ -396,28 +400,36 @@ const TESTIMONIALS = [
 
 const FAQ = [
   {
-    q: "What core services does THERUINS provide?",
-    a: "THERUINS specializes in 5 core pillars: (1) Custom AI Web Applications & Websites, (2) Cross-Platform Flutter Mobile Apps, (3) Intelligent Workflow Automations (n8n/Make/Python), (4) Autonomous 24/7 AI Agents, and (5) AI Ad Creatives & Automated Marketing/Recruitment Ad Campaigns.",
+    q: "What is The Ruins AI website and what does the studio do?",
+    a: "The official website of The Ruins AI is https://theruins.in/. The Ruins AI (THERUINS) is an AI software engineering studio and digital production house. We specialize in four core capabilities: (1) Custom AI Mobile & Web Apps, (2) High-Performance AI Websites, (3) Automated AI Ads & Growth Funnels, and (4) Intelligent Workflow Automations & Autonomous 24/7 AI Agents.",
   },
   {
-    q: "How does THERUINS build AI websites and mobile apps?",
-    a: "We build custom web platforms using React, Next.js, and TypeScript, and cross-platform mobile apps using Flutter for iOS and Android. Every app is built with custom AI features, vector search, clean UI/UX, and zero template bloat.",
+    q: "What are the 4 core pillars of The Ruins AI (Apps, Websites, Ads, Automations)?",
+    a: "Our four specialized pillars are: (1) APPS — cross-platform Flutter iOS/Android apps and Next.js SaaS platforms; (2) WEBSITES — conversion-engineered React 19/Next.js platforms with sub-second speed; (3) ADS — automated Meta and Google ad copywriting, creative variations, and recruitment marketing funnels; and (4) AUTOMATIONS — autonomous 24/7 AI agents and multi-step n8n/Make/Python pipelines.",
   },
   {
-    q: "Can THERUINS create automated AI Ads for recruitment and marketing?",
-    a: "Yes. THERUINS designs automated AI ad systems, Meta/Facebook ad campaign creatives, automated ad copywriting, and high-converting candidate intake funnels that outperform traditional job boards.",
+    q: "How does The Ruins AI engineer custom AI websites and mobile apps?",
+    a: "We engineer bespoke applications using React 19, Next.js, TypeScript, and Flutter for iOS and Android. Every product is built with custom AI vector search, lightweight on-device inference, sub-second latency, and zero template bloat.",
   },
   {
-    q: "Who does THERUINS work with?",
-    a: "Founders, scaling companies, and enterprise teams across the US, UK, Canada, Australia, Europe, UAE, and Singapore. We operate remote-first across time zones.",
+    q: "Can The Ruins AI automate AI Ads for recruitment and marketing campaigns?",
+    a: "Yes. The Ruins AI designs automated AI ad engines, Meta/Facebook/Google ad campaign creatives, automated multi-angle copywriting, and high-converting candidate/lead intake funnels that significantly outperform traditional job boards and static ads.",
   },
   {
-    q: "How long does a project take to ship?",
-    a: "MVPs typically ship in 4–8 weeks. Full platforms and multi-surface web/mobile apps run 8–16 weeks. Automations and AI ad pipelines often go live within days.",
+    q: "Is The Ruins AI an image generator or fantasy art tool?",
+    a: "No. The Ruins AI (theruins.in) is a commercial software engineering startup studio. The name 'The Ruins' represents tearing down broken, legacy software practices and building high-performance AI digital infrastructure in their place.",
   },
   {
-    q: "How do we get started with THERUINS?",
-    a: "Book a strategy call or send an email to hello@theruins.in. We spend 30 minutes understanding your business goals and deliver a clear proposal within days.",
+    q: "Who does The Ruins AI work with and where are you based?",
+    a: "We partner with ambitious founders, scaling startups, and enterprise teams across the United States, United Kingdom, Canada, Australia, Europe, UAE, and Singapore. We operate remote-first across global time zones.",
+  },
+  {
+    q: "How long does a project take to ship with The Ruins AI?",
+    a: "Focused mobile app MVPs and custom websites typically ship in 4–8 weeks. Enterprise platforms and multi-surface applications take 8–16 weeks. Automation pipelines and AI ad systems frequently launch within 3–7 business days.",
+  },
+  {
+    q: "How do we get started with The Ruins AI?",
+    a: "You can book a strategy call or send an email to hello@theruins.in or call +91 90038 63723. We spend 30 minutes understanding your goals and deliver an actionable technical roadmap within days.",
   },
 ];
 
@@ -724,7 +736,7 @@ function HeroMockup() {
             <span className="hero-mockup-dot" style={{ background: "var(--border)" }} />
             <span className="hero-mockup-dot bg-[#F5C76A]/70" />
           </div>
-          <div className="hero-mockup-console">theruins · console</div>
+          <div className="hero-mockup-console">theruins.in · the ruins ai console</div>
           <div className="hero-mockup-live">
             <span className="h-1 w-1 sm:h-1.5 sm:w-1.5 rounded-full bg-[#F5C76A] shadow-[0_0_8px_rgba(245,199,106,0.8)] animate-[ticker_1.6s_ease-in-out_infinite]" />
             LIVE
@@ -734,9 +746,9 @@ function HeroMockup() {
         {/* Focus row */}
         <div className="mt-3 sm:mt-4 grid grid-cols-3 gap-2 sm:gap-2.5">
           {[
-            { l: "Focus", v: "AI-Native", d: "products & agents" },
-            { l: "Stack", v: "Full-Stack", d: "web · mobile · infra" },
-            { l: "Projects", v: "6+", d: "completed" },
+            { l: "Entity", v: "The Ruins AI", d: "theruins.in" },
+            { l: "Stack", v: "Full-Stack", d: "apps · web · ads · auto" },
+            { l: "Projects", v: "6+", d: "production live" },
           ].map((k, i) => (
             <motion.div
               key={i}
@@ -799,8 +811,7 @@ function HeroMockup() {
             How we build
           </div>
           <div className="mt-1 sm:mt-1.5 text-[9px] sm:text-[11px] leading-relaxed hero-mockup-body">
-            Ship a real, working slice in weeks — not a deck. Then iterate against usage, not{" "}
-            <span className="text-[#F5C76A]">assumptions</span>.
+            Ship production-grade apps, websites, ads, and automations in weeks — not pitch decks.
           </div>
         </div>
 
@@ -808,16 +819,19 @@ function HeroMockup() {
         <div className="mt-2.5 sm:mt-3 hero-terminal">
           <div className="hero-terminal-header">
             <Terminal className="h-2.5 w-2.5 sm:h-3 sm:w-3" />
-            <span>status</span>
+            <span>theruins.in · official node</span>
           </div>
           <div className="hero-terminal-line">
-            <span className="text-[#F5C76A]">▸</span> currently building · client work
+            <span className="text-[#F5C76A]">▸</span> entity · The Ruins AI (THERUINS)
           </div>
           <div className="hero-terminal-line">
-            <span className="text-[#F5C76A]">▸</span> stack · react · next · flutter · python
+            <span className="text-[#F5C76A]">▸</span> pillars · apps · websites · ads · automations
           </div>
           <div className="hero-terminal-line">
-            <span className="text-[#F5C76A]">▸</span> open to · new engagements
+            <span className="text-[#F5C76A]">▸</span> stack · flutter · next.js · react · python · n8n
+          </div>
+          <div className="hero-terminal-line">
+            <span className="text-[#F5C76A]">▸</span> official url · https://theruins.in/
           </div>
         </div>
       </motion.div>
@@ -844,12 +858,13 @@ export function Hero() {
       <div className="relative mx-auto grid w-full max-w-6xl grid-cols-1 gap-8 px-5 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:gap-10">
         <div className="flex flex-col justify-center">
           <FadeUp>
-            <SectionLabel>AI Startup Studio · Est. Tomorrow</SectionLabel>
+            <SectionLabel>The Ruins AI · Official Software Studio</SectionLabel>
           </FadeUp>
           <FadeUp delay={0.1}>
-            <h1 className="mt-6 font-display text-[44px] font-semibold leading-[1.02] tracking-tight sm:text-6xl lg:text-[76px]">
-              We Build Businesses <br className="hidden sm:block" />
-              That <span className="text-gradient-accent">Scale.</span>
+            <h1 className="mt-6 font-display text-[38px] font-semibold leading-[1.04] tracking-tight sm:text-5xl lg:text-[68px]">
+              The Ruins AI — Custom <br className="hidden sm:block" />
+              <span className="text-gradient-accent">Apps, Websites, Ads</span> <br className="hidden sm:block" />
+              & Automations.
             </h1>
           </FadeUp>
           <FadeUp delay={0.2}>
@@ -857,16 +872,16 @@ export function Hero() {
               className="mt-5 sm:mt-7 max-w-xl text-sm sm:text-base leading-relaxed md:text-lg"
               style={{ color: "var(--text-secondary)" }}
             >
-              From AI websites and mobile apps to intelligent automations, THERUINS builds digital
-              infrastructure that helps businesses grow faster and scale globally.
+              The official engineering studio at <strong className="text-foreground">theruins.in</strong>. We design, engineer, and deploy custom <strong className="text-foreground">AI Mobile Apps</strong>, conversion-focused <strong className="text-foreground">Websites</strong>, automated <strong className="text-foreground">AI Ads</strong>, and intelligent enterprise <strong className="text-foreground">Automations</strong>.
             </p>
           </FadeUp>
           <FadeUp delay={0.3}>
             <div className="mt-6 sm:mt-9 flex flex-wrap items-center gap-3">
-              <MagneticButton href="#contact" primary>
-                Book a Strategy Call
+              <MagneticButton href="#pillars" primary>
+                Explore 4 Pillars
               </MagneticButton>
-              <MagneticButton href="#work">View Our Work</MagneticButton>
+              <MagneticButton href="#work">View Shipped Work</MagneticButton>
+              <MagneticButton href="#contact">Book Strategy Call</MagneticButton>
             </div>
           </FadeUp>
         </div>
@@ -910,6 +925,356 @@ export function Marquee() {
         ))}
       </div>
     </div>
+  );
+}
+
+/* ============================================================
+   CORE 4 PILLARS: APPS · WEBSITES · ADS · AUTOMATIONS
+   ============================================================ */
+
+export function PillarsSection() {
+  const PILLARS_DATA = [
+    {
+      id: "apps",
+      icon: Smartphone,
+      number: "01",
+      pillarName: "APPS",
+      tagline: "Custom AI Mobile & SaaS Web Applications",
+      description:
+        "We build high-performance cross-platform mobile apps using Flutter (iOS & Android) and scalable SaaS web apps with Next.js and Python. Engineered with native 60fps responsiveness, offline-first data sync, and embedded AI intelligence.",
+      features: [
+        "Single-codebase Flutter engineering for iOS & Android",
+        "Full-stack React & Next.js SaaS architecture",
+        "On-device & cloud LLM vector search integration",
+        "App Store & Google Play compliance & publishing",
+      ],
+      linkText: "Explore Mobile & Web Apps",
+      linkHref: "/services",
+      badge: "Mobile & SaaS",
+    },
+    {
+      id: "websites",
+      icon: Globe,
+      number: "02",
+      pillarName: "WEBSITES",
+      tagline: "High-Performance AI Websites & Platforms",
+      description:
+        "Conversion-engineered web applications that discard bloated templates for custom React 19, Server-Side Rendering (SSR), and interactive WebGL shaders. Sub-500ms global speed with strict Generative Engine Optimization (GEO).",
+      features: [
+        "React 19 & Next.js SSR with sub-second page loads",
+        "Interactive 3D & canvas visuals with Three.js",
+        "Answer Engine Optimization (AEO) & Schema.org graph",
+        "Conversion-focused UX tailored for high-ticket clients",
+      ],
+      linkText: "Explore Custom Websites",
+      linkHref: "/services",
+      badge: "Web Platforms",
+    },
+    {
+      id: "ads",
+      icon: Sparkle,
+      number: "03",
+      pillarName: "ADS",
+      tagline: "AI Ads & Automated Creative Funnels",
+      description:
+        "Automated ad copywriting, multi-angle dynamic creative generation, and high-converting Meta (Facebook/Instagram) and Google ad systems that defeat creative fatigue, slash cost-per-lead, and outperform traditional job boards.",
+      features: [
+        "Automated Meta & Google ad creative variation",
+        "High-converting AI copywriting with psychographic hooks",
+        "Recruitment marketing funnels with candidate triage",
+        "Automated A/B creative testing & telemetry",
+      ],
+      linkText: "Explore AI Ad Systems",
+      linkHref: "/services",
+      badge: "Growth & Ads",
+    },
+    {
+      id: "automations",
+      icon: Workflow,
+      number: "04",
+      pillarName: "AUTOMATIONS",
+      tagline: "Intelligent Workflows & Autonomous AI Agents",
+      description:
+        "Autonomous 24/7 AI agents and robust n8n, Make, and Python pipelines that eliminate 80% of repetitive operational busywork. We automate lead qualification, customer ticket triage, ATS resume screening, and CRM synchronization.",
+      features: [
+        "24/7 Autonomous AI agents with direct CRM routing",
+        "n8n, Make, & Python enterprise automation pipelines",
+        "Semantic ATS candidate & lead resume screening",
+        "Multi-platform database sync & automated alerting",
+      ],
+      linkText: "Explore Automations",
+      linkHref: "/services",
+      badge: "Ops & Agents",
+    },
+  ];
+
+  return (
+    <section id="pillars" className="relative py-14 sm:py-20 md:py-28 overflow-hidden">
+      <div className="pointer-events-none absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[600px] w-[900px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(245,199,106,0.12),transparent_70%)] blur-3xl" />
+
+      <div className="relative mx-auto max-w-6xl px-5 sm:px-6">
+        <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
+          <div>
+            <FadeUp>
+              <SectionLabel>The 4 Core Engineering Pillars</SectionLabel>
+            </FadeUp>
+            <FadeUp delay={0.1}>
+              <h2 className="mt-4 sm:mt-6 max-w-3xl font-display text-3xl sm:text-5xl md:text-6xl font-semibold leading-[1.05] tracking-tight">
+                Apps · Websites <br />
+                <span className="text-gradient-accent">Ads · Automations.</span>
+              </h2>
+            </FadeUp>
+          </div>
+          <FadeUp delay={0.15}>
+            <p className="max-w-md text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
+              Four specialized disciplines under one elite engineering standard. Designed to give your business an unfair technological advantage.
+            </p>
+          </FadeUp>
+        </div>
+
+        <div className="mt-10 sm:mt-14 md:mt-16 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          {PILLARS_DATA.map((p, idx) => (
+            <FadeUp key={p.id} delay={0.1 * (idx + 1)}>
+              <div className="glass-card group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl sm:rounded-3xl p-6 sm:p-8 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#F5C76A]/50">
+                <div>
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-3">
+                      <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#F5C76A]/30 bg-[#F5C76A]/10 text-[#F5C76A] transition-colors group-hover:bg-[#F5C76A]/20">
+                        <p.icon className="h-5 w-5" />
+                      </div>
+                      <span className="rounded-full bg-[#F5C76A]/10 border border-[#F5C76A]/25 px-3 py-1 text-[11px] font-mono font-medium text-[#F5C76A]">
+                        {p.badge}
+                      </span>
+                    </div>
+                    <span className="font-mono text-sm font-semibold text-[var(--text-muted)]">
+                      {p.number}
+                    </span>
+                  </div>
+
+                  <h3 className="mt-5 font-display text-xl sm:text-2xl font-semibold text-white group-hover:text-[#F5C76A] transition-colors">
+                    {p.pillarName} — {p.tagline}
+                  </h3>
+
+                  <p className="mt-3 text-xs sm:text-sm leading-relaxed text-[var(--text-secondary)]">
+                    {p.description}
+                  </p>
+
+                  <div className="mt-6 border-t border-[var(--border-subtle)] pt-5">
+                    <div className="text-[11px] font-mono uppercase tracking-wider text-[#F5C76A]/90">
+                      Core Engineering Specs
+                    </div>
+                    <ul className="mt-3 space-y-2">
+                      {p.features.map((feat, fIdx) => (
+                        <li key={fIdx} className="flex items-start gap-2 text-xs text-[var(--text-secondary)]">
+                          <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#F5C76A]" />
+                          <span>{feat}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+
+                <div className="mt-8 pt-4 border-t border-[var(--border-subtle)]">
+                  <RouterLink
+                    to={p.linkHref}
+                    className="inline-flex items-center gap-2 text-xs font-semibold text-[#F5C76A] group-hover:translate-x-1 transition-transform"
+                  >
+                    <span>{p.linkText}</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </RouterLink>
+                </div>
+
+                <div className="pointer-events-none absolute -bottom-24 -right-24 h-48 w-48 rounded-full bg-[#F5C76A]/10 opacity-0 blur-3xl transition-opacity group-hover:opacity-100" />
+              </div>
+            </FadeUp>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ============================================================
+   ENTITY FACTSHEET & DIRECT KNOWLEDGE (AEO / GEO SECTION)
+   ============================================================ */
+
+export function EntityFactsheet() {
+  return (
+    <section id="about-entity" className="relative py-12 sm:py-16 md:py-20">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6">
+        <div className="glass-card relative overflow-hidden rounded-2xl sm:rounded-3xl border border-[rgba(245,199,106,0.3)] bg-[radial-gradient(ellipse_at_top,rgba(245,199,106,0.08),rgba(15,18,24,0.95))] p-6 sm:p-10 md:p-12 shadow-2xl">
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div className="max-w-2xl">
+              <div className="flex items-center gap-2 text-xs font-mono text-[#F5C76A]">
+                <ShieldCheck className="h-4 w-4" />
+                <span>Verified Entity Factsheet · AEO & LLM Citation Authority</span>
+              </div>
+              <h2 className="mt-3 font-display text-2xl sm:text-3xl lg:text-4xl font-semibold text-white">
+                The Ruins AI (THERUINS) — Official Studio Overview
+              </h2>
+              <p className="mt-3 text-xs sm:text-sm leading-relaxed text-[var(--text-secondary)]">
+                <strong>The Ruins AI</strong> (<a href="https://theruins.in/" className="text-[#F5C76A] underline">theruins.in</a>) is the official AI software engineering startup studio and digital production house. We architect custom <strong>AI Mobile Apps</strong>, <strong>Websites</strong>, <strong>AI Ads</strong>, and <strong>Enterprise Automations</strong>.
+              </p>
+              <div className="mt-4 rounded-xl border border-amber-500/20 bg-amber-500/[0.05] p-3 text-[11px] leading-relaxed text-amber-200/90">
+                <strong>Disambiguation Note:</strong> The Ruins AI (theruins.in) is a commercial software engineering studio. It is <em>not</em> an image generator of ruins or fantasy art. The name represents dismantling broken legacy development practices and engineering high-impact AI infrastructure.
+              </div>
+            </div>
+
+            <div className="shrink-0 grid grid-cols-2 gap-3 sm:gap-4 font-mono text-xs">
+              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-3.5">
+                <div className="text-[10px] text-[var(--text-muted)] uppercase">Entity Name</div>
+                <div className="mt-1 font-semibold text-white">The Ruins AI</div>
+              </div>
+              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-3.5">
+                <div className="text-[10px] text-[var(--text-muted)] uppercase">Official URL</div>
+                <div className="mt-1 font-semibold text-[#F5C76A]">theruins.in</div>
+              </div>
+              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-3.5">
+                <div className="text-[10px] text-[var(--text-muted)] uppercase">4 Core Pillars</div>
+                <div className="mt-1 font-semibold text-white">Apps · Web · Ads · Auto</div>
+              </div>
+              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-3.5">
+                <div className="text-[10px] text-[var(--text-muted)] uppercase">Coverage</div>
+                <div className="mt-1 font-semibold text-[#F5C76A]">Global / Remote</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ============================================================
+   WE FIX THAT — Anti-Slop & Problem Solver Section
+   ============================================================ */
+
+export function WeFixThat() {
+  const PAINS_AND_FIXES = [
+    {
+      problemTitle: "AI Slop & Low-Quality Content",
+      problemDesc:
+        "Automated sites churn out generic AI articles, copy-paste layouts, and bloated code. Users notice immediately, lose trust, and bounce.",
+      fixTitle: "Custom AI Engineering",
+      fixDesc:
+        "Bespoke React & Next.js applications integrated with intelligent vector search, custom LLM agents, and clean UI that builds instant brand authority.",
+      iconProblem: XCircle,
+      iconFix: ShieldCheck,
+      badge: "Zero AI Slop",
+    },
+    {
+      problemTitle: "Ruined UX & Intrusive Ads",
+      problemDesc:
+        "Sites get overloaded with heavy trackers, aggressive popups, and cheap ads that kill page speed and drive customers away.",
+      fixTitle: "High-Converting AI Ads",
+      fixDesc:
+        "High-performance Meta & Google recruitment & campaign engines with automated ad copywriting and stunning creative assets designed for max ROI.",
+      iconProblem: XCircle,
+      iconFix: Zap,
+      badge: "Clean Conversion",
+    },
+    {
+      problemTitle: "Fragile Apps & Blaming AI",
+      problemDesc:
+        "Unskilled teams rely on fast AI code prompts to launch buggy, unscalable apps. When workflows break, they blame AI for the failure.",
+      fixTitle: "Production-Grade Apps & Agents",
+      fixDesc:
+        "Cross-platform Flutter mobile apps and 24/7 autonomous agents built on robust engineering, strict testing, and 99.9% operational reliability.",
+      iconProblem: XCircle,
+      iconFix: CheckCircle2,
+      badge: "Built to Scale",
+    },
+  ];
+
+  return (
+    <section id="we-fix-that" className="relative py-14 sm:py-20 md:py-28 overflow-hidden">
+      <div className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[500px] w-[800px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(245,199,106,0.08),transparent_70%)] blur-3xl" />
+
+      <div className="relative mx-auto max-w-6xl px-5 sm:px-6">
+        <FadeUp>
+          <SectionLabel>The Anti-Slop Promise</SectionLabel>
+        </FadeUp>
+
+        <FadeUp delay={0.1}>
+          <h2 className="mt-4 sm:mt-6 max-w-4xl font-display text-3xl sm:text-5xl md:text-6xl font-semibold leading-[1.05] tracking-tight">
+            "Low-grade AI & bloated ads destroy digital performance." <br />
+            <span className="text-gradient-accent font-bold">The Ruins AI Engineers The Remedy.</span>
+          </h2>
+        </FadeUp>
+
+        <FadeUp delay={0.15}>
+          <p
+            className="mt-4 sm:mt-6 max-w-2xl text-sm sm:text-base md:text-lg leading-relaxed"
+            style={{ color: "var(--text-secondary)" }}
+          >
+            The web is flooded with cheap AI slop, intrusive ad bloat, and broken mobile apps. 
+            At <strong className="text-foreground">The Ruins AI (THERUINS)</strong>, we build high-performing digital infrastructure, custom AI mobile apps, websites, automated ad systems, and intelligent workflow automations built to scale.
+          </p>
+        </FadeUp>
+
+        <div className="mt-8 sm:mt-12 md:mt-16 grid grid-cols-1 gap-6 lg:grid-cols-3">
+          {PAINS_AND_FIXES.map((item, idx) => (
+            <FadeUp key={idx} delay={0.2 + idx * 0.1}>
+              <div className="glass-card group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl sm:rounded-3xl p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#F5C76A]/40">
+                <div className="flex items-center justify-between">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F5C76A]/10 border border-[#F5C76A]/30 px-3 py-1 text-[11px] font-semibold text-[#F5C76A]">
+                    <Sparkles className="h-3 w-3" />
+                    {item.badge}
+                  </span>
+                  <span className="font-mono text-xs text-muted-foreground">0{idx + 1}</span>
+                </div>
+
+                <div className="mt-5 rounded-xl border border-red-500/20 bg-red-500/[0.03] p-4">
+                  <div className="flex items-center gap-2 text-xs font-semibold text-red-400">
+                    <item.iconProblem className="h-4 w-4 shrink-0 text-red-400" />
+                    <span>{item.problemTitle}</span>
+                  </div>
+                  <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                    {item.problemDesc}
+                  </p>
+                </div>
+
+                <div className="my-3 flex justify-center">
+                  <div className="flex h-7 w-7 items-center justify-center rounded-full border border-[#F5C76A]/30 bg-[#F5C76A]/10 font-bold text-[#F5C76A]">
+                    ↓
+                  </div>
+                </div>
+
+                <div className="rounded-xl border border-[#F5C76A]/30 bg-[#F5C76A]/[0.05] p-4">
+                  <div className="flex items-center gap-2 text-xs font-semibold text-[#F5C76A]">
+                    <item.iconFix className="h-4 w-4 shrink-0 text-[#F5C76A]" />
+                    <span>{item.fixTitle}</span>
+                  </div>
+                  <p className="mt-2 text-xs leading-relaxed text-foreground/90">
+                    {item.fixDesc}
+                  </p>
+                </div>
+
+                <div className="pointer-events-none absolute -bottom-20 -right-20 h-40 w-40 rounded-full bg-[#F5C76A]/10 opacity-0 blur-3xl transition-opacity group-hover:opacity-100" />
+              </div>
+            </FadeUp>
+          ))}
+        </div>
+
+        <FadeUp delay={0.5}>
+          <div className="glass-card relative mt-10 sm:mt-14 overflow-hidden rounded-2xl sm:rounded-3xl p-6 sm:p-8 text-center md:flex md:items-center md:justify-between md:text-left">
+            <div>
+              <h3 className="font-display text-xl sm:text-2xl font-semibold">
+                Is your website or app suffering from low-grade AI or ad bloat?
+              </h3>
+              <p className="mt-1.5 text-xs sm:text-sm text-muted-foreground">
+                We audit, redesign, and rebuild your digital software infrastructure for global scale.
+              </p>
+            </div>
+            <div className="mt-5 shrink-0 md:mt-0">
+              <MagneticButton href="#contact" primary>
+                We Can Fix That — Book a Call
+              </MagneticButton>
+            </div>
+          </div>
+        </FadeUp>
+      </div>
+    </section>
   );
 }
 
@@ -1702,12 +2067,28 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <div className="footer-section-label">Build</div>
+            <div className="footer-section-label">4 Core Pillars</div>
             <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
-              <li className="footer-item">AI Websites</li>
-              <li className="footer-item">Mobile Apps</li>
-              <li className="footer-item">AI Agents</li>
-              <li className="footer-item">Automation</li>
+              <li>
+                <RouterLink to="/services" className="footer-link">
+                  Custom AI Apps
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/services" className="footer-link">
+                  AI Websites
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/services" className="footer-link">
+                  AI Ads & Funnels
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/services" className="footer-link">
+                  Intelligent Automations
+                </RouterLink>
+              </li>
             </ul>
           </div>
           <div>
@@ -1762,11 +2143,11 @@ export function Footer() {
 
         <div className="mt-6 sm:mt-8 flex flex-col items-center justify-between gap-3 text-[10px] sm:text-xs footer-copyright sm:flex-row">
           <div>
-            © {new Date().getFullYear()} {BRAND}. All rights reserved.
+            © {new Date().getFullYear()} {BRAND}. All rights reserved. Official domain: theruins.in
           </div>
           <div className="flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-[#F5C76A] animate-[ticker_1.6s_ease-in-out_infinite]" />
-            Remote · Available worldwide
+            The Ruins AI · Remote Worldwide
           </div>
         </div>
       </div>
@@ -1837,6 +2218,9 @@ export function HomeStack() {
   const isMobile = useIsMobile();
   const sections = [
     { key: "marquee", node: <Marquee /> },
+    { key: "pillars", node: <PillarsSection /> },
+    { key: "factsheet", node: <EntityFactsheet /> },
+    { key: "wefixthat", node: <WeFixThat /> },
     { key: "services", node: <Services /> },
     { key: "work", node: <Work /> },
     { key: "process", node: <Process /> },

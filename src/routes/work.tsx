@@ -4,26 +4,40 @@ import { SiteChrome, Work, Testimonials } from "@/components/Portfolio";
 export const Route = createFileRoute("/work")({
   head: () => ({
     meta: [
-      { title: "Featured Work & Case Studies — THERUINS" },
+      {
+        title: "Featured Apps, Websites & AI Case Studies — The Ruins AI (THERUINS)",
+      },
       {
         name: "description",
         content:
-          "Discover shipped digital products and AI platforms by THERUINS: BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, and Vastra & Co.",
+          "Explore shipped digital products, custom AI mobile apps, web platforms, and automated systems by The Ruins AI: BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, and Vastra & Co.",
       },
       {
         name: "keywords",
         content:
-          "THERUINS portfolio, software case studies, shipped AI products, client work, custom software examples",
+          "The Ruins AI work, THERUINS portfolio, AI software case studies, shipped Flutter apps, custom web platforms, BloodLink, MeetingStack, ResumeScan",
       },
-      { property: "og:title", content: "Featured Work & Case Studies — THERUINS" },
+      {
+        property: "og:title",
+        content: "Featured Apps, Websites & AI Case Studies — The Ruins AI",
+      },
       {
         property: "og:description",
         content:
-          "Featured case studies: BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, Vastra & Co.",
+          "Featured case studies: BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, Vastra & Co. Shipped by The Ruins AI (theruins.in).",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/work" },
       { name: "twitter:card", content: "summary_large_image" },
+      {
+        name: "twitter:title",
+        content: "Featured Apps, Websites & AI Case Studies — The Ruins AI",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "Featured case studies: BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, Vastra & Co. Shipped by The Ruins AI (theruins.in).",
+      },
     ],
     links: [{ rel: "canonical", href: "https://theruins.in/work" }],
   }),

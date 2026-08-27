@@ -6,11 +6,13 @@ import { ArrowLeft, Clock, Calendar, User, Share2, CheckCircle2, HelpCircle } fr
 export const Route = createFileRoute("/blog/$slug")({
   head: ({ params }) => {
     const post = getBlogPostBySlug(params.slug);
-    const title = post ? `${post.title} — THERUINS` : "Article — THERUINS";
+    const title = post ? `${post.title} — The Ruins AI (THERUINS)` : "Article — The Ruins AI";
     const description = post
       ? post.excerpt
-      : "Read engineering insights and automation guides from THERUINS.";
-    const keywords = post ? post.keywords.join(", ") : "AI, automation, engineering";
+      : "Read engineering insights, mobile app guides, website speed architectures, and automation blueprints from The Ruins AI (theruins.in).";
+    const keywords = post
+      ? `${post.keywords.join(", ")}, The Ruins AI, The Ruins, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, intelligent automations`
+      : "The Ruins AI, THERUINS, AI apps, custom websites, AI ads, automation, engineering";
     const canonical = `https://theruins.in/blog/${params.slug}`;
 
     return {
@@ -18,6 +20,9 @@ export const Route = createFileRoute("/blog/$slug")({
         { title },
         { name: "description", content: description },
         { name: "keywords", content: keywords },
+        { name: "author", content: "The Ruins AI Engineering Group" },
+        { name: "publisher", content: "The Ruins AI" },
+        { property: "og:site_name", content: "The Ruins AI (THERUINS)" },
         { property: "og:title", content: title },
         { property: "og:description", content: description },
         { property: "og:type", content: "article" },
@@ -69,10 +74,13 @@ function BlogPostDetailPage() {
     "author": {
       "@type": "Organization",
       "name": post.author,
+      "url": "https://theruins.in/",
     },
     "publisher": {
       "@type": "Organization",
-      "name": "THERUINS",
+      "name": "The Ruins AI",
+      "legalName": "The Ruins AI Software Studio",
+      "url": "https://theruins.in/",
       "logo": {
         "@type": "ImageObject",
         "url": "https://theruins.in/favicon.ico",
@@ -84,6 +92,32 @@ function BlogPostDetailPage() {
       "@id": `https://theruins.in/blog/${post.slug}`,
     },
     "keywords": post.keywords.join(", "),
+  };
+
+  // Breadcrumb Schema
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://theruins.in/",
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Insights & Blog",
+        "item": "https://theruins.in/blog",
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": post.title,
+        "item": `https://theruins.in/blog/${post.slug}`,
+      },
+    ],
   };
 
   // FAQPage Schema for Answer Engine Optimization (AEO)
@@ -109,6 +143,10 @@ function BlogPostDetailPage() {
       />
       <script
         type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
@@ -127,6 +165,8 @@ function BlogPostDetailPage() {
           <header className="mt-6 border-b border-[var(--border-subtle)] pb-8">
             <div className="flex items-center gap-2 text-xs font-mono text-[#F5C76A]">
               <span>{post.category}</span>
+              <span>•</span>
+              <span>The Ruins AI Engineering</span>
             </div>
             <h1 className="mt-3 font-display text-2xl sm:text-4xl lg:text-5xl font-semibold leading-tight text-white">
               {post.title}
@@ -184,7 +224,7 @@ function BlogPostDetailPage() {
             <div className="mt-12 rounded-2xl border border-[rgba(245,199,106,0.3)] bg-[radial-gradient(ellipse_at_top,rgba(245,199,106,0.08),rgba(15,18,24,0.9))] p-6 sm:p-8">
               <div className="flex items-center gap-2 text-xs font-mono text-[#F5C76A]">
                 <HelpCircle className="h-4 w-4" />
-                <span>Answer Engine Optimization (AEO) Insights</span>
+                <span>Answer Engine Optimization (AEO) · Direct Key Answers</span>
               </div>
               <h3 className="mt-2 font-display text-lg sm:text-xl font-semibold text-white">
                 Key Answers & Expert Takeaways
@@ -214,17 +254,17 @@ function BlogPostDetailPage() {
           {/* Footer CTA */}
           <div className="mt-16 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.8)] p-6 sm:p-10 text-center">
             <h3 className="font-display text-xl sm:text-2xl font-semibold text-white">
-              Want to Automate Your Business Operations?
+              Want Custom AI Apps, Websites, Ads, or Automations Built?
             </h3>
             <p className="mt-2 text-xs sm:text-sm text-[var(--text-secondary)]">
-              THERUINS builds custom AI agents, web applications, and workflow pipelines.
+              The Ruins AI (theruins.in) engineers production-grade mobile apps, high-performance web platforms, and automated operations pipelines.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <RouterLink
                 to="/services"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#F5C76A] px-5 py-3 text-xs font-semibold text-black transition-all hover:bg-[#e0b255] hover:scale-105"
               >
-                Explore AI Services & Pricing
+                Explore 4 Core Pillars & Pricing
               </RouterLink>
               <RouterLink
                 to="/contact"

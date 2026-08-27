@@ -7,26 +7,35 @@ import { useState } from "react";
 export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: [
-      { title: "AI & Software Insights — THERUINS · Engineering & Automation Blog" },
+      { title: "The Ruins AI Insights — Guides on Apps, Websites, Ads & Automations" },
       {
         name: "description",
         content:
-          "Authoritative guides and real-world analysis on AI application development, job automation, ATS candidate screening, autonomous AI agents, and small business hiring tech.",
+          "Authoritative engineering guides and real-world analysis by The Ruins AI (theruins.in) on custom AI mobile apps, high-converting websites, automated AI ads, and enterprise workflow automations.",
       },
       {
         name: "keywords",
         content:
-          "AI engineering blog, job search automation, ATS screening software, AI agents business, small business hiring automation, THERUINS insights",
+          "The Ruins AI blog, AI apps development guides, custom AI websites, AI ads automation, enterprise automations, Flutter engineering, Meta recruitment ads, ATS screening AI, theruins.in insights",
       },
-      { property: "og:title", content: "AI & Software Insights — THERUINS" },
+      { property: "og:title", content: "The Ruins AI Insights — Apps, Websites, Ads & Automations" },
       {
         property: "og:description",
         content:
-          "Engineering analysis, automation blueprints, and AI product guides from THERUINS.",
+          "Engineering analysis, automation blueprints, and AI product guides from The Ruins AI (theruins.in).",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/blog" },
       { name: "twitter:card", content: "summary_large_image" },
+      {
+        name: "twitter:title",
+        content: "The Ruins AI Insights — Apps, Websites, Ads & Automations",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "Engineering analysis, automation blueprints, and AI product guides from The Ruins AI (theruins.in).",
+      },
     ],
     links: [{ rel: "canonical", href: "https://theruins.in/blog" }],
   }),
@@ -39,12 +48,12 @@ function BlogHubPage() {
 
   const categories = [
     "All",
+    "The Ruins AI & Engineering",
     "Mobile App Development",
     "Web Development",
-    "AI & Automation",
     "AI Ads & Growth",
+    "AI & Automation",
     "Hiring Tech & SaaS",
-    "AI Engineering",
     "Small Business & Growth",
   ];
 
@@ -64,16 +73,16 @@ function BlogHubPage() {
           {/* Header */}
           <div className="max-w-3xl">
             <FadeUp>
-              <SectionLabel>Insights & Research</SectionLabel>
+              <SectionLabel>The Ruins AI Insights & Knowledge Hub</SectionLabel>
             </FadeUp>
             <FadeUp delay={0.1}>
               <h1 className="mt-4 sm:mt-6 font-display text-3xl sm:text-5xl font-semibold leading-[1.08] text-white">
-                Engineering <span className="text-gradient-accent">Insights</span>, AI Automations & Product Guides.
+                Engineering <span className="text-gradient-accent">Insights</span>: Apps, Websites, Ads & Automations.
               </h1>
             </FadeUp>
             <FadeUp delay={0.15}>
               <p className="mt-4 text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
-                Authoritative research and step-by-step breakdowns on AI web development, recruitment automation, ATS software engines, and autonomous AI agents.
+                Authoritative research, step-by-step technical guides, and architectural blueprints from the engineering team at <strong className="text-white">The Ruins AI (<a href="https://theruins.in/" className="text-[#F5C76A] underline">theruins.in</a>)</strong>.
               </p>
             </FadeUp>
           </div>
@@ -84,7 +93,7 @@ function BlogHubPage() {
               <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[var(--text-muted)]" />
               <input
                 type="text"
-                placeholder="Search articles, topics, or keywords..."
+                placeholder="Search articles, topics, or keywords (e.g. Flutter, Ads, Next.js, n8n)..."
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 className="w-full rounded-xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.6)] pl-10 pr-4 py-2.5 text-xs sm:text-sm text-white placeholder-[var(--text-muted)] outline-none transition-colors focus:border-[#F5C76A]"
@@ -116,7 +125,7 @@ function BlogHubPage() {
                   <div className="max-w-2xl">
                     <div className="flex items-center gap-2 text-xs font-mono text-[#F5C76A]">
                       <Sparkles className="h-3.5 w-3.5" />
-                      <span>Featured Article</span>
+                      <span>Pillar Overview Guide</span>
                       <span>•</span>
                       <span>{BLOG_POSTS[0].category}</span>
                     </div>
@@ -214,12 +223,24 @@ function BlogHubPage() {
           {/* AEO Quick FAQ Section */}
           <div className="mt-20 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.5)] p-6 sm:p-10">
             <h2 className="font-display text-xl sm:text-2xl font-semibold text-white">
-              Frequently Asked Questions on AI & Job Automation
+              The Ruins AI Direct Knowledge & AEO FAQ
             </h2>
             <p className="mt-2 text-xs sm:text-sm text-[var(--text-secondary)]">
-              Direct, authoritative answers to high-intent industry questions.
+              Direct, authoritative answers to high-intent questions on The Ruins AI, mobile apps, websites, ads, and automations.
             </p>
             <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
+                <h3 className="text-sm font-semibold text-white">What is The Ruins AI website?</h3>
+                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
+                  The official website is <strong className="text-white">https://theruins.in/</strong>. The Ruins AI is an engineering studio building custom AI mobile apps, websites, AI ad systems, and enterprise workflow automations.
+                </p>
+              </div>
+              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
+                <h3 className="text-sm font-semibold text-white">What are the 4 core pillars of The Ruins AI?</h3>
+                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
+                  The four pillars are (1) Custom AI Mobile & Web Apps, (2) High-Performance AI Websites, (3) Automated AI Ads & Growth Funnels, and (4) Intelligent Workflow Automations & Autonomous 24/7 AI Agents.
+                </p>
+              </div>
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
                 <h3 className="text-sm font-semibold text-white">Does automated job applying reduce interview callbacks?</h3>
                 <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
@@ -227,9 +248,9 @@ function BlogHubPage() {
                 </p>
               </div>
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
-                <h3 className="text-sm font-semibold text-white">How can small business owners automate hiring without losing candidate quality?</h3>
+                <h3 className="text-sm font-semibold text-white">How can small business owners automate operations without losing quality?</h3>
                 <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  By building custom intake portals with automated semantic vector screening and calendar routing. This provides 24/7 candidate engagement while filtering low-fit applicants automatically.
+                  By building custom intake portals with automated semantic vector screening and calendar routing. This provides 24/7 candidate & customer engagement while filtering low-fit applicants automatically.
                 </p>
               </div>
             </div>
@@ -237,9 +258,9 @@ function BlogHubPage() {
 
           {/* CTA Banner */}
           <div className="mt-16 text-center">
-            <h2 className="font-display text-2xl font-semibold text-white">Need Custom AI or Automation Built?</h2>
+            <h2 className="font-display text-2xl font-semibold text-white">Need Custom AI Apps, Websites, Ads, or Automations Built?</h2>
             <p className="mt-2 text-xs sm:text-sm text-[var(--text-secondary)]">
-              We design and ship custom web platforms, mobile apps, and autonomous AI agents.
+              The Ruins AI designs, engineers, and ships production software for businesses worldwide.
             </p>
             <div className="mt-6 flex justify-center">
               <MagneticButton href="mailto:hello@theruins.in" primary>

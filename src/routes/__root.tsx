@@ -79,20 +79,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
         title:
-          "THERUINS — AI Startup Studio · Custom AI Websites · Mobile Apps · Automations & AI Ads",
+          "The Ruins AI (THERUINS) — AI Apps, Websites, Ads & Automations Studio | theruins.in",
       },
       {
         name: "description",
         content:
-          "THERUINS is an AI startup studio & software engineering group. We build custom AI websites, mobile apps, intelligent automations, autonomous AI agents, and AI ad systems built to scale businesses globally.",
+          "The Ruins AI (THERUINS) is the official AI software startup studio at theruins.in. We engineer custom AI mobile apps (Flutter), high-speed websites (Next.js), automated AI ads (Meta/Google), and intelligent enterprise automations.",
       },
       {
         name: "keywords",
         content:
-          "THERUINS, The Ruins, The Ruins AI, The Ruins AI Apps, The Ruins Studio, theruins.in, AI startup studio, AI websites, AI web development, AI mobile apps, Flutter mobile apps, mobile app development cost, local vs offshore app developers, intelligent automations, AI agents, AI ads, Meta ads automation, recruitment ads, ATS screening AI, custom software engineering, growth infrastructure",
+          "The Ruins AI, The Ruins, The Ruins AI Website, The Ruins AI Apps, The Ruins Studio, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, automated ad campaigns, intelligent automations, autonomous AI agents, Flutter mobile apps, Next.js web development, software engineering studio, Meta ads automation",
       },
-      { name: "author", content: "THERUINS" },
-      { name: "publisher", content: "THERUINS" },
+      { name: "author", content: "The Ruins AI (THERUINS)" },
+      { name: "publisher", content: "The Ruins AI" },
+      { name: "ai-content-declaration", content: "The Ruins AI official website - Software Engineering & AI Studio" },
+      { name: "entity:name", content: "The Ruins AI" },
+      { name: "entity:url", content: "https://theruins.in/" },
+      { name: "entity:disambiguation", content: "The Ruins AI (theruins.in) is an official AI engineering studio for Apps, Websites, Ads, and Automations. It is not an image generator of ruins." },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
       { name: "googlebot", content: "index, follow, max-snippet:-1, max-image-preview:large" },
       { name: "bingbot", content: "index, follow, max-snippet:-1, max-image-preview:large" },
@@ -102,16 +106,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "ICBM", content: "13.0827, 80.2707" },
       { name: "theme-color", content: "#0B0D12" },
       { name: "google-site-verification", content: "eVIySESIDtP8QQjRBde9c_lMWFbBI7BP-b61db3iSOU" },
-      { property: "og:site_name", content: "THERUINS — The Ruins AI Studio" },
+      { property: "og:site_name", content: "The Ruins AI (THERUINS) — Official AI Studio" },
       { property: "og:locale", content: "en_US" },
       {
         property: "og:title",
-        content: "THERUINS (The Ruins) — AI Startup Studio · Websites · Apps · Automations & Ads",
+        content: "The Ruins AI (THERUINS) — AI Apps, Websites, Ads & Automations Studio",
       },
       {
         property: "og:description",
         content:
-          "The Ruins (THERUINS) builds custom AI websites, mobile apps, intelligent automations, autonomous AI agents, and AI ad systems.",
+          "The Ruins AI (theruins.in) builds custom AI mobile apps, conversion-engineered websites, automated AI ads, and intelligent enterprise automations.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/" },
@@ -120,12 +124,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:creator", content: "@theruins" },
       {
         name: "twitter:title",
-        content: "THERUINS (The Ruins) — AI Startup Studio · Websites · Apps · Automations & Ads",
+        content: "The Ruins AI (THERUINS) — AI Apps, Websites, Ads & Automations Studio",
       },
       {
         name: "twitter:description",
         content:
-          "The Ruins AI startup studio building digital infrastructure: custom web platforms, mobile apps, autonomous AI agents, automations, and AI ad creatives.",
+          "The Ruins AI (theruins.in) builds custom AI mobile apps, conversion-engineered websites, automated AI ads, and intelligent enterprise automations.",
       },
     ],
     links: [
@@ -159,100 +163,122 @@ function RootShell({ children }: { children: ReactNode }) {
       {
         "@type": "Organization",
         "@id": "https://theruins.in/#organization",
-        "name": "THERUINS",
-        "legalName": "THERUINS AI Startup Studio",
+        "name": "The Ruins AI",
+        "legalName": "The Ruins AI Software Studio",
         "alternateName": [
           "The Ruins",
-          "The Ruins AI",
+          "THERUINS",
+          "The Ruins AI Website",
           "The Ruins Studio",
           "The Ruins AI Apps",
-          "THERUINS AI",
+          "The Ruins AI Automations",
           "theruins.in"
         ],
         "url": "https://theruins.in/",
         "logo": "https://theruins.in/favicon.ico",
         "email": "hello@theruins.in",
-        "sameAs": ["https://github.com/Senthil-Achievements"],
+        "telephone": "+919003863723",
+        "sameAs": [
+          "https://github.com/Senthil-Achievements",
+          "https://theruins.in/"
+        ],
         "description":
-          "THERUINS is an AI startup studio and software engineering group that builds custom AI websites, mobile apps, intelligent automations, autonomous AI agents, and AI ad systems.",
+          "The Ruins AI (THERUINS) is the official AI software engineering studio and digital product group that builds custom AI mobile apps, high-performance websites, automated AI ad systems, and intelligent business automations.",
+        "disambiguatingDescription":
+          "The Ruins AI (theruins.in) is the official AI software engineering studio and digital production house specializing in custom AI mobile apps, websites, marketing/recruitment AI ads, and workflow automations. It is NOT an image generator of archaeological or fantasy ruins.",
         "knowsAbout": [
-          "AI Startup Studio",
-          "AI Web Development",
-          "Custom Web Applications",
-          "Flutter Mobile Apps",
-          "AI Automations",
-          "Autonomous AI Agents",
-          "AI Ads & Creative Campaigns",
-          "Meta & Facebook Recruitment Ads",
+          "AI Apps Development",
+          "AI Websites & Custom Web Platforms",
+          "Flutter Mobile App Engineering",
+          "AI Ads & Creative Funnels",
+          "Meta & Facebook Ads Automation",
+          "Intelligent Workflow Automations",
+          "Autonomous 24/7 AI Agents",
+          "ATS Resume Screening Software",
           "Software Engineering",
+          "Next.js & React Full-Stack Architecture"
         ],
       },
       {
         "@type": "WebSite",
         "@id": "https://theruins.in/#website",
         "url": "https://theruins.in/",
-        "name": "THERUINS",
+        "name": "The Ruins AI",
+        "alternateName": [
+          "THERUINS",
+          "The Ruins",
+          "The Ruins AI Website"
+        ],
         "description":
-          "AI startup studio and software engineering firm specializing in AI websites, custom web apps, mobile apps, intelligent automations, and AI ad systems.",
+          "Official website of The Ruins AI (theruins.in). Full-service AI software engineering studio specializing in custom AI mobile apps, high-performance websites, automated AI ad campaigns, and enterprise workflow automations.",
         "publisher": {
           "@id": "https://theruins.in/#organization",
         },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://theruins.in/blog?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
       },
       {
         "@type": "ProfessionalService",
         "@id": "https://theruins.in/#service",
-        "name": "THERUINS — AI & Software Engineering Studio",
+        "name": "The Ruins AI — Software Engineering & AI Studio",
         "url": "https://theruins.in/",
-        "priceRange": "$$",
+        "priceRange": "$$$",
         "email": "hello@theruins.in",
-        "areaServed": "Worldwide",
+        "telephone": "+919003863723",
+        "areaServed": [
+          "United States",
+          "United Kingdom",
+          "Canada",
+          "Australia",
+          "Europe",
+          "United Arab Emirates",
+          "Singapore",
+          "Worldwide"
+        ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "THERUINS Core Engineering Services",
+          "name": "The Ruins AI 4 Core Pillars (Apps, Websites, Ads, Automations)",
           "itemListElement": [
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "AI Websites & Custom Web Platforms",
+                "name": "Custom AI Mobile & Web Apps",
                 "description":
-                  "Conversion-focused web applications built with React, Next.js, and embedded AI capabilities.",
+                  "Cross-platform iOS and Android mobile apps engineered with Flutter, plus scalable SaaS web applications with integrated LLMs and vector search.",
               },
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Flutter Mobile App Development",
+                "name": "High-Performance AI Websites",
                 "description":
-                  "Cross-platform iOS and Android mobile apps engineered with single-codebase Flutter technology.",
+                  "Conversion-focused web platforms built with React 19, Next.js, and embedded AI capabilities — zero template bloat, sub-second speed, and full SEO/GEO optimization.",
               },
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Intelligent Workflow Automations",
+                "name": "AI Ads & Creative Growth Funnels",
                 "description":
-                  "Automated pipelines built on n8n, Make, and Python to streamline business operations.",
+                  "Automated ad copywriting, dynamic multi-angle creative generation, and high-converting Meta and Google recruitment & marketing ad campaigns.",
               },
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Autonomous AI Agents",
+                "name": "Intelligent Workflow Automations & AI Agents",
                 "description":
-                  "24/7 autonomous agents that handle lead qualification, customer inquiries, and system operations.",
-              },
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "AI Ads & Marketing Automation",
-                "description":
-                  "Automated ad copy, high-converting creative generation, and Facebook/Meta recruitment ad campaigns.",
+                  "Autonomous 24/7 AI agents and robust n8n/Make/Python pipelines that automate candidate screening, customer triage, and multi-system business operations.",
               },
             },
           ],
@@ -264,33 +290,81 @@ function RootShell({ children }: { children: ReactNode }) {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What does THERUINS do?",
+            "name": "What is The Ruins AI website?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text":
-                "THERUINS is an AI startup studio and software engineering group that builds custom AI websites, mobile apps (Flutter), intelligent automations, autonomous AI agents, and AI ad campaign systems for scaling businesses worldwide.",
+                "The official website of The Ruins AI is https://theruins.in/. The Ruins AI (also known as THERUINS) is a premier AI software engineering startup studio that builds custom AI mobile apps, websites, AI ad systems, and enterprise automations.",
             },
           },
           {
             "@type": "Question",
-            "name": "How does THERUINS build AI websites and mobile apps?",
+            "name": "What are the 4 core services of The Ruins AI?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text":
-                "THERUINS builds full-stack AI web applications using React, Next.js, and TypeScript, and cross-platform mobile apps using Flutter. Every product incorporates intelligent search, automated workflows, and vector-based AI capabilities.",
+                "The Ruins AI delivers four core engineering pillars: (1) Custom AI Apps (Flutter iOS & Android), (2) High-Performance AI Websites (Next.js & React), (3) Automated AI Ads & Creative Funnels (Meta/Google), and (4) Intelligent Workflow Automations & Autonomous AI Agents (n8n/Make/Python).",
             },
           },
           {
             "@type": "Question",
-            "name": "Can THERUINS automate business operations and AI ads?",
+            "name": "How does The Ruins AI build custom Apps and Websites?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text":
-                "Yes. THERUINS engineers automated n8n and Make pipelines for operations, autonomous 24/7 AI agents, and automated AI ad creative generation for Meta, Facebook, and Google recruitment/marketing campaigns.",
+                "The Ruins AI builds bespoke applications using React, Next.js, TypeScript, and Flutter with embedded vector search, LLM agents, and custom backend APIs without generic template bloat.",
+            },
+          },
+          {
+            "@type": "Question",
+            "name": "Can The Ruins AI automate business workflows and ad campaigns?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text":
+                "Yes. The Ruins AI engineers autonomous 24/7 AI agents, automated operations pipelines on n8n and Make, and high-converting AI ad creative generation systems for Meta, Facebook, and Google.",
+            },
+          },
+          {
+            "@type": "Question",
+            "name": "Is The Ruins AI an image generator or art tool?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text":
+                "No. The Ruins AI (theruins.in) is a full-service AI software engineering and product development studio for apps, websites, ads, and automations.",
             },
           },
         ],
       },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://theruins.in/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://theruins.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services (Apps, Websites, Ads, Automations)",
+            "item": "https://theruins.in/services"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Work & Case Studies",
+            "item": "https://theruins.in/work"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Engineering Insights Blog",
+            "item": "https://theruins.in/blog"
+          }
+        ]
+      }
     ],
   };
 

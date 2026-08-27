@@ -1,23 +1,27 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SiteChrome, WhyUs, Testimonials, Industries } from "@/components/Portfolio";
+import { SiteChrome, EntityFactsheet, WhyUs, Testimonials, Industries } from "@/components/Portfolio";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Us — THERUINS · AI Startup Studio & Engineering Philosophy" },
+      {
+        title: "About The Ruins AI (THERUINS) — Official AI Studio & Engineering Philosophy",
+      },
       {
         name: "description",
         content:
-          "Learn how THERUINS combines software engineering, artificial intelligence, and agile execution to build high-impact digital products for founders worldwide.",
+          "Learn how The Ruins AI (theruins.in) combines software engineering, artificial intelligence, and rapid execution to build high-impact Apps, Websites, Ads, and Automations for businesses globally.",
       },
       {
         name: "keywords",
-        content: "about THERUINS, AI startup studio team, software engineering studio, AI development philosophy",
+        content:
+          "about The Ruins AI, THERUINS team, AI startup studio, software engineering studio, AI engineering philosophy, Apps Websites Ads Automations",
       },
-      { property: "og:title", content: "About Us — THERUINS" },
+      { property: "og:title", content: "About The Ruins AI (THERUINS) — Official AI Studio" },
       {
         property: "og:description",
-        content: "The team, philosophy, and engineering standard behind THERUINS.",
+        content:
+          "The official team, engineering standard, and 4 pillars behind The Ruins AI (theruins.in).",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/about" },
@@ -31,7 +35,8 @@ export const Route = createFileRoute("/about")({
 function AboutPage() {
   return (
     <SiteChrome>
-      <div className="pt-32">
+      <div className="pt-24 sm:pt-32">
+        <EntityFactsheet />
         <WhyUs />
         <Industries />
         <Testimonials />

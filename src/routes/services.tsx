@@ -1,35 +1,44 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SiteChrome, Services, TechStack, FaqSection } from "@/components/Portfolio";
+import { SiteChrome, PillarsSection, Services, TechStack, FaqSection } from "@/components/Portfolio";
 
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
       {
         title:
-          "Services — THERUINS · AI Websites, Mobile Apps, Automations & AI Ads",
+          "Services: Custom Apps, Websites, Ads & Automations — The Ruins AI (THERUINS)",
       },
       {
         name: "description",
         content:
-          "Engineering services by THERUINS: Custom AI Web Apps, Flutter Mobile Apps, Autonomous AI Agents, Workflow Automations, and AI Ad Campaign Systems.",
+          "Explore the 4 core engineering pillars by The Ruins AI: Custom AI Mobile Apps (Flutter), High-Performance Websites (Next.js), Automated AI Ads (Meta/Google), and Intelligent Enterprise Automations.",
       },
       {
         name: "keywords",
         content:
-          "AI web development services, Flutter mobile app development, AI agent engineering, workflow automation, AI ads automation, Meta ad creative generation, SaaS engineering, THERUINS services",
+          "The Ruins AI services, AI mobile apps development, custom AI websites, AI ads automation, enterprise automations, Flutter app engineering, Meta recruitment ads, autonomous AI agents, SaaS development",
       },
       {
         property: "og:title",
-        content: "Services — THERUINS · AI Websites, Apps, Automations & Ads",
+        content: "Services: Apps, Websites, Ads & Automations — The Ruins AI",
       },
       {
         property: "og:description",
         content:
-          "AI websites, Flutter mobile apps, autonomous AI agents, workflow automations, and AI ad creative systems engineered by THERUINS.",
+          "Custom AI apps, high-speed websites, AI ad systems, and enterprise workflow automations engineered by The Ruins AI (theruins.in).",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/services" },
       { name: "twitter:card", content: "summary_large_image" },
+      {
+        name: "twitter:title",
+        content: "Services: Apps, Websites, Ads & Automations — The Ruins AI",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "Custom AI apps, high-speed websites, AI ad systems, and enterprise workflow automations engineered by The Ruins AI (theruins.in).",
+      },
     ],
     links: [{ rel: "canonical", href: "https://theruins.in/services" }],
   }),
@@ -39,7 +48,8 @@ export const Route = createFileRoute("/services")({
 function ServicesPage() {
   return (
     <SiteChrome>
-      <div className="pt-32">
+      <div className="pt-24 sm:pt-32">
+        <PillarsSection />
         <Services />
         <TechStack />
         <FaqSection />

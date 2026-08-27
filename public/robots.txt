@@ -2,6 +2,12 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 
@@ -14,5 +20,22 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://theruins.in/sitemap.xml
+User-agent: Applebot
+Allow: /
 
+User-agent: Amazonbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://theruins.in/sitemap.xml
