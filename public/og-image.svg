@@ -1,0 +1,75 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0B0D12"/>
+  
+  <!-- Subtle Gradients & Glows -->
+  <circle cx="600" cy="150" r="350" fill="url(#goldGlow)" opacity="0.18"/>
+  <circle cx="200" cy="500" r="250" fill="url(#goldGlow)" opacity="0.10"/>
+  <circle cx="1050" cy="400" r="250" fill="url(#goldGlow)" opacity="0.12"/>
+  
+  <!-- Grid lines -->
+  <line x1="0" y1="120" x2="1200" y2="120" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <line x1="0" y1="510" x2="1200" y2="510" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <line x1="200" y1="0" x2="200" y2="630" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <line x1="1000" y1="0" x2="1000" y2="630" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  
+  <!-- Top Badge -->
+  <rect x="420" y="70" width="360" height="38" rx="19" fill="rgba(245,199,106,0.12)" stroke="rgba(245,199,106,0.3)" stroke-width="1"/>
+  <circle cx="440" cy="89" r="4" fill="#F5C76A"/>
+  <text x="455" y="94" fill="#F5C76A" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="0.1em">OFFICIAL AI STARTUP STUDIO</text>
+  
+  <!-- Main Logo & Brand -->
+  <text x="600" y="210" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="800" letter-spacing="0.08em">
+    THE RUINS <tspan fill="#F5C76A">AI</tspan>
+  </text>
+  <text x="600" y="255" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" letter-spacing="0.18em">
+    THERUINS.IN · CUSTOM SOFTWARE ENGINEERING
+  </text>
+
+  <!-- 4 Core Pillars Cards -->
+  <g transform="translate(100, 310)">
+    <!-- Pillar 1: APPS -->
+    <rect x="0" y="0" width="230" height="150" rx="16" fill="rgba(15,18,24,0.85)" stroke="rgba(245,199,106,0.25)" stroke-width="1"/>
+    <text x="20" y="38" fill="#F5C76A" font-family="monospace" font-size="12" font-weight="bold">01 · APPS</text>
+    <text x="20" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Flutter &amp; Web</text>
+    <text x="20" y="100" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">iOS &amp; Android Apps</text>
+    <text x="20" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">Native 60fps &amp; SaaS</text>
+
+    <!-- Pillar 2: WEBSITES -->
+    <rect x="255" y="0" width="230" height="150" rx="16" fill="rgba(15,18,24,0.85)" stroke="rgba(245,199,106,0.25)" stroke-width="1"/>
+    <text x="275" y="38" fill="#F5C76A" font-family="monospace" font-size="12" font-weight="bold">02 · WEBSITES</text>
+    <text x="275" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">React &amp; Next.js</text>
+    <text x="275" y="100" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">Sub-second Speed</text>
+    <text x="275" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">GEO &amp; SEO Ranked</text>
+
+    <!-- Pillar 3: ADS -->
+    <rect x="510" y="0" width="230" height="150" rx="16" fill="rgba(15,18,24,0.85)" stroke="rgba(245,199,106,0.25)" stroke-width="1"/>
+    <text x="530" y="38" fill="#F5C76A" font-family="monospace" font-size="12" font-weight="bold">03 · ADS</text>
+    <text x="530" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">AI Ad Systems</text>
+    <text x="530" y="100" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">Meta &amp; Google Ads</text>
+    <text x="530" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">High-Converting Funnels</text>
+
+    <!-- Pillar 4: AUTOMATIONS -->
+    <rect x="765" y="0" width="230" height="150" rx="16" fill="rgba(15,18,24,0.85)" stroke="rgba(245,199,106,0.25)" stroke-width="1"/>
+    <text x="785" y="38" fill="#F5C76A" font-family="monospace" font-size="12" font-weight="bold">04 · AUTOMATIONS</text>
+    <text x="785" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">AI Agents &amp; Ops</text>
+    <text x="785" y="100" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">24/7 Autonomous Agents</text>
+    <text x="785" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">n8n / Make Pipelines</text>
+  </g>
+
+  <!-- Footer Tagline -->
+  <text x="600" y="550" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" letter-spacing="0.05em">
+    Custom AI Apps · High-Speed Websites · AI Ad Engines · Intelligent Automations
+  </text>
+  <text x="600" y="580" text-anchor="middle" fill="#F5C76A" font-family="monospace" font-size="13">
+    https://theruins.in · hello@theruins.in
+  </text>
+
+  <!-- Defs -->
+  <defs>
+    <radialGradient id="goldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 150) rotate(90) scale(350)">
+      <stop stop-color="#F5C76A"/>
+      <stop offset="1" stop-color="#F5C76A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

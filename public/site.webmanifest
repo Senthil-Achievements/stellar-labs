@@ -1,6 +1,7 @@
 {
-  "name": "THERUINS — AI Startup Studio",
-  "short_name": "THERUINS",
+  "name": "The Ruins AI — Custom Apps, Websites, Ads & Automations",
+  "short_name": "The Ruins AI",
+  "description": "The Ruins AI (theruins.in) is an AI software engineering studio building custom AI mobile apps, high-performance websites, automated AI ads, and enterprise automations.",
   "icons": [
     {
       "src": "/favicon.ico",
@@ -11,5 +12,6 @@
   "start_url": "/",
   "display": "standalone",
   "theme_color": "#0B0D12",
-  "background_color": "#0B0D12"
+  "background_color": "#0B0D12",
+  "categories": ["business", "developer", "productivity", "utilities"]
 }

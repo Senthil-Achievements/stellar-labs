@@ -119,6 +119,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/" },
+      { property: "og:image", content: "https://theruins.in/og-image.svg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "The Ruins AI — Custom Apps, Websites, Ads & Automations Studio" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@theruins" },
       { name: "twitter:creator", content: "@theruins" },
@@ -131,6 +135,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "The Ruins AI (theruins.in) builds custom AI mobile apps, conversion-engineered websites, automated AI ads, and intelligent enterprise automations.",
       },
+      { name: "twitter:image", content: "https://theruins.in/og-image.svg" },
+      { name: "revisit-after", content: "2 days" },
+      { name: "rating", content: "general" },
+      { name: "distribution", content: "global" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
