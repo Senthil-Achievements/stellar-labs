@@ -428,6 +428,26 @@ const FAQ = [
     a: "Focused mobile app MVPs and custom websites typically ship in 4–8 weeks. Enterprise platforms and multi-surface applications take 8–16 weeks. Automation pipelines and AI ad systems frequently launch within 3–7 business days.",
   },
   {
+    q: "How much does it cost to build a website with The Ruins AI? Can I get a site for under $500?",
+    a: "Under-$500 freelancer sites and DIY builders (Wix, Squarespace) rely on generic, bloated templates that load slowly and lack custom SEO/AEO. Traditional agencies charge $15,000–$40,000. The Ruins AI provides custom production-grade React & Next.js platforms starting from $1,500 to $4,500, delivering sub-second speed, 100% code ownership, and enterprise-grade search indexing.",
+  },
+  {
+    q: "Can AI really build a website or web app for me? Why do some AI builders fail?",
+    a: "AI site builders excel at generating quick landing mockups, but fail at production requirements: complex state logic, scalable databases, secure authentication, external API webhooks, and mobile app synchronization. Furthermore, builders lock you into closed platforms. The Ruins AI uses AI to accelerate development while our engineers architect clean, production-ready code you own completely.",
+  },
+  {
+    q: "Can you actually hire an autonomous AI agent to do work for your business?",
+    a: "Yes. The Ruins AI builds autonomous 24/7 AI agents that qualify incoming leads, book appointments into your calendar, resolve 80%+ of customer support inquiries, and parse candidate resumes. Deployments range from $500 to $3,500 setup with low token costs, replacing tedious manual tasks with 99.9% uptime.",
+  },
+  {
+    q: "How can we automate WhatsApp customer support and booking without getting banned?",
+    a: "Unofficial browser extensions and scrapers violate Meta's terms of service and lead to permanent bans. The Ruins AI configures official Meta Cloud API integrations connected to n8n, Make, and your CRM, allowing 24/7 customer support, appointment scheduling, and automated reminders with zero ban risk.",
+  },
+  {
+    q: "Do I own my website and code if I work with The Ruins AI?",
+    a: "Yes, 100%. Unlike proprietary SaaS builders where you rent your website forever, The Ruins AI delivers complete intellectual property rights, clean GitHub repositories, and zero vendor lock-in. You can host anywhere (Vercel, AWS, Cloudflare).",
+  },
+  {
     q: "How do we get started with The Ruins AI?",
     a: "You can book a strategy call or send an email to hello@theruins.in or call +91 90038 63723. We spend 30 minutes understanding your goals and deliver an actionable technical roadmap within days.",
   },

@@ -242,15 +242,27 @@ function BlogHubPage() {
                 </p>
               </div>
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
-                <h3 className="text-sm font-semibold text-white">Does automated job applying reduce interview callbacks?</h3>
+                <h3 className="text-sm font-semibold text-white">How much does it cost to build a small business website?</h3>
                 <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  Unfiltered spam applying reduces callback percentages because generic resumes get rejected by ATS filters. However, targeted automation that dynamically matches resume keywords increases total interviews by 2-3x.
+                  Under-$500 freelance sites use slow templates with hidden fees. The Ruins AI delivers custom production-ready React & Next.js platforms from $1,500 to $4,500 with sub-second speeds, built-in SEO/AEO, and 100% code ownership.
                 </p>
               </div>
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
-                <h3 className="text-sm font-semibold text-white">How can small business owners automate operations without losing quality?</h3>
+                <h3 className="text-sm font-semibold text-white">Can AI really build a website or web app from scratch?</h3>
                 <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  By building custom intake portals with automated semantic vector screening and calendar routing. This provides 24/7 candidate & customer engagement while filtering low-fit applicants automatically.
+                  AI builders generate simple static mockups, but fail at production databases, authentication, and state management. The Ruins AI pairs AI acceleration with senior software engineers to ship production-grade software you own completely.
+                </p>
+              </div>
+              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
+                <h3 className="text-sm font-semibold text-white">Can you actually hire an autonomous AI agent in 2026?</h3>
+                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
+                  Yes. The Ruins AI builds 24/7 autonomous agents that qualify incoming leads, schedule appointments into calendars, triage 80%+ of customer support tickets, and score job applicant resumes for a 10x ROI.
+                </p>
+              </div>
+              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
+                <h3 className="text-sm font-semibold text-white">How can businesses automate WhatsApp without getting banned?</h3>
+                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
+                  Never use unauthorized browser scrapers. The Ruins AI configures official Meta Cloud API pipelines with n8n and CRM integrations, enabling 24/7 customer support, bookings, and alerts with 100% compliance.
                 </p>
               </div>
             </div>

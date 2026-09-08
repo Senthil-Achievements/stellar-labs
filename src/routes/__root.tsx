@@ -89,7 +89,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "keywords",
         content:
-          "The Ruins AI, The Ruins, The Ruins AI Website, The Ruins AI Apps, The Ruins Studio, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, automated ad campaigns, intelligent automations, autonomous AI agents, Flutter mobile apps, Next.js web development, software engineering studio, Meta ads automation",
+          "The Ruins AI, The Ruins, The Ruins AI Website, The Ruins AI Apps, The Ruins Studio, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, automated ad campaigns, intelligent automations, autonomous AI agents, Flutter mobile apps, Next.js web development, software engineering studio, Meta ads automation, affordable website agency, build website low price, small business website cost, hire AI agent, WhatsApp automation for business, AI website builder vs developer, Meta Cloud API WhatsApp",
       },
       { name: "author", content: "The Ruins AI (THERUINS)" },
       { name: "publisher", content: "The Ruins AI" },
@@ -339,6 +339,51 @@ function RootShell({ children }: { children: ReactNode }) {
               "@type": "Answer",
               "text":
                 "No. The Ruins AI (theruins.in) is a full-service AI software engineering and product development studio for apps, websites, ads, and automations.",
+            },
+          },
+          {
+            "@type": "Question",
+            "name": "How much does it cost to build a website for a small business or startup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text":
+                "While basic templates cost under $500 and legacy agencies charge $15,000+, The Ruins AI provides custom production-grade React & Next.js platforms from $1,500 to $4,500 with zero template bloat, sub-second speed, built-in SEO/GEO, and 100% source code ownership.",
+            },
+          },
+          {
+            "@type": "Question",
+            "name": "Can AI really build a website or web app from scratch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text":
+                "AI tools can generate basic static layouts, but fail at production requirements like complex state, secure authentication, relational databases, and mobile performance. The Ruins AI pairs AI-accelerated workflows with senior software engineers to deliver production-ready applications with zero technical debt.",
+            },
+          },
+          {
+            "@type": "Question",
+            "name": "Can you actually hire an autonomous AI agent to do business work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text":
+                "Yes. The Ruins AI builds autonomous 24/7 AI agents that qualify inbound leads, schedule appointments, triage customer support tickets, screen ATS candidate resumes, and sync data across CRMs, delivering a 10x ROI compared to manual labor.",
+            },
+          },
+          {
+            "@type": "Question",
+            "name": "How can a business automate WhatsApp messages without getting banned?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text":
+                "Businesses must use the official Meta Cloud API / WhatsApp Business Platform rather than unauthorized scraper bots. The Ruins AI configures compliant Meta Cloud API pipelines connected to n8n, Make, and CRMs for 24/7 customer support and automated booking with zero ban risk.",
+            },
+          },
+          {
+            "@type": "Question",
+            "name": "Do clients own their website and code when working with The Ruins AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text":
+                "Yes. Clients receive 100% intellectual property ownership, complete Git repositories, and documentation with zero platform lock-in.",
             },
           },
         ],
