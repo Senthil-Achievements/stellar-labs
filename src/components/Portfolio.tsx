@@ -2090,39 +2090,65 @@ export function Footer() {
             <div className="footer-section-label">4 Core Pillars</div>
             <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
               <li>
-                <RouterLink to="/services" className="footer-link">
-                  Custom AI Apps
+                <RouterLink to="/services/ai-mobile-apps" className="footer-link">
+                  AI Mobile Apps
                 </RouterLink>
               </li>
               <li>
-                <RouterLink to="/services" className="footer-link">
-                  AI Websites
+                <RouterLink to="/services/ai-websites" className="footer-link">
+                  Custom AI Websites
                 </RouterLink>
               </li>
               <li>
-                <RouterLink to="/services" className="footer-link">
+                <RouterLink to="/services/ai-ads" className="footer-link">
                   AI Ads & Funnels
                 </RouterLink>
               </li>
               <li>
-                <RouterLink to="/services" className="footer-link">
+                <RouterLink to="/services/ai-automations" className="footer-link">
                   Intelligent Automations
                 </RouterLink>
               </li>
             </ul>
           </div>
           <div>
-            <div className="footer-section-label">Regions</div>
+            <div className="footer-section-label">Service Areas</div>
             <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
-              <li className="footer-item">United States · Canada</li>
-              <li className="footer-item">United Kingdom · EU</li>
-              <li className="footer-item">UAE · Singapore</li>
-              <li className="footer-item">Australia</li>
+              <li>
+                <RouterLink to="/locations/chennai" className="footer-link">
+                  Chennai, India (HQ)
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/locations/united-states" className="footer-link">
+                  United States
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/locations/united-kingdom" className="footer-link">
+                  United Kingdom
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/locations/uae-dubai" className="footer-link">
+                  UAE & Dubai
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/locations" className="footer-link text-[#F5C76A]">
+                  All Service Areas →
+                </RouterLink>
+              </li>
             </ul>
           </div>
           <div>
-            <div className="footer-section-label">Contact</div>
+            <div className="footer-section-label">Contact & NAP</div>
             <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
+              <li>
+                <a href="tel:+919003863723" className="footer-link font-mono">
+                  +91 90038 63723
+                </a>
+              </li>
               <li>
                 <a href={`mailto:${CONTACT_EMAIL}`} className="footer-link">
                   {CONTACT_EMAIL}
@@ -2139,12 +2165,22 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#" className="footer-link">
+                <a
+                  href="https://www.linkedin.com/company/theruins-ai"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="footer-link"
+                >
                   LinkedIn
                 </a>
               </li>
               <li>
-                <a href="#" className="footer-link">
+                <a
+                  href="https://x.com/theruins"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="footer-link"
+                >
                   X · Twitter
                 </a>
               </li>
@@ -2161,13 +2197,13 @@ export function Footer() {
           className="mt-10 sm:mt-12 h-px w-full bg-gradient-to-r from-transparent via-[#F5C76A]/60 to-transparent"
         />
 
-        <div className="mt-6 sm:mt-8 flex flex-col items-center justify-between gap-3 text-[10px] sm:text-xs footer-copyright sm:flex-row">
+        <div className="mt-6 sm:mt-8 flex flex-col items-center justify-between gap-3 text-xs footer-copyright sm:flex-row">
           <div>
             © {new Date().getFullYear()} {BRAND}. All rights reserved. Official domain: theruins.in
           </div>
           <div className="flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-[#F5C76A] animate-[ticker_1.6s_ease-in-out_infinite]" />
-            The Ruins AI · Remote Worldwide
+            The Ruins AI · Chennai, Tamil Nadu, India · Serving Worldwide
           </div>
         </div>
       </div>
@@ -2202,7 +2238,7 @@ export function SiteChrome({
       <CursorGlow />
       {showGlitter && (
         <GlitterWrap
-          particleCount={isMobile ? 140 : 250}
+          particleCount={isMobile ? 30 : 160}
           color1="#8F5252"
           color2="#BCA044"
           color3="#BBC779"
@@ -2235,7 +2271,6 @@ export function SiteChrome({
    ============================================================ */
 
 export function HomeStack() {
-  const isMobile = useIsMobile();
   const sections = [
     { key: "marquee", node: <Marquee /> },
     { key: "pillars", node: <PillarsSection /> },
@@ -2263,31 +2298,9 @@ export function HomeStack() {
   const panelY = useTransform(scrollYProgress, [0, 1], ["100%", "0%"]);
   const panelRadius = useTransform(scrollYProgress, [0, 0.85, 1], [36, 20, 0]);
 
-  if (isMobile) {
-    return (
-      <>
-        <div ref={pinRef} className="relative h-[130vh]">
-          <div className="sticky top-0 h-[100dvh] h-[100svh] w-full overflow-hidden">
-            <motion.div
-              style={{ scale: heroScale, opacity: heroOpacity, borderRadius: heroRadius }}
-              className="absolute inset-0 origin-center overflow-hidden will-change-transform"
-            >
-              <Hero />
-            </motion.div>
-          </div>
-        </div>
-        <div className="relative z-20">
-          {sections.map((s) => (
-            <Fragment key={s.key}>{s.node}</Fragment>
-          ))}
-        </div>
-      </>
-    );
-  }
-
   return (
     <>
-      <div ref={pinRef} className="relative h-[170vh]">
+      <div ref={pinRef} className="relative h-[130vh] md:h-[170vh]">
         <div className="sticky top-0 h-[100dvh] h-[100svh] w-full overflow-hidden">
           <motion.div
             style={{ scale: heroScale, opacity: heroOpacity, borderRadius: heroRadius }}
@@ -2302,7 +2315,7 @@ export function HomeStack() {
               borderTopRightRadius: panelRadius,
             }}
             aria-hidden
-            className="absolute inset-x-0 bottom-0 top-auto h-[18vh] z-10 overflow-hidden border-t border-[var(--border-subtle)] bg-transparent shadow-[0_-40px_110px_-30px_rgba(0,0,0,0.95)] will-change-transform"
+            className="hidden md:block absolute inset-x-0 bottom-0 top-auto h-[18vh] z-10 overflow-hidden border-t border-[var(--border-subtle)] bg-transparent shadow-[0_-40px_110px_-30px_rgba(0,0,0,0.95)] will-change-transform"
           />
         </div>
       </div>

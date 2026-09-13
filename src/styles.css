@@ -53,6 +53,10 @@
    DARK MODE (default)
    ============================================================ */
 
+html {
+  scrollbar-gutter: stable;
+}
+
 :root {
   --radius: 0.9rem;
 
@@ -1236,7 +1240,7 @@ body.menu-open {
   }
 
   .hero-terminal {
-    font-size: 9px;
+    font-size: 0.75rem;
   }
 
   .hero-terminal-line {
@@ -1255,8 +1259,8 @@ body.menu-open {
 
   /* ---- Section labels ---- */
   .section-label {
-    font-size: 10px;
-    padding: 0.2rem 0.6rem;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.65rem;
   }
 
   /* ---- Buttons: ensure 44px touch targets ---- */
@@ -1286,32 +1290,32 @@ body.menu-open {
 
   /* ---- Hero stat labels ---- */
   .hero-stat-label {
-    font-size: 8px;
+    font-size: 0.6875rem;
   }
 
   .hero-stat-value {
-    font-size: 0.75rem;
+    font-size: 0.875rem;
   }
 
   .hero-stat-desc {
-    font-size: 8px;
+    font-size: 0.6875rem;
   }
 
   /* ---- Case study sections ---- */
   .case-label {
-    font-size: 10px;
+    font-size: 0.75rem;
   }
 
   .case-section-label {
-    font-size: 10px;
+    font-size: 0.75rem;
   }
 
   .case-body {
-    font-size: 0.8125rem;
+    font-size: 0.875rem;
   }
 
   .case-feature {
-    font-size: 0.8125rem;
+    font-size: 0.875rem;
   }
 
   .case-panel {
@@ -1319,16 +1323,16 @@ body.menu-open {
   }
 
   .case-panel-label {
-    font-size: 9px;
+    font-size: 0.6875rem;
   }
 
   .case-panel-body {
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
 
   .case-tech-badge {
-    font-size: 10px;
-    padding: 0.2rem 0.5rem;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.6rem;
   }
 
   /* ---- Hide desktop-only scroll hint ---- */

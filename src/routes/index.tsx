@@ -5,13 +5,12 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       {
-        title:
-          "The Ruins AI (THERUINS) — AI Apps, Websites, Ads & Automations Studio | theruins.in",
+        title: "The Ruins AI — AI Apps, Websites, Ads & Automations",
       },
       {
         name: "description",
         content:
-          "The Ruins AI (theruins.in) is the official AI software engineering studio. We build custom AI mobile apps (Flutter), high-speed websites (Next.js), automated AI ads (Meta/Google), and enterprise workflow automations.",
+          "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
       },
       {
         name: "keywords",
@@ -20,24 +19,24 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "The Ruins AI (THERUINS) — Custom Apps, Websites, Ads & Automations",
+        content: "The Ruins AI — AI Apps, Websites, Ads & Automations",
       },
       {
         property: "og:description",
         content:
-          "The Ruins AI (theruins.in) builds custom AI mobile apps, conversion-engineered websites, automated AI ads, and intelligent enterprise automations.",
+          "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "The Ruins AI (THERUINS) — Custom Apps, Websites, Ads & Automations",
+        content: "The Ruins AI — AI Apps, Websites, Ads & Automations",
       },
       {
         name: "twitter:description",
         content:
-          "The Ruins AI (theruins.in) builds custom AI mobile apps, conversion-engineered websites, automated AI ads, and intelligent enterprise automations.",
+          "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
       },
     ],
     links: [{ rel: "canonical", href: "https://theruins.in/" }],

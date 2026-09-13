@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agentskills.org/schema/v1.json",
+  "name": "theruins-ai-skills",
+  "title": "The Ruins AI Agent Skills Index",
+  "description": "Exposes standardized agent skills and tool capabilities provided by The Ruins AI studio (theruins.in).",
+  "version": "1.0.0",
+  "skills": [
+    {
+      "id": "consult-ai-apps",
+      "name": "Consult AI Apps",
+      "description": "Review custom mobile app architectures (iOS/Android with Flutter), LLM vector integrations, and offline inference capabilities.",
+      "category": "engineering",
+      "endpoint": "https://theruins.in/services",
+      "input": {
+        "platform": "ios | android | cross-platform",
+        "features": "array of strings"
+      }
+    },
+    {
+      "id": "consult-ai-websites",
+      "name": "Consult AI Websites",
+      "description": "Audit web platforms for sub-second Core Web Vitals, conversion engineering, and Next.js / React 19 architecture.",
+      "category": "engineering",
+      "endpoint": "https://theruins.in/services",
+      "input": {
+        "url": "string"
+      }
+    },
+    {
+      "id": "consult-ai-ads",
+      "name": "Consult AI Ads & Creative Scaling",
+      "description": "Explore autonomous multi-angle ad copywriting and dynamic Meta/Google creative generation.",
+      "category": "marketing",
+      "endpoint": "https://theruins.in/services"
+    },
+    {
+      "id": "consult-workflow-automations",
+      "name": "Consult Workflow Automations & AI Agents",
+      "description": "Design 24/7 autonomous agents, ATS candidate screening pipelines, and WhatsApp Meta Cloud API integrations.",
+      "category": "automation",
+      "endpoint": "https://theruins.in/services"
+    },
+    {
+      "id": "book-discovery-call",
+      "name": "Book Engineering Strategy Call",
+      "description": "Schedule a direct consultation with The Ruins AI engineering team for project estimation and execution roadmaps.",
+      "category": "scheduling",
+      "endpoint": "https://theruins.in/contact"
+    }
+  ]
+}

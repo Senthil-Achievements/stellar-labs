@@ -5,12 +5,12 @@ export const Route = createFileRoute("/work")({
   head: () => ({
     meta: [
       {
-        title: "Featured Apps, Websites & AI Case Studies — The Ruins AI (THERUINS)",
+        title: "Case Studies & Work — The Ruins AI Studio",
       },
       {
         name: "description",
         content:
-          "Explore shipped digital products, custom AI mobile apps, web platforms, and automated systems by The Ruins AI: BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, and Vastra & Co.",
+          "Explore shipped digital products, custom AI mobile apps, web platforms, and automated systems engineered by The Ruins AI studio.",
       },
       {
         name: "keywords",
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/work")({
       },
       {
         property: "og:title",
-        content: "Featured Apps, Websites & AI Case Studies — The Ruins AI",
+        content: "Case Studies & Work — The Ruins AI Studio",
       },
       {
         property: "og:description",
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/work")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Featured Apps, Websites & AI Case Studies — The Ruins AI",
+        content: "Case Studies & Work — The Ruins AI Studio",
       },
       {
         name: "twitter:description",
@@ -47,7 +47,18 @@ export const Route = createFileRoute("/work")({
 function WorkPage() {
   return (
     <SiteChrome>
-      <div className="pt-32">
+      <div className="pt-24 sm:pt-32">
+        <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-4 sm:pt-8 pb-4">
+          <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
+            <span>Shipped Products & Case Studies</span>
+          </div>
+          <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
+            Featured Case Studies & <span className="text-gradient-accent">Shipped Work</span>
+          </h1>
+          <p className="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
+            Explore verified mobile applications, high-converting platforms, and intelligent automations delivered by The Ruins AI studio.
+          </p>
+        </div>
         <Work />
         <Testimonials />
       </div>

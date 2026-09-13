@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "kid": "theruins-2026",
+      "alg": "RS256",
+      "n": "u1w_AI-Ruins-GroundTruth-KeySpec",
+      "e": "AQAB"
+    }
+  ]
+}

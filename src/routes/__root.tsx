@@ -78,25 +78,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
-        title:
-          "The Ruins AI (THERUINS) — AI Apps, Websites, Ads & Automations Studio | theruins.in",
+        title: "The Ruins AI — AI Apps, Websites, Ads & Automations",
       },
       {
         name: "description",
         content:
-          "The Ruins AI (THERUINS) is the official AI software startup studio at theruins.in. We engineer custom AI mobile apps (Flutter), high-speed websites (Next.js), automated AI ads (Meta/Google), and intelligent enterprise automations.",
+          "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
       },
       {
         name: "keywords",
         content:
-          "The Ruins AI, The Ruins, The Ruins AI Website, The Ruins AI Apps, The Ruins Studio, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, automated ad campaigns, intelligent automations, autonomous AI agents, Flutter mobile apps, Next.js web development, software engineering studio, Meta ads automation, affordable website agency, build website low price, small business website cost, hire AI agent, WhatsApp automation for business, AI website builder vs developer, Meta Cloud API WhatsApp",
+          "The Ruins AI, The Ruins, The Ruins AI Website, The Ruins AI Apps, The Ruins Studio, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, automated ad campaigns, intelligent automations, autonomous AI agents, Flutter mobile apps, Next.js web development, software engineering studio",
       },
       { name: "author", content: "The Ruins AI (THERUINS)" },
       { name: "publisher", content: "The Ruins AI" },
       { name: "ai-content-declaration", content: "The Ruins AI official website - Software Engineering & AI Studio" },
       { name: "entity:name", content: "The Ruins AI" },
       { name: "entity:url", content: "https://theruins.in/" },
-      { name: "entity:disambiguation", content: "The Ruins AI (theruins.in) is an official AI engineering studio for Apps, Websites, Ads, and Automations. It is not an image generator of ruins." },
+      { name: "entity:disambiguation", content: "The Ruins AI (theruins.in) is an official AI engineering studio for Apps, Websites, Ads, and Automations." },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
       { name: "googlebot", content: "index, follow, max-snippet:-1, max-image-preview:large" },
       { name: "bingbot", content: "index, follow, max-snippet:-1, max-image-preview:large" },
@@ -106,34 +105,34 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "ICBM", content: "13.0827, 80.2707" },
       { name: "theme-color", content: "#0B0D12" },
       { name: "google-site-verification", content: "eVIySESIDtP8QQjRBde9c_lMWFbBI7BP-b61db3iSOU" },
-      { property: "og:site_name", content: "The Ruins AI (THERUINS) — Official AI Studio" },
+      { property: "og:site_name", content: "The Ruins AI (THERUINS)" },
       { property: "og:locale", content: "en_US" },
       {
         property: "og:title",
-        content: "The Ruins AI (THERUINS) — AI Apps, Websites, Ads & Automations Studio",
+        content: "The Ruins AI — AI Apps, Websites, Ads & Automations",
       },
       {
         property: "og:description",
         content:
-          "The Ruins AI (theruins.in) builds custom AI mobile apps, conversion-engineered websites, automated AI ads, and intelligent enterprise automations.",
+          "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://theruins.in/" },
       { property: "og:image", content: "https://theruins.in/og-image.svg" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
-      { property: "og:image:alt", content: "The Ruins AI — Custom Apps, Websites, Ads & Automations Studio" },
+      { property: "og:image:alt", content: "The Ruins AI — Custom Apps, Websites, Ads & Automations" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@theruins" },
       { name: "twitter:creator", content: "@theruins" },
       {
         name: "twitter:title",
-        content: "The Ruins AI (THERUINS) — AI Apps, Websites, Ads & Automations Studio",
+        content: "The Ruins AI — AI Apps, Websites, Ads & Automations",
       },
       {
         name: "twitter:description",
         content:
-          "The Ruins AI (theruins.in) builds custom AI mobile apps, conversion-engineered websites, automated AI ads, and intelligent enterprise automations.",
+          "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
       },
       { name: "twitter:image", content: "https://theruins.in/og-image.svg" },
       { name: "revisit-after", content: "2 days" },
@@ -145,6 +144,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "manifest", href: "/site.webmanifest" },
       { rel: "canonical", href: "https://theruins.in/" },
+      { rel: "service-desc", href: "/.well-known/api-catalog" },
+      { rel: "alternate", type: "text/markdown", href: "/llms.txt" },
+      { rel: "service-meta", href: "/.well-known/mcp/server.json" },
+      { rel: "authorization-server", href: "/.well-known/oauth-authorization-server" },
+      { rel: "jwks", href: "/.well-known/jwks.json" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       {
         rel: "preconnect",
@@ -152,8 +156,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         crossOrigin: "anonymous",
       },
       {
+        rel: "preload",
+        as: "style",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
+      },
+      {
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
+        media: "print",
+        onLoad: "this.media='all'",
       },
     ],
   }),
@@ -235,11 +246,36 @@ function RootShell({ children }: { children: ReactNode }) {
         "@type": "ProfessionalService",
         "@id": "https://theruins.in/#service",
         "name": "The Ruins AI — Software Engineering & AI Studio",
+        "legalName": "The Ruins AI Software Studio",
         "url": "https://theruins.in/",
         "priceRange": "$$$",
         "email": "hello@theruins.in",
         "telephone": "+919003863723",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Chennai Central",
+          "addressLocality": "Chennai",
+          "addressRegion": "Tamil Nadu",
+          "postalCode": "600001",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "13.0827",
+          "longitude": "80.2707"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "09:00",
+            "closes": "19:00"
+          }
+        ],
         "areaServed": [
+          "Chennai",
+          "Tamil Nadu",
+          "India",
           "United States",
           "United Kingdom",
           "Canada",
@@ -428,6 +464,46 @@ function RootShell({ children }: { children: ReactNode }) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/mcp+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              $schema: "https://modelcontextprotocol.io/schema/server-card.json",
+              name: "theruins-in-browser",
+              version: "1.0.0",
+              description: "WebMCP in-browser tools for The Ruins AI studio platform",
+              tools: [
+                {
+                  name: "get_services_catalog",
+                  description: "Retrieve engineering services: Apps, Websites, Ads, Automations",
+                  parameters: {
+                    type: "object",
+                    properties: {
+                      pillar: {
+                        type: "string",
+                        enum: ["apps", "websites", "ads", "automations", "all"],
+                      },
+                    },
+                  },
+                },
+                {
+                  name: "book_strategy_call",
+                  description:
+                    "Schedule a 30-minute technical roadmap call with senior engineers",
+                  parameters: {
+                    type: "object",
+                    properties: {
+                      name: { type: "string" },
+                      email: { type: "string" },
+                      project: { type: "string" },
+                    },
+                    required: ["name", "email"],
+                  },
+                },
+              ],
+            }),
+          }}
         />
       </head>
       <body>

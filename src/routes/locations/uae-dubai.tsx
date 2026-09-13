@@ -1,0 +1,143 @@
+import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
+import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
+import { Sparkles, Clock, CheckCircle2, ArrowLeft, Building2, Zap } from "lucide-react";
+
+export const Route = createFileRoute("/locations/uae-dubai")({
+  head: () => ({
+    meta: [
+      {
+        title: "AI Software Studio in Dubai & UAE — The Ruins AI",
+      },
+      {
+        name: "description",
+        content:
+          "Custom AI apps, Next.js web platforms, and automated business workflows for Dubai, Abu Dhabi, and UAE enterprises engineered by The Ruins AI.",
+      },
+      {
+        name: "keywords",
+        content:
+          "AI software development Dubai, UAE software engineering studio, custom apps Abu Dhabi, Next.js agency Dubai, AI automations Middle East, The Ruins AI Dubai",
+      },
+      {
+        property: "og:title",
+        content: "AI Software Studio in Dubai & UAE — The Ruins AI",
+      },
+      {
+        property: "og:description",
+        content:
+          "High-performance custom AI applications and autonomous workflow automations engineered for leaders across the United Arab Emirates.",
+      },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://theruins.in/locations/uae-dubai" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: "https://theruins.in/locations/uae-dubai" }],
+  }),
+  component: UaeDubaiLocationPage,
+});
+
+function UaeDubaiLocationPage() {
+  const uaeFeatures = [
+    {
+      title: "GST Timezone Alignment",
+      desc: "Nearly zero timezone difference with our Chennai engineering core (only 1.5 hours gap), ensuring all-day real-time collaboration.",
+      icon: Clock,
+    },
+    {
+      title: "Bespoke AI Platform Engineering",
+      desc: "High-spec, visually extraordinary web and mobile platforms built to match the ambitious aesthetic standards of UAE innovators.",
+      icon: Sparkles,
+    },
+    {
+      title: "Compliant Enterprise Automations",
+      desc: "Official WhatsApp Meta Cloud API customer agents and n8n backend synchronizations tailored for regional compliance.",
+      icon: Zap,
+    },
+    {
+      title: "Flexible AED & USD Transactions",
+      desc: "Streamlined corporate onboarding and international contract structures designed for UAE mainland and freezone entities.",
+      icon: Building2,
+    },
+  ];
+
+  return (
+    <SiteChrome>
+      <div className="pt-24 sm:pt-32 pb-24">
+        <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <RouterLink
+            to="/locations"
+            className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Back to Service Areas
+          </RouterLink>
+
+          <div className="mt-6 max-w-3xl">
+            <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
+              <span>MENA Regional Desk · Dubai & Abu Dhabi</span>
+            </div>
+            <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
+              AI Software Studio for <span className="text-gradient-accent">Dubai & UAE</span>
+            </h1>
+            <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
+              Engineering world-class AI mobile apps, sub-second web platforms, and automated workflow pipelines for technology innovators and enterprises across the United Arab Emirates.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <MagneticButton href="/contact" primary>
+                Schedule UAE Consultation
+              </MagneticButton>
+              <MagneticButton href="/work">
+                View Portfolio
+              </MagneticButton>
+            </div>
+          </div>
+
+          <div className="mt-16 sm:mt-24">
+            <FadeUp>
+              <SectionLabel>UAE Regional Capabilities</SectionLabel>
+              <h2 className="mt-3 font-display text-2xl sm:text-4xl font-semibold text-white">
+                Speed, precision, and state-of-the-art engineering
+              </h2>
+            </FadeUp>
+
+            <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
+              {uaeFeatures.map((feat, i) => {
+                const Icon = feat.icon;
+                return (
+                  <div
+                    key={i}
+                    className="glass-card relative rounded-2xl border border-[var(--border-subtle)] p-6 sm:p-8"
+                  >
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/10 text-[#F5C76A]">
+                      <Icon className="h-6 w-6" />
+                    </div>
+                    <h3 className="mt-5 font-display text-xl font-semibold text-white">
+                      {feat.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+                      {feat.desc}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="mt-16 rounded-3xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.8)] p-8 sm:p-12 text-center">
+            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">
+              Build your next AI advantage in the UAE
+            </h2>
+            <p className="mx-auto mt-3 max-w-xl text-sm text-[var(--text-secondary)]">
+              Connect directly with our engineering leadership to architect your custom mobile app, web platform, or automation system.
+            </p>
+            <div className="mt-6 flex justify-center gap-4">
+              <MagneticButton href="/contact" primary>
+                Book Discovery Session
+              </MagneticButton>
+            </div>
+          </div>
+        </div>
+      </div>
+    </SiteChrome>
+  );
+}

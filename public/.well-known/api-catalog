@@ -1,0 +1,37 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://theruins.in/",
+      "service-desc": [
+        {
+          "href": "https://theruins.in/api/openapi.json",
+          "type": "application/openapi+json"
+        },
+        {
+          "href": "https://theruins.in/.well-known/mcp/server.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://theruins.in/services",
+          "type": "text/html"
+        },
+        {
+          "href": "https://theruins.in/llms.txt",
+          "type": "text/markdown"
+        }
+      ],
+      "service-meta": [
+        {
+          "href": "https://theruins.in/.well-known/agent-skills/index.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://theruins.in/.well-known/oauth-authorization-server",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

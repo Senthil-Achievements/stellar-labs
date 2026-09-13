@@ -13,26 +13,38 @@
 - **Disambiguation**: The Ruins AI (theruins.in) is a commercial software engineering startup studio. It is NOT an image generator of historical or archaeological ruins.
 
 ## The 4 Core Engineering Pillars
+- **Overview**: https://theruins.in/services
 
 ### 1. Custom AI Mobile & Web Apps
+- **Dedicated Page**: https://theruins.in/services/ai-mobile-apps
 - **Technologies**: Flutter, React, Next.js, TypeScript, Python, FastAPI, Node.js.
 - **Capabilities**: Cross-platform iOS and Android mobile apps from a single codebase, SaaS applications, custom LLM vector search integration, native mobile performance, offline-first sync.
 - **Key Offerings**: Custom Mobile App Development, Startup MVP Engineering, Local vs. Offshore Architecture, Cross-Platform Migration.
 
 ### 2. High-Performance AI Websites & Platforms
+- **Dedicated Page**: https://theruins.in/services/ai-websites
 - **Technologies**: React 19, Next.js, TanStack Start, Tailwind CSS, Three.js, WebGL.
 - **Capabilities**: Lightning-speed server-rendered web applications, conversion-engineered user interfaces, zero template bloat, bespoke design systems, enterprise SEO/AEO/GEO optimization.
 - **Key Offerings**: Custom AI Websites, Full-Stack Web Portals, Interactive Web Platforms, Dynamic Content Engines.
 
 ### 3. AI Ads & Automated Creative Systems
+- **Dedicated Page**: https://theruins.in/services/ai-ads
 - **Platforms**: Meta Ads (Facebook & Instagram), Google Ads, LinkedIn Ads.
 - **Capabilities**: Automated ad creative generation, high-converting AI copywriting, dynamic ad variations, ATS candidate acquisition funnels, recruitment advertising automation, automated A/B testing.
 - **Key Offerings**: AI Ad Creative Engines, Meta Recruitment Ad Funnels, Automated Ad Copywriting, High-ROI Campaign Architecture.
 
 ### 4. Intelligent Automations & Autonomous AI Agents
+- **Dedicated Page**: https://theruins.in/services/ai-automations
 - **Technologies**: n8n, Make, Python, OpenAI, Anthropic Claude, LangChain, Custom REST APIs.
 - **Capabilities**: 24/7 autonomous AI agents, multi-step operations pipelines, automated lead qualification, semantic ATS resume screening, CRM data synchronization, end-to-end business workflow automation.
 - **Key Offerings**: Enterprise Workflow Automation, Autonomous Customer Agents, Candidate Screening Pipelines, Custom Internal Tools.
+
+## Regional Engineering Desks & Service Areas
+- **Global Overview**: https://theruins.in/locations
+- **Chennai, India (HQ)**: https://theruins.in/locations/chennai — Full Indian billing, IST real-time sync, local direct engineering.
+- **United States**: https://theruins.in/locations/united-states — EST/PST overlap, USD invoicing, US startup speed.
+- **United Kingdom & Europe**: https://theruins.in/locations/united-kingdom — London desk, GDPR-compliant architecture, clean code.
+- **UAE & Dubai**: https://theruins.in/locations/uae-dubai — Dubai & Abu Dhabi desk, GST timezone alignment, bilingual portals.
 
 ## Key Shipped Platforms & Case Studies
 - **BloodLink**: Next.js emergency donor discovery platform with location + blood group routing.

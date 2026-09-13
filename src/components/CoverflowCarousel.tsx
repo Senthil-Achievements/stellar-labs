@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   animate,
   motion,
+  useInView,
   useMotionValue,
   useReducedMotion,
   useTransform,
@@ -628,6 +629,8 @@ export default function CoverflowCarousel(props: Props) {
   );
   const R = Math.max(1, Math.min(RENDER_RANGE, Math.floor(count / 2) - 1));
   const pos = useMotionValue(0);
+  const carouselRef = useRef<HTMLDivElement>(null);
+  const isInView = useInView(carouselRef, { margin: "100px" });
   const isHoveredRef = useRef(false);
   const isDraggingRef = useRef(false);
 
@@ -662,7 +665,7 @@ export default function CoverflowCarousel(props: Props) {
   }, [activeIdx, goToIndex]);
 
   useEffect(() => {
-    if (!autoplay || count <= 1) return;
+    if (!autoplay || count <= 1 || !isInView) return;
     const step = autoplayDirection === "leftToRight" ? -1 : 1;
     const intervalTime = Math.max(2500, (dwell + moveDur) * 1000);
 
@@ -672,7 +675,7 @@ export default function CoverflowCarousel(props: Props) {
     }, intervalTime);
 
     return () => clearInterval(timer);
-  }, [autoplay, autoplayDirection, count, dwell, moveDur]);
+  }, [autoplay, autoplayDirection, count, dwell, moveDur, isInView]);
 
   useEffect(() => {
     if (isMobile) return;
@@ -691,28 +694,39 @@ export default function CoverflowCarousel(props: Props) {
   }, [goPrev, goNext, isMobile]);
 
   if (!mounted) {
+    const fallbackHeight = isMobile ? 320 : sizing.activeHeight + 60;
     return (
       <div
-        style={{ ...style, position: "relative", width: "100%", height: 260, overflow: "hidden" }}
+        style={{
+          ...style,
+          position: "relative",
+          width: "100%",
+          height: fallbackHeight,
+          minHeight: fallbackHeight,
+          overflow: "hidden",
+        }}
       />
     );
   }
 
   if (isMobile) {
     return (
-      <MobileAnimatedCarousel
-        images={images}
-        radius={radius}
-        renderItem={renderItem}
-        activeIdx={activeIdx}
-        onSelect={goToIndex}
-        isDraggingRef={isDraggingRef}
-      />
+      <div ref={carouselRef} className="w-full">
+        <MobileAnimatedCarousel
+          images={images}
+          radius={radius}
+          renderItem={renderItem}
+          activeIdx={activeIdx}
+          onSelect={goToIndex}
+          isDraggingRef={isDraggingRef}
+        />
+      </div>
     );
   }
 
   return (
     <div
+      ref={carouselRef}
       tabIndex={0}
       role="region"
       aria-roledescription="carousel"

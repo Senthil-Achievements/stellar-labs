@@ -2,6 +2,7 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
+import { handleAgentRequest, RFC_8288_LINK_HEADER } from "./lib/agent-endpoints";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -47,9 +48,35 @@ function isH3SwallowedErrorBody(body: string): boolean {
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      // 1. Intercept AI agent endpoints & content negotiation (Accept: text/markdown)
+      const agentResponse = handleAgentRequest(request);
+      if (agentResponse) {
+        return agentResponse;
+      }
+
+      // 2. Standard SSR application handling
       const handler = await getServerEntry();
-      const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      let response = await handler.fetch(request, env, ctx);
+      response = await normalizeCatastrophicSsrResponse(response);
+
+      // 3. Inject RFC 8288 Link header pointing to discovery metadata on all pages
+      const responseHeaders = new Headers(response.headers);
+      if (!responseHeaders.has("Link")) {
+        responseHeaders.set("Link", RFC_8288_LINK_HEADER);
+      }
+      // Ensure HSTS & standard security headers are present
+      if (!responseHeaders.has("Strict-Transport-Security")) {
+        responseHeaders.set(
+          "Strict-Transport-Security",
+          "max-age=63072000; includeSubDomains; preload",
+        );
+      }
+
+      return new Response(response.body, {
+        status: response.status,
+        statusText: response.statusText,
+        headers: responseHeaders,
+      });
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {

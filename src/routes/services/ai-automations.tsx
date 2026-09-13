@@ -1,0 +1,182 @@
+import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
+import { SiteChrome, FadeUp, MagneticButton, SectionLabel } from "@/components/Portfolio";
+import { Workflow, CheckCircle2, Bot, FileText, MessageSquare, ArrowLeft, ShieldAlert } from "lucide-react";
+
+export const Route = createFileRoute("/services/ai-automations")({
+  head: () => ({
+    meta: [
+      {
+        title: "Enterprise AI Automations & Agents — The Ruins AI",
+      },
+      {
+        name: "description",
+        content:
+          "Deploy 24/7 autonomous AI agents, ATS candidate resume screening pipelines, and WhatsApp Meta Cloud API automations with The Ruins AI.",
+      },
+      {
+        name: "keywords",
+        content:
+          "enterprise AI automations, autonomous AI agents, n8n automations, WhatsApp Meta Cloud API automation, ATS resume screening, The Ruins AI automations",
+      },
+      {
+        property: "og:title",
+        content: "Enterprise AI Automations & Agents — The Ruins AI",
+      },
+      {
+        property: "og:description",
+        content:
+          "Replace repetitive manual workflows with 24/7 intelligent agents, ATS screening, and compliant WhatsApp pipelines.",
+      },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://theruins.in/services/ai-automations" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: "https://theruins.in/services/ai-automations" }],
+  }),
+  component: AiAutomationsPage,
+});
+
+function AiAutomationsPage() {
+  const systems = [
+    {
+      title: "24/7 Autonomous AI Agents",
+      desc: "Deploy intelligent agents that answer complex customer inquiries, qualify inbound leads, and trigger internal business actions without human supervision.",
+      icon: Bot,
+    },
+    {
+      title: "ATS Candidate Resume Screening",
+      desc: "Screen hundreds of resumes against job descriptions in seconds using semantic vector embeddings, scoring candidates on skills rather than buzzwords.",
+      icon: FileText,
+    },
+    {
+      title: "WhatsApp Meta Cloud API Pipelines",
+      desc: "Official Meta-compliant WhatsApp automations for automated appointment scheduling, status notifications, and customer triage with zero ban risk.",
+      icon: MessageSquare,
+    },
+    {
+      title: "Multi-Tool n8n & Python Workflows",
+      desc: "Connect your CRM, database, Slack, Google Sheets, and payment gateways into resilient, self-healing operational pipelines.",
+      icon: Workflow,
+    },
+  ];
+
+  const deliverables = [
+    "Custom n8n or Python serverless automation architecture",
+    "Official Meta Cloud API & WhatsApp Business verification setup",
+    "OpenAI / Anthropic Claude agent system prompt engineering & guardrails",
+    "Real-time webhook routing with error-handling and dead-letter queues",
+    "Comprehensive monitoring dashboard and execution logs",
+    "Full handover and training session for your internal team",
+  ];
+
+  return (
+    <SiteChrome>
+      <div className="pt-24 sm:pt-32 pb-24">
+        <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <RouterLink
+            to="/services"
+            className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Back to All Services
+          </RouterLink>
+
+          <div className="mt-6 max-w-3xl">
+            <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
+              <span>Pillar 04 · Workflow Automations</span>
+            </div>
+            <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
+              Enterprise AI Automations & <span className="text-gradient-accent">Intelligent Agents</span>
+            </h1>
+            <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
+              Automate repetitive operations, screen job applicants instantly, and engage customers around the clock with autonomous AI agents and compliant WhatsApp Meta Cloud API pipelines.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <MagneticButton href="tel:+919003863723" primary>
+                Book Automation Call
+              </MagneticButton>
+              <MagneticButton href="/work">
+                View Automations & Case Studies
+              </MagneticButton>
+            </div>
+          </div>
+
+          <div className="mt-16 sm:mt-24">
+            <FadeUp>
+              <SectionLabel>Core Automation Workflows</SectionLabel>
+              <h2 className="mt-3 font-display text-2xl sm:text-4xl font-semibold text-white">
+                Eliminate operational busywork with intelligent systems
+              </h2>
+            </FadeUp>
+
+            <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
+              {systems.map((s, i) => {
+                const Icon = s.icon;
+                return (
+                  <div
+                    key={i}
+                    className="glass-card relative rounded-2xl border border-[var(--border-subtle)] p-6 sm:p-8"
+                  >
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/10 text-[#F5C76A]">
+                      <Icon className="h-6 w-6" />
+                    </div>
+                    <h3 className="mt-5 font-display text-xl font-semibold text-white">
+                      {s.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+                      {s.desc}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="mt-16 rounded-3xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.8)] p-8 sm:p-12">
+            <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+              <div className="max-w-xl">
+                <span className="text-xs font-mono uppercase tracking-widest text-[#F5C76A]">
+                  Automation Sprint
+                </span>
+                <h2 className="mt-2 font-display text-2xl sm:text-3xl font-semibold text-white">
+                  Fast deployment with 10x ROI
+                </h2>
+                <p className="mt-3 text-sm text-[var(--text-secondary)]">
+                  Save hundreds of team hours every month with autonomous agents running 24/7 on self-hosted or cloud infrastructure.
+                </p>
+              </div>
+              <div className="shrink-0 font-mono text-center sm:text-right">
+                <div className="text-xs text-[var(--text-muted)]">Workflow Sprint</div>
+                <div className="text-2xl sm:text-3xl font-bold text-[#F5C76A]">$800 – $3,500</div>
+                <div className="text-xs text-[var(--text-muted)] mt-1">1 to 3 week rollout</div>
+              </div>
+            </div>
+
+            <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {deliverables.map((d, i) => (
+                <div key={i} className="flex items-center gap-3 text-xs sm:text-sm text-white/90">
+                  <CheckCircle2 className="h-4 w-4 shrink-0 text-[#F5C76A]" />
+                  <span>{d}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-16 text-center">
+            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">
+              Ready to automate your team's repetitive busywork?
+            </h2>
+            <p className="mx-auto mt-3 max-w-xl text-sm text-[var(--text-secondary)]">
+              Schedule a 30-minute technical workflow audit with our engineering team to identify high-ROI automation targets.
+            </p>
+            <div className="mt-6 flex justify-center gap-4">
+              <MagneticButton href="/contact" primary>
+                Schedule Automation Audit
+              </MagneticButton>
+            </div>
+          </div>
+        </div>
+      </div>
+    </SiteChrome>
+  );
+}

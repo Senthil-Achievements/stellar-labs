@@ -5,19 +5,19 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       {
-        title: "About The Ruins AI (THERUINS) — Official AI Studio & Engineering Philosophy",
+        title: "About Us — The Ruins AI | Engineering Philosophy",
       },
       {
         name: "description",
         content:
-          "Learn how The Ruins AI (theruins.in) combines software engineering, artificial intelligence, and rapid execution to build high-impact Apps, Websites, Ads, and Automations for businesses globally.",
+          "Learn how The Ruins AI combines software engineering and artificial intelligence to build high-impact apps, websites, ads, and automations.",
       },
       {
         name: "keywords",
         content:
           "about The Ruins AI, THERUINS team, AI startup studio, software engineering studio, AI engineering philosophy, Apps Websites Ads Automations",
       },
-      { property: "og:title", content: "About The Ruins AI (THERUINS) — Official AI Studio" },
+      { property: "og:title", content: "About Us — The Ruins AI | Engineering Philosophy" },
       {
         property: "og:description",
         content:
@@ -36,6 +36,17 @@ function AboutPage() {
   return (
     <SiteChrome>
       <div className="pt-24 sm:pt-32">
+        <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-4 sm:pt-8 pb-4">
+          <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
+            <span>Studio & Philosophy</span>
+          </div>
+          <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
+            About The Ruins AI — <span className="text-gradient-accent">Engineering Philosophy</span>
+          </h1>
+          <p className="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
+            How The Ruins AI pairs deep software engineering with artificial intelligence to build custom apps, websites, ads, and automations.
+          </p>
+        </div>
         <EntityFactsheet />
         <WhyUs />
         <Industries />

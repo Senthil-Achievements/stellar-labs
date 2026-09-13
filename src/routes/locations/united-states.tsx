@@ -1,0 +1,143 @@
+import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
+import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
+import { Globe, DollarSign, Shield, Clock, CheckCircle2, ArrowLeft, ArrowRight } from "lucide-react";
+
+export const Route = createFileRoute("/locations/united-states")({
+  head: () => ({
+    meta: [
+      {
+        title: "Custom AI Software Studio for US Startups — The Ruins AI",
+      },
+      {
+        name: "description",
+        content:
+          "Custom Flutter mobile apps, Next.js web platforms, and AI ad funnels for US founders in NYC, SF, Austin, and Miami engineered by The Ruins AI.",
+      },
+      {
+        name: "keywords",
+        content:
+          "US startup software studio, AI software engineering USA, Flutter development US, Next.js development agency New York, San Francisco AI studio, The Ruins AI USA",
+      },
+      {
+        property: "og:title",
+        content: "Custom AI Software Studio for US Startups — The Ruins AI",
+      },
+      {
+        property: "og:description",
+        content:
+          "High-speed custom AI software, apps, and automations for American founders and venture-backed scaleups.",
+      },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://theruins.in/locations/united-states" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: "https://theruins.in/locations/united-states" }],
+  }),
+  component: UnitedStatesLocationPage,
+});
+
+function UnitedStatesLocationPage() {
+  const usFeatures = [
+    {
+      title: "EST & PST Timezone Overlap",
+      desc: "Daily morning standups and real-time Slack coordination aligned with North American business hours.",
+      icon: Clock,
+    },
+    {
+      title: "USD Billing & Clear Invoicing",
+      desc: "Transparent fixed-scope sprints billed in USD via Stripe or standard US domestic wire with zero currency friction.",
+      icon: DollarSign,
+    },
+    {
+      title: "100% US IP Ownership",
+      desc: "All source code, design assets, and intellectual property transfer automatically to your US entity upon milestone sign-off.",
+      icon: Shield,
+    },
+    {
+      title: "Silicon Valley Engineering Standard",
+      desc: "Sub-second Core Web Vitals, modular Clean Architecture, and enterprise-grade security ready for seed & Series A due diligence.",
+      icon: Globe,
+    },
+  ];
+
+  return (
+    <SiteChrome>
+      <div className="pt-24 sm:pt-32 pb-24">
+        <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <RouterLink
+            to="/locations"
+            className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Back to Service Areas
+          </RouterLink>
+
+          <div className="mt-6 max-w-3xl">
+            <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
+              <span>North America Service Desk · US Startups & Scaleups</span>
+            </div>
+            <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
+              Custom AI Software Studio for <span className="text-gradient-accent">US Startups</span>
+            </h1>
+            <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
+              We partner with founders across New York, San Francisco, Austin, and Miami to engineer custom AI mobile apps, high-speed Next.js platforms, and autonomous marketing systems in 2 to 6 week sprints.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <MagneticButton href="/contact" primary>
+                Schedule US Discovery Call
+              </MagneticButton>
+              <MagneticButton href="/work">
+                View Shipped Work
+              </MagneticButton>
+            </div>
+          </div>
+
+          <div className="mt-16 sm:mt-24">
+            <FadeUp>
+              <SectionLabel>US Client Experience</SectionLabel>
+              <h2 className="mt-3 font-display text-2xl sm:text-4xl font-semibold text-white">
+                Engineered for American venture speed and quality
+              </h2>
+            </FadeUp>
+
+            <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
+              {usFeatures.map((feat, i) => {
+                const Icon = feat.icon;
+                return (
+                  <div
+                    key={i}
+                    className="glass-card relative rounded-2xl border border-[var(--border-subtle)] p-6 sm:p-8"
+                  >
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/10 text-[#F5C76A]">
+                      <Icon className="h-6 w-6" />
+                    </div>
+                    <h3 className="mt-5 font-display text-xl font-semibold text-white">
+                      {feat.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+                      {feat.desc}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="mt-16 rounded-3xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.8)] p-8 sm:p-12 text-center">
+            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">
+              Launch your next digital product with high velocity
+            </h2>
+            <p className="mx-auto mt-3 max-w-xl text-sm text-[var(--text-secondary)]">
+              Talk directly with senior software engineers. Get a comprehensive technical proposal and sprint breakdown within 24 hours.
+            </p>
+            <div className="mt-6 flex justify-center gap-4">
+              <MagneticButton href="/contact" primary>
+                Get Started Today
+              </MagneticButton>
+            </div>
+          </div>
+        </div>
+      </div>
+    </SiteChrome>
+  );
+}

@@ -8,13 +8,38 @@ const ShaderGradient = lazy(() =>
 );
 
 export default function ShaderBackground({ className = "" }: { className?: string }) {
-  const [mounted, setMounted] = useState(false);
+  const [loadShader, setLoadShader] = useState(false);
   const [visible, setVisible] = useState(true);
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const raf = requestAnimationFrame(() => setMounted(true));
-    return () => cancelAnimationFrame(raf);
+    if (typeof window === "undefined") return;
+    // Strictly disable on mobile screens (< 768px) or when reduced motion is preferred
+    const isMobile = window.innerWidth < 768;
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (isMobile || prefersReducedMotion) {
+      return;
+    }
+
+    // On desktop, defer until main thread is idle (post-hydration)
+    let idleId: number | undefined;
+    const timer = setTimeout(() => {
+      if ("requestIdleCallback" in window) {
+        idleId = (window as unknown as { requestIdleCallback: (cb: () => void, opts: { timeout: number }) => number }).requestIdleCallback(
+          () => setLoadShader(true),
+          { timeout: 3000 },
+        );
+      } else {
+        setLoadShader(true);
+      }
+    }, 1200);
+
+    return () => {
+      clearTimeout(timer);
+      if (idleId && "cancelIdleCallback" in window) {
+        (window as unknown as { cancelIdleCallback: (id: number) => void }).cancelIdleCallback(idleId);
+      }
+    };
   }, []);
 
   // Pause WebGL scene when scrolled off-screen
@@ -29,14 +54,15 @@ export default function ShaderBackground({ className = "" }: { className?: strin
     return () => io.disconnect();
   }, []);
 
-  if (!mounted) return null;
-
   return (
     <div
       ref={containerRef}
       className={`pointer-events-none absolute inset-0 overflow-hidden contain-strict ${className}`}
     >
-      {visible && (
+      {/* High-performance CSS ambient golden glow for mobile and initial paint */}
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(245,199,106,0.14),transparent_65%)]" />
+
+      {loadShader && visible && (
         <Suspense fallback={null}>
           <ShaderGradientCanvas style={{ width: "100%", height: "100%" }} pixelDensity={1} fov={45}>
             <ShaderGradient

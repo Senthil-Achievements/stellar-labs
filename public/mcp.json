@@ -1,0 +1,75 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schema/server-card.json",
+  "name": "theruins-ai",
+  "title": "The Ruins AI Studio MCP Server",
+  "description": "Model Context Protocol server for The Ruins AI (theruins.in). Enables AI agents to discover software engineering services, query architecture specs, inspect case studies, and book strategy sessions.",
+  "version": "1.0.0",
+  "homepage": "https://theruins.in",
+  "repository": "https://github.com/Senthil-Achievements/stellar-labs",
+  "author": {
+    "name": "The Ruins AI",
+    "email": "hello@theruins.in",
+    "url": "https://theruins.in"
+  },
+  "transport": {
+    "type": "sse",
+    "url": "https://theruins.in/api/mcp/sse"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": true
+  },
+  "tools": [
+    {
+      "name": "get_services_catalog",
+      "description": "Returns the full scope of engineering services: Flutter mobile apps, Next.js web development, automated Meta/Google AI ads, and enterprise automations.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "pillar": {
+            "type": "string",
+            "enum": ["apps", "websites", "ads", "automations", "all"],
+            "description": "The specific engineering discipline to query"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_case_studies",
+      "description": "Retrieves verified case studies including BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, and Vastra & Co.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "book_strategy_call",
+      "description": "Schedules a 30-minute technical roadmap call with The Ruins AI senior software engineers.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "email": { "type": "string" },
+          "project_description": { "type": "string" },
+          "estimated_budget": { "type": "string" }
+        },
+        "required": ["name", "email", "project_description"]
+      }
+    }
+  ],
+  "resources": [
+    {
+      "uri": "theruins://entity/factsheet",
+      "name": "Official Entity Factsheet",
+      "description": "Authoritative entity and knowledge ground-truth for The Ruins AI",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "theruins://documentation/llms",
+      "name": "LLM Full Documentation",
+      "description": "Comprehensive markdown documentation for large language models",
+      "mimeType": "text/markdown"
+    }
+  ]
+}

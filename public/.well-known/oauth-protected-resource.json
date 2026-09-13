@@ -1,0 +1,14 @@
+{
+  "resource": "https://theruins.in",
+  "authorization_servers": [
+    "https://theruins.in"
+  ],
+  "scopes_supported": [
+    "agent:read",
+    "agent:act"
+  ],
+  "bearer_methods_supported": [
+    "header"
+  ],
+  "resource_documentation": "https://theruins.in/services"
+}

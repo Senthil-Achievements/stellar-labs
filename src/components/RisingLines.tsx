@@ -135,12 +135,33 @@ export default function RisingLines(userProps: Props) {
 
     const getHorizonY = (h: number) => h - 1;
 
+    const isMobile = window.innerWidth < 768;
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (prefersReducedMotion) return;
+
+    // Pre-render blob glow sprite to eliminate ctx.createRadialGradient allocations inside loop
+    const blobSprite = document.createElement("canvas");
+    blobSprite.width = 64;
+    blobSprite.height = 64;
+    const bCtx = blobSprite.getContext("2d");
+    const updateBlobSprite = (cp: [number, number, number]) => {
+      if (!bCtx) return;
+      bCtx.clearRect(0, 0, 64, 64);
+      const g = bCtx.createRadialGradient(32, 32, 0, 32, 32, 32);
+      g.addColorStop(0, `rgba(${cp[0]},${cp[1]},${cp[2]},1)`);
+      g.addColorStop(0.4, `rgba(${cp[0]},${cp[1]},${cp[2]},0.45)`);
+      g.addColorStop(1, `rgba(${cp[0]},${cp[1]},${cp[2]},0)`);
+      bCtx.fillStyle = g;
+      bCtx.fillRect(0, 0, 64, 64);
+    };
+    updateBlobSprite(cParticleDark);
+
     const initParticles = () => {
       const { w, h } = sizeRef.current;
       const area = w * h;
       const refArea = 800 * 400;
       const target = Math.max(0, Math.floor((particles * area) / refArea));
-      particleCount = Math.min(target, 4000);
+      particleCount = isMobile ? Math.min(target, 45) : Math.min(target, 4000);
       pX = new Float32Array(particleCount);
       pY = new Float32Array(particleCount);
       pVY = new Float32Array(particleCount);
@@ -155,7 +176,7 @@ export default function RisingLines(userProps: Props) {
       }
 
       const blobTarget = Math.max(0, Math.floor(target * 0.3));
-      blobCount = Math.min(blobTarget, 1200);
+      blobCount = isMobile ? Math.min(blobTarget, 20) : Math.min(blobTarget, 1200);
       bX = new Float32Array(blobCount);
       bY = new Float32Array(blobCount);
       bVY = new Float32Array(blobCount);
@@ -190,12 +211,19 @@ export default function RisingLines(userProps: Props) {
     const ro = new ResizeObserver((entries) => resize(entries[0]));
     ro.observe(container);
 
+    let lastTheme = themeRef.current;
+
     const drawFrame = (deltaSec: number) => {
       const { w, h } = sizeRef.current;
       const dt = Math.max(0.001, Math.min(0.05, deltaSec));
       const horizonY = getHorizonY(h);
       const isLight = themeRef.current === "light";
       const cParticle = isLight ? cParticleLight : cParticleDark;
+
+      if (lastTheme !== themeRef.current) {
+        lastTheme = themeRef.current;
+        updateBlobSprite(cParticle);
+      }
 
       ctx.globalCompositeOperation = "source-over";
       if (isLight) {
@@ -249,22 +277,18 @@ export default function RisingLines(userProps: Props) {
         const cx = bX[i];
         const cy = bY[i];
         const r = bR[i];
-        const bGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, r);
         const aClamped = Math.min(1, a);
-        bGrad.addColorStop(0, `rgba(${cParticle[0]},${cParticle[1]},${cParticle[2]},${aClamped})`);
-        bGrad.addColorStop(
-          0.4,
-          `rgba(${cParticle[0]},${cParticle[1]},${cParticle[2]},${aClamped * 0.45})`,
-        );
-        bGrad.addColorStop(1, `rgba(${cParticle[0]},${cParticle[1]},${cParticle[2]},0)`);
-        ctx.fillStyle = bGrad;
-        ctx.fillRect(cx - r, cy - r, r * 2, r * 2);
+
+        ctx.globalAlpha = aClamped;
+        ctx.drawImage(blobSprite, cx - r, cy - r, r * 2, r * 2);
+
         if (r > 2.5) {
           ctx.fillStyle = `rgba(255,255,255,${aClamped})`;
           ctx.fillRect(Math.floor(cx), Math.floor(cy), 1, 1);
         }
       }
 
+      ctx.fillStyle = `rgb(${cParticle[0]},${cParticle[1]},${cParticle[2]})`;
       for (let i = 0; i < particleCount; i++) {
         const effVy = pVY[i] * (1.0 + riseSpeedMul);
         pY[i] -= effVy * dt;
@@ -282,29 +306,28 @@ export default function RisingLines(userProps: Props) {
         const py = Math.floor(pY[i]);
         const lineHeight = pHeight[i];
         const aClamped = Math.min(1, a);
-        const sGrad = ctx.createLinearGradient(0, py, 0, py + lineHeight);
-        sGrad.addColorStop(0, `rgba(${cParticle[0]},${cParticle[1]},${cParticle[2]},0)`);
-        sGrad.addColorStop(
-          0.7,
-          `rgba(${cParticle[0]},${cParticle[1]},${cParticle[2]},${aClamped})`,
-        );
-        sGrad.addColorStop(1, `rgba(${cParticle[0]},${cParticle[1]},${cParticle[2]},${aClamped})`);
-        ctx.fillStyle = sGrad;
+
+        ctx.globalAlpha = aClamped * 0.85;
         ctx.fillRect(px, py, 1, lineHeight);
       }
+      ctx.globalAlpha = 1;
     };
 
-    const isMobile = window.innerWidth < 768;
     const TARGET_FPS = isMobile ? 30 : 60;
     const FRAME_MS = 1000 / TARGET_FPS;
 
-    // Pause expensive draw when container is scrolled off-screen
+    // Pause expensive draw when container is scrolled off-screen or tab hidden
     let visible = true;
     const io = new IntersectionObserver(
       ([entry]) => { visible = entry.isIntersecting; },
       { threshold: 0 },
     );
     io.observe(container);
+
+    const onVisChange = () => {
+      visible = !document.hidden;
+    };
+    document.addEventListener("visibilitychange", onVisChange);
 
     let lastT = performance.now();
     const loop = (t: number) => {
@@ -323,6 +346,7 @@ export default function RisingLines(userProps: Props) {
       if (rafRef.current != null) cancelAnimationFrame(rafRef.current);
       ro.disconnect();
       io.disconnect();
+      document.removeEventListener("visibilitychange", onVisChange);
     };
   }, [particles, color, showHorizon, horizonColor, riseSpeed, opacity, horizonOpacity, scale]);
 

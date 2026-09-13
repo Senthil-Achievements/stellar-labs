@@ -13,10 +13,19 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as ProcessRouteImport } from './routes/process'
-import { Route as ServicesRouteImport } from './routes/services'
 import { Route as WorkRouteImport } from './routes/work'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
+import { Route as LocationsIndexRouteImport } from './routes/locations/index'
+import { Route as LocationsChennaiRouteImport } from './routes/locations/chennai'
+import { Route as LocationsUaeDubaiRouteImport } from './routes/locations/uae-dubai'
+import { Route as LocationsUnitedKingdomRouteImport } from './routes/locations/united-kingdom'
+import { Route as LocationsUnitedStatesRouteImport } from './routes/locations/united-states'
+import { Route as ServicesIndexRouteImport } from './routes/services/index'
+import { Route as ServicesAiAdsRouteImport } from './routes/services/ai-ads'
+import { Route as ServicesAiAutomationsRouteImport } from './routes/services/ai-automations'
+import { Route as ServicesAiMobileAppsRouteImport } from './routes/services/ai-mobile-apps'
+import { Route as ServicesAiWebsitesRouteImport } from './routes/services/ai-websites'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -38,11 +47,6 @@ const ProcessRoute = ProcessRouteImport.update({
   path: '/process',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesRoute = ServicesRouteImport.update({
-  id: '/services',
-  path: '/services',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const WorkRoute = WorkRouteImport.update({
   id: '/work',
   path: '/work',
@@ -58,26 +62,94 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
   path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LocationsIndexRoute = LocationsIndexRouteImport.update({
+  id: '/locations/',
+  path: '/locations/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsChennaiRoute = LocationsChennaiRouteImport.update({
+  id: '/locations/chennai',
+  path: '/locations/chennai',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsUaeDubaiRoute = LocationsUaeDubaiRouteImport.update({
+  id: '/locations/uae-dubai',
+  path: '/locations/uae-dubai',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsUnitedKingdomRoute = LocationsUnitedKingdomRouteImport.update({
+  id: '/locations/united-kingdom',
+  path: '/locations/united-kingdom',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsUnitedStatesRoute = LocationsUnitedStatesRouteImport.update({
+  id: '/locations/united-states',
+  path: '/locations/united-states',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesIndexRoute = ServicesIndexRouteImport.update({
+  id: '/services/',
+  path: '/services/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesAiAdsRoute = ServicesAiAdsRouteImport.update({
+  id: '/services/ai-ads',
+  path: '/services/ai-ads',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesAiAutomationsRoute = ServicesAiAutomationsRouteImport.update({
+  id: '/services/ai-automations',
+  path: '/services/ai-automations',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesAiMobileAppsRoute = ServicesAiMobileAppsRouteImport.update({
+  id: '/services/ai-mobile-apps',
+  path: '/services/ai-mobile-apps',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesAiWebsitesRoute = ServicesAiWebsitesRouteImport.update({
+  id: '/services/ai-websites',
+  path: '/services/ai-websites',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/process': typeof ProcessRoute
-  '/services': typeof ServicesRoute
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/locations/chennai': typeof LocationsChennaiRoute
+  '/locations/uae-dubai': typeof LocationsUaeDubaiRoute
+  '/locations/united-kingdom': typeof LocationsUnitedKingdomRoute
+  '/locations/united-states': typeof LocationsUnitedStatesRoute
+  '/services/ai-ads': typeof ServicesAiAdsRoute
+  '/services/ai-automations': typeof ServicesAiAutomationsRoute
+  '/services/ai-mobile-apps': typeof ServicesAiMobileAppsRoute
+  '/services/ai-websites': typeof ServicesAiWebsitesRoute
   '/blog/': typeof BlogIndexRoute
+  '/locations/': typeof LocationsIndexRoute
+  '/services/': typeof ServicesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/process': typeof ProcessRoute
-  '/services': typeof ServicesRoute
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/locations/chennai': typeof LocationsChennaiRoute
+  '/locations/uae-dubai': typeof LocationsUaeDubaiRoute
+  '/locations/united-kingdom': typeof LocationsUnitedKingdomRoute
+  '/locations/united-states': typeof LocationsUnitedStatesRoute
+  '/services/ai-ads': typeof ServicesAiAdsRoute
+  '/services/ai-automations': typeof ServicesAiAutomationsRoute
+  '/services/ai-mobile-apps': typeof ServicesAiMobileAppsRoute
+  '/services/ai-websites': typeof ServicesAiWebsitesRoute
   '/blog': typeof BlogIndexRoute
+  '/locations': typeof LocationsIndexRoute
+  '/services': typeof ServicesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -85,10 +157,19 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/process': typeof ProcessRoute
-  '/services': typeof ServicesRoute
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/locations/chennai': typeof LocationsChennaiRoute
+  '/locations/uae-dubai': typeof LocationsUaeDubaiRoute
+  '/locations/united-kingdom': typeof LocationsUnitedKingdomRoute
+  '/locations/united-states': typeof LocationsUnitedStatesRoute
+  '/services/ai-ads': typeof ServicesAiAdsRoute
+  '/services/ai-automations': typeof ServicesAiAutomationsRoute
+  '/services/ai-mobile-apps': typeof ServicesAiMobileAppsRoute
+  '/services/ai-websites': typeof ServicesAiWebsitesRoute
   '/blog/': typeof BlogIndexRoute
+  '/locations/': typeof LocationsIndexRoute
+  '/services/': typeof ServicesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -97,30 +178,57 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/process'
-    | '/services'
     | '/work'
     | '/blog/$slug'
+    | '/locations/chennai'
+    | '/locations/uae-dubai'
+    | '/locations/united-kingdom'
+    | '/locations/united-states'
+    | '/services/ai-ads'
+    | '/services/ai-automations'
+    | '/services/ai-mobile-apps'
+    | '/services/ai-websites'
     | '/blog/'
+    | '/locations/'
+    | '/services/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
     | '/contact'
     | '/process'
-    | '/services'
     | '/work'
     | '/blog/$slug'
+    | '/locations/chennai'
+    | '/locations/uae-dubai'
+    | '/locations/united-kingdom'
+    | '/locations/united-states'
+    | '/services/ai-ads'
+    | '/services/ai-automations'
+    | '/services/ai-mobile-apps'
+    | '/services/ai-websites'
     | '/blog'
+    | '/locations'
+    | '/services'
   id:
     | '__root__'
     | '/'
     | '/about'
     | '/contact'
     | '/process'
-    | '/services'
     | '/work'
     | '/blog/$slug'
+    | '/locations/chennai'
+    | '/locations/uae-dubai'
+    | '/locations/united-kingdom'
+    | '/locations/united-states'
+    | '/services/ai-ads'
+    | '/services/ai-automations'
+    | '/services/ai-mobile-apps'
+    | '/services/ai-websites'
     | '/blog/'
+    | '/locations/'
+    | '/services/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -128,10 +236,19 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
   ProcessRoute: typeof ProcessRoute
-  ServicesRoute: typeof ServicesRoute
   WorkRoute: typeof WorkRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  LocationsChennaiRoute: typeof LocationsChennaiRoute
+  LocationsUaeDubaiRoute: typeof LocationsUaeDubaiRoute
+  LocationsUnitedKingdomRoute: typeof LocationsUnitedKingdomRoute
+  LocationsUnitedStatesRoute: typeof LocationsUnitedStatesRoute
+  ServicesAiAdsRoute: typeof ServicesAiAdsRoute
+  ServicesAiAutomationsRoute: typeof ServicesAiAutomationsRoute
+  ServicesAiMobileAppsRoute: typeof ServicesAiMobileAppsRoute
+  ServicesAiWebsitesRoute: typeof ServicesAiWebsitesRoute
   BlogIndexRoute: typeof BlogIndexRoute
+  LocationsIndexRoute: typeof LocationsIndexRoute
+  ServicesIndexRoute: typeof ServicesIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -164,13 +281,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProcessRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/services': {
-      id: '/services'
-      path: '/services'
-      fullPath: '/services'
-      preLoaderRoute: typeof ServicesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/work': {
       id: '/work'
       path: '/work'
@@ -192,6 +302,76 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/locations/': {
+      id: '/locations/'
+      path: '/locations'
+      fullPath: '/locations/'
+      preLoaderRoute: typeof LocationsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/chennai': {
+      id: '/locations/chennai'
+      path: '/locations/chennai'
+      fullPath: '/locations/chennai'
+      preLoaderRoute: typeof LocationsChennaiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/uae-dubai': {
+      id: '/locations/uae-dubai'
+      path: '/locations/uae-dubai'
+      fullPath: '/locations/uae-dubai'
+      preLoaderRoute: typeof LocationsUaeDubaiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/united-kingdom': {
+      id: '/locations/united-kingdom'
+      path: '/locations/united-kingdom'
+      fullPath: '/locations/united-kingdom'
+      preLoaderRoute: typeof LocationsUnitedKingdomRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/united-states': {
+      id: '/locations/united-states'
+      path: '/locations/united-states'
+      fullPath: '/locations/united-states'
+      preLoaderRoute: typeof LocationsUnitedStatesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/': {
+      id: '/services/'
+      path: '/services'
+      fullPath: '/services/'
+      preLoaderRoute: typeof ServicesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/ai-ads': {
+      id: '/services/ai-ads'
+      path: '/services/ai-ads'
+      fullPath: '/services/ai-ads'
+      preLoaderRoute: typeof ServicesAiAdsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/ai-automations': {
+      id: '/services/ai-automations'
+      path: '/services/ai-automations'
+      fullPath: '/services/ai-automations'
+      preLoaderRoute: typeof ServicesAiAutomationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/ai-mobile-apps': {
+      id: '/services/ai-mobile-apps'
+      path: '/services/ai-mobile-apps'
+      fullPath: '/services/ai-mobile-apps'
+      preLoaderRoute: typeof ServicesAiMobileAppsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/ai-websites': {
+      id: '/services/ai-websites'
+      path: '/services/ai-websites'
+      fullPath: '/services/ai-websites'
+      preLoaderRoute: typeof ServicesAiWebsitesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -200,10 +380,19 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
   ProcessRoute: ProcessRoute,
-  ServicesRoute: ServicesRoute,
   WorkRoute: WorkRoute,
   BlogSlugRoute: BlogSlugRoute,
+  LocationsChennaiRoute: LocationsChennaiRoute,
+  LocationsUaeDubaiRoute: LocationsUaeDubaiRoute,
+  LocationsUnitedKingdomRoute: LocationsUnitedKingdomRoute,
+  LocationsUnitedStatesRoute: LocationsUnitedStatesRoute,
+  ServicesAiAdsRoute: ServicesAiAdsRoute,
+  ServicesAiAutomationsRoute: ServicesAiAutomationsRoute,
+  ServicesAiMobileAppsRoute: ServicesAiMobileAppsRoute,
+  ServicesAiWebsitesRoute: ServicesAiWebsitesRoute,
   BlogIndexRoute: BlogIndexRoute,
+  LocationsIndexRoute: LocationsIndexRoute,
+  ServicesIndexRoute: ServicesIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

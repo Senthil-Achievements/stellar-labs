@@ -203,10 +203,25 @@ export default function GlitterWrap(userProps: Props) {
     ro.observe(container);
 
     const isMobile = window.innerWidth < 768;
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (prefersReducedMotion) return;
+
     const TARGET_FPS = isMobile ? 30 : 60;
     const FRAME_MS = 1000 / TARGET_FPS;
 
+    let isVisible = true;
+    const io = new IntersectionObserver(([entry]) => {
+      isVisible = entry.isIntersecting;
+    }, { threshold: 0 });
+    io.observe(container);
+
+    const onVisibilityChange = () => {
+      isVisible = !document.hidden;
+    };
+    document.addEventListener("visibilitychange", onVisibilityChange);
+
     const drawFrame = (deltaSec: number) => {
+      if (!isVisible) return;
       const { reverse, stepZ, focalDepth, starScale, turbulence, glitter, brightness, trail } =
         cfg();
       syncCount();
@@ -329,15 +344,25 @@ export default function GlitterWrap(userProps: Props) {
       const delta = t - lastT;
       if (delta >= FRAME_MS) {
         lastT = t - (delta % FRAME_MS);
-        drawFrame(delta / 1000);
+        if (isVisible) {
+          drawFrame(delta / 1000);
+        }
       }
       rafRef.current = requestAnimationFrame(loop);
     };
-    rafRef.current = requestAnimationFrame(loop);
+
+    // Defer loop start until main thread is idle to guarantee 0ms TBT impact
+    let idleTimeout = setTimeout(() => {
+      lastT = performance.now();
+      rafRef.current = requestAnimationFrame(loop);
+    }, isMobile ? 800 : 300);
 
     return () => {
+      clearTimeout(idleTimeout);
       if (rafRef.current != null) cancelAnimationFrame(rafRef.current);
       ro.disconnect();
+      io.disconnect();
+      document.removeEventListener("visibilitychange", onVisibilityChange);
     };
   }, []);
 

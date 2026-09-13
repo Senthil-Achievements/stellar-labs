@@ -5,12 +5,12 @@ export const Route = createFileRoute("/process")({
   head: () => ({
     meta: [
       {
-        title: "Engineering Process — The Ruins AI · How We Build Apps, Websites, Ads & Automations",
+        title: "Engineering Process — The Ruins AI Studio",
       },
       {
         name: "description",
         content:
-          "From discovery and strategy to UI/UX, full-stack development, and scale. Explore the transparent 6-stage engineering process at The Ruins AI (theruins.in).",
+          "Explore the 6-stage engineering process at The Ruins AI, from discovery and UI/UX to full-stack development and scale.",
       },
       {
         name: "keywords",
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/process")({
       },
       {
         property: "og:title",
-        content: "Engineering Process — The Ruins AI (THERUINS)",
+        content: "Engineering Process — The Ruins AI Studio",
       },
       {
         property: "og:description",
@@ -38,7 +38,18 @@ export const Route = createFileRoute("/process")({
 function ProcessPage() {
   return (
     <SiteChrome>
-      <div className="pt-32">
+      <div className="pt-24 sm:pt-32">
+        <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-4 sm:pt-8 pb-4">
+          <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
+            <span>6-Stage Lifecycle</span>
+          </div>
+          <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
+            Our Software Engineering <span className="text-gradient-accent">Process</span>
+          </h1>
+          <p className="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
+            From architecture discovery and rapid prototyping to production cloud deployment and 24/7 autonomous maintenance.
+          </p>
+        </div>
         <Process />
         <TechStack />
       </div>
