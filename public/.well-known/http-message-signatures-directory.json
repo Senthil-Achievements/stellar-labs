@@ -1,0 +1,11 @@
+{
+  "directory": "https://theruins.in/.well-known/http-message-signatures-directory",
+  "keys": [
+    {
+      "keyid": "theruins-2026",
+      "algorithm": "rsa-pss-sha512",
+      "publicKey": "https://theruins.in/.well-known/jwks.json"
+    }
+  ],
+  "algorithms_supported": ["rsa-pss-sha512", "ed25519"]
+}

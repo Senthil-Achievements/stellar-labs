@@ -1,0 +1,49 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schema/server-card.json",
+  "serverInfo": {
+    "name": "theruins-ai",
+    "version": "1.0.0",
+    "title": "The Ruins AI Studio MCP Server",
+    "description": "Model Context Protocol server for The Ruins AI (theruins.in). Enables AI agents to discover software engineering services, inspect architecture specs, and book strategy sessions."
+  },
+  "name": "theruins-ai",
+  "version": "1.0.0",
+  "homepage": "https://theruins.in",
+  "transport": {
+    "type": "sse",
+    "url": "https://theruins.in/api/mcp/sse"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": true
+  },
+  "tools": [
+    {
+      "name": "get_services_catalog",
+      "description": "Returns engineering services: Flutter mobile apps, Next.js web platforms, AI ads, and enterprise automations.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "pillar": {
+            "type": "string",
+            "enum": ["apps", "websites", "ads", "automations", "all"]
+          }
+        }
+      }
+    },
+    {
+      "name": "book_strategy_call",
+      "description": "Schedules a 30-minute technical roadmap call with The Ruins AI senior software engineers.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "email": { "type": "string" },
+          "project_description": { "type": "string" }
+        },
+        "required": ["name", "email"]
+      }
+    }
+  ]
+}

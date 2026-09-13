@@ -505,6 +505,43 @@ function RootShell({ children }: { children: ReactNode }) {
             }),
           }}
         />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                try {
+                  var tools = [
+                    {
+                      name: "get_services_catalog",
+                      description: "Retrieve engineering services: Apps, Websites, Ads, Automations",
+                      parameters: { type: "object", properties: { pillar: { type: "string" } } }
+                    },
+                    {
+                      name: "book_strategy_call",
+                      description: "Schedule a 30-minute discovery call with senior software engineers",
+                      parameters: { type: "object", properties: { email: { type: "string" } }, required: ["email"] }
+                    }
+                  ];
+                  if (typeof window !== 'undefined') {
+                    if (!window.navigator.modelContext) {
+                      window.navigator.modelContext = {
+                        provideContext: function(c) { return c; },
+                        tools: tools
+                      };
+                    }
+                    if (typeof window.navigator.modelContext.provideContext === 'function') {
+                      window.navigator.modelContext.provideContext({
+                        name: "theruins-ai",
+                        description: "WebMCP in-browser tools for The Ruins AI",
+                        tools: tools
+                      });
+                    }
+                  }
+                } catch(e) {}
+              })();
+            `,
+          }}
+        />
       </head>
       <body>
         <a

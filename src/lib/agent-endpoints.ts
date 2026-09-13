@@ -64,6 +64,13 @@ const OAUTH_PROTECTED_RESOURCE_PAYLOAD = {
 
 const MCP_SERVER_CARD_PAYLOAD = {
   $schema: "https://modelcontextprotocol.io/schema/server-card.json",
+  serverInfo: {
+    name: "theruins-ai",
+    version: "1.0.0",
+    title: "The Ruins AI Studio MCP Server",
+    description:
+      "Model Context Protocol server for The Ruins AI (theruins.in). Enables AI agents to discover software engineering services, query architecture specs, inspect case studies, and book strategy sessions.",
+  },
   name: "theruins-ai",
   title: "The Ruins AI Studio MCP Server",
   description: "Model Context Protocol server for The Ruins AI (theruins.in). Enables AI agents to discover software engineering services, query architecture specs, inspect case studies, and book strategy sessions.",
@@ -558,6 +565,8 @@ export function handleAgentRequest(request: Request): Response | null {
   }
 
   if (
+    path === "/.well-known/mcp/server-card.json" ||
+    path === "/.well-known/mcp/server-card" ||
     path === "/.well-known/mcp/server.json" ||
     path === "/.well-known/mcp.json" ||
     path === "/mcp.json"
@@ -571,6 +580,39 @@ export function handleAgentRequest(request: Request): Response | null {
         "Cache-Control": "public, max-age=3600",
       },
     });
+  }
+
+  if (
+    path === "/.well-known/http-message-signatures-directory" ||
+    path === "/.well-known/http-message-signatures-directory.json"
+  ) {
+    return new Response(
+      JSON.stringify(
+        {
+          directory:
+            "https://theruins.in/.well-known/http-message-signatures-directory",
+          keys: [
+            {
+              keyid: "theruins-2026",
+              algorithm: "rsa-pss-sha512",
+              publicKey: "https://theruins.in/.well-known/jwks.json",
+            },
+          ],
+          algorithms_supported: ["rsa-pss-sha512", "ed25519"],
+        },
+        null,
+        2,
+      ),
+      {
+        status: 200,
+        headers: {
+          "content-type": "application/json; charset=utf-8",
+          Link: RFC_8288_LINK_HEADER,
+          "Access-Control-Allow-Origin": "*",
+          "Cache-Control": "public, max-age=3600",
+        },
+      },
+    );
   }
 
   if (
