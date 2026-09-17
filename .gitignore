@@ -33,3 +33,6 @@ dist-ssr
 
 .vercel
 .originkit/
+
+# Local GUI test scripts + screenshots
+gui-test-screenshots/

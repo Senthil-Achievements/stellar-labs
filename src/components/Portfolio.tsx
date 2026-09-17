@@ -190,32 +190,6 @@ type Project = {
 
 const PROJECTS: Project[] = [
   {
-    id: "bloodlink",
-    name: "BloodLink",
-    tagline: "A Next.js platform connecting blood donors with people in need.",
-    overview:
-      "A donor discovery platform where verified donors register by blood group and location, so requesters can find a match in minutes instead of chasing WhatsApp forwards.",
-    problem:
-      "Emergency blood requests rely on fragmented chat groups with stale contacts and no real-time visibility.",
-    solution:
-      "A Next.js App Router platform with location + blood-group search, donor profiles, and instant request routing.",
-    features: [
-      "Donor registration",
-      "Blood-group + location search",
-      "Request routing",
-      "Verified donor profiles",
-      "Mobile-first UX",
-    ],
-    stack: ["Next.js", "React", "Tailwind CSS", "Vercel"],
-    outcomes: [
-      "Faster donor-to-requester matching",
-      "Structured donor database",
-      "Deployed and publicly accessible",
-    ],
-    tag: "HealthTech",
-    repo: "https://github.com/Jamseer811/blood",
-  },
-  {
     id: "faculty-mark-register",
     name: "Faculty Mark Register",
     tagline: "A digital mark register for faculty to manage student assessments.",
@@ -240,32 +214,6 @@ const PROJECTS: Project[] = [
     ],
     tag: "EdTech",
     repo: "https://github.com/Senthil-Achievements/faculty-mark-register",
-  },
-  {
-    id: "meeting-stack",
-    name: "MeetingStack",
-    tagline: "An organized workspace for meeting notes, actions, and follow-ups.",
-    overview:
-      "A productivity tool that captures meeting notes, decisions, and action items in one structured stack — so nothing important gets lost between calls.",
-    problem:
-      "Meeting notes end up scattered across Notion pages, Google Docs, and Slack — with action items rarely followed through.",
-    solution:
-      "A single workspace to log meetings, tag decisions, assign owners to actions, and track follow-through over time.",
-    features: [
-      "Structured meeting notes",
-      "Action item tracking",
-      "Decision log",
-      "Owner assignment",
-      "Search across meetings",
-    ],
-    stack: ["React", "TypeScript", "Node.js", "PostgreSQL"],
-    outcomes: [
-      "Centralized meeting history",
-      "Clear ownership of action items",
-      "Better follow-through between calls",
-    ],
-    tag: "Productivity",
-    repo: "https://github.com/Senthil-Achievements/meeting-stack",
   },
   {
     id: "resumescan-ats",
@@ -318,7 +266,8 @@ const PROJECTS: Project[] = [
       "Foundation for full commerce features",
     ],
     tag: "E-Commerce",
-    repo: "https://github.com/Senthil-Achievements/vastra-and-co",
+    repo: "https://psdemo.netlify.app/",
+    demo: "https://psdemo.netlify.app/",
   },
 ];
 
@@ -1469,7 +1418,7 @@ function ProjectCard({ p, index }: { p: (typeof PROJECTS)[number]; index: number
       style={{
         transform: `perspective(1200px) rotateX(${-tilt.y * 2.5}deg) rotateY(${tilt.x * 2.5}deg)`,
       }}
-      className="case-card group relative overflow-hidden rounded-2xl sm:rounded-3xl p-6 sm:p-8 transition-transform duration-300 md:p-10"
+      className="case-card group relative flex h-full w-full flex-col overflow-hidden rounded-2xl sm:rounded-3xl p-6 sm:p-8 transition-transform duration-300 md:p-10"
     >
       <div
         className="pointer-events-none absolute -inset-40 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
@@ -1584,10 +1533,37 @@ function ProjectCard({ p, index }: { p: (typeof PROJECTS)[number]; index: number
 
 export function Work() {
   const isMobile = useIsMobile();
-  const targetRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({ target: targetRef });
-  const n = PROJECTS.length;
-  const x = useTransform(scrollYProgress, [0, 1], ["2vw", `-${(n - 1) * (100 / n) + 2}%`]);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const trackRef = useRef<HTMLDivElement>(null);
+  const [scrollRange, setScrollRange] = useState(0);
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start start", "end end"],
+  });
+
+  // Measure the distance the leading card must travel so the LAST card's left
+  // edge lands at the same viewport inset as the first. This is the gap between
+  // the first and last card's left edges ((cards - 1) * (cardWidth + gap)),
+  // NOT trackWidth - viewportWidth — that formula stops the final card
+  // mid-screen and leaves a large dead area to its left.
+  useEffect(() => {
+    const measure = () => {
+      if (!trackRef.current) return;
+      const items = Array.from(trackRef.current.querySelectorAll<HTMLElement>(':scope > div'));
+      if (items.length < 2) {
+        setScrollRange(0);
+        return;
+      }
+      const range = items[items.length - 1].offsetLeft - items[0].offsetLeft;
+      setScrollRange(Math.max(0, range));
+    };
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, []);
+
+  // Transform scroll progress (0 to 1) to horizontal translate (0 to -scrollRange)
+  const x = useTransform(scrollYProgress, [0, 1], [0, -scrollRange]);
 
   if (isMobile) {
     return (
@@ -1657,17 +1633,18 @@ export function Work() {
       </div>
 
       <div
-        ref={targetRef}
+        ref={containerRef}
         className="relative mt-10 sm:mt-16"
-        style={{ height: `${Math.max(3, n) * 80}vh` }}
+        style={{ height: `${scrollRange > 0 ? Math.max(300, scrollRange / 10) : 100}vh` }}
       >
-        <div className="sticky top-0 flex h-[100dvh] h-[100svh] items-center overflow-hidden">
+        <div className="sticky top-0 flex h-[100dvh] h-[100svh] items-center overflow-visible">
           <motion.div
+            ref={trackRef}
             style={{ x }}
-            className="flex gap-4 sm:gap-6 md:gap-8 pr-[4vw] will-change-transform"
+            className="flex gap-4 sm:gap-6 md:gap-8 will-change-transform pl-[var(--card-inset,20px)]"
           >
             {PROJECTS.map((p, i) => (
-              <div key={p.id} className="shrink-0 w-[min(900px,88vw)] sm:w-[min(1100px,92vw)]">
+              <div key={p.id} className="flex shrink-0 w-[min(760px,68vw)]">
                 <ProjectCard p={p} index={i} />
               </div>
             ))}

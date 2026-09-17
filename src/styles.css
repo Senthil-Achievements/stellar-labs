@@ -994,6 +994,20 @@ html.light .carousel-card-number {
 }
 
 /* ============================================================
+   HORIZONTAL SCROLL TRACK — project card positioning
+   ============================================================ */
+
+:root {
+  --card-inset: 12px;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --card-inset: 8px;
+  }
+}
+
+/* ============================================================
    KEYFRAMES
    ============================================================ */
 
@@ -1145,7 +1159,7 @@ canvas {
 /* Body scroll lock for modals/menus */
 body.menu-open {
   overflow: hidden;
-  position: fixed;
+  position: relative;
   width: 100%;
 }
 
