@@ -1634,7 +1634,7 @@ export function Work() {
 
       <div
         ref={containerRef}
-        className="relative mt-10 sm:mt-16"
+        className="relative mt-10 sm:mt-16 overflow-x-clip"
         style={{ height: `${scrollRange > 0 ? Math.max(300, scrollRange / 10) : 100}vh` }}
       >
         <div className="sticky top-0 flex h-[100dvh] h-[100svh] items-center overflow-visible">

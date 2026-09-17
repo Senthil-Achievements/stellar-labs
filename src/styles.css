@@ -493,9 +493,10 @@ html.light .glass-card {
 }
 
 .nav-container.scrolled {
+  /* No backdrop-filter: the fixed nav sits over scrolling content, so a blur
+     here re-rasterizes a full-viewport-width region every scroll frame. The
+     scrolled bg is already 0.7 opacity, so the blur was near-invisible. */
   background: var(--nav-bg-scroll);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
 }
 
 .nav-container:not(.scrolled) {
@@ -582,10 +583,12 @@ html.light .glass-card {
    ============================================================ */
 
 .case-card {
-  background: rgba(255, 255, 255, 0.08);
+  /* No backdrop-filter: this card subtree translates horizontally during the
+     Work scroll, and a backdrop blur must be re-rasterized every frame it
+     moves. The slightly raised opacity preserves the frosted read over the
+     dark backdrop without the per-frame GPU cost. */
+  background: rgba(255, 255, 255, 0.11);
   border: 1px solid rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(20px) saturate(140%);
-  -webkit-backdrop-filter: blur(20px) saturate(140%);
   box-shadow:
     0 20px 60px rgba(0, 0, 0, 0.5),
     var(--glass-inset);
@@ -628,12 +631,10 @@ html.light .glass-card {
   color: var(--text-secondary);
 }
 
-/* Case sidebar panels */
+/* Case sidebar panels — no backdrop-filter (translates with the card) */
 .case-panel {
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.11);
   border: 1px solid rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
   border-radius: 1rem;
   padding: 1.25rem;
 }
@@ -1004,6 +1005,74 @@ html.light .carousel-card-number {
 @media (max-width: 767px) {
   :root {
     --card-inset: 8px;
+  }
+}
+
+/* ------------------------------------------------------------
+   SCROLL PERFORMANCE — skip render work for offscreen sections.
+   content-visibility: auto lets the browser skip layout/style/paint
+   for sections outside the viewport; contain-intrinsic-size keeps the
+   scrollbar stable while they are skipped. #work is excluded because
+   its horizontal-track measurement reads live layout.
+   Intrinsic sizes are the measured natural heights per breakpoint.
+   ------------------------------------------------------------ */
+#pillars {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1561px;
+}
+#about-entity {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 542px;
+}
+#we-fix-that {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1322px;
+}
+#services {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 779px;
+}
+#process {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 749px;
+}
+#industries {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 649px;
+}
+#faq {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1709px;
+}
+#contact {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 796px;
+}
+
+@media (max-width: 767px) {
+  #pillars {
+    contain-intrinsic-size: auto 2628px;
+  }
+  #about-entity {
+    contain-intrinsic-size: auto 655px;
+  }
+  #we-fix-that {
+    contain-intrinsic-size: auto 1919px;
+  }
+  #services {
+    contain-intrinsic-size: auto 506px;
+  }
+  #process {
+    contain-intrinsic-size: auto 506px;
+  }
+  #industries {
+    contain-intrinsic-size: auto 506px;
+  }
+  #faq {
+    contain-intrinsic-size: auto 1276px;
+  }
+  #contact {
+    contain-intrinsic-size: auto 527px;
   }
 }
 

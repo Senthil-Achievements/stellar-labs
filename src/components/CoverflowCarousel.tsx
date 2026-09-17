@@ -287,6 +287,11 @@ function MobileAnimatedCarousel({
           position: "relative",
           width: "100%",
           overflow: "hidden",
+          // 3D-rotated cards escape a plain overflow:hidden clip (transformed
+          // descendants extend the scrollable-overflow area). contain:paint
+          // forces a hard clip in the 3D context so offscreen cards can't
+          // widen the page — the cause of the Desktop-site viewport bug.
+          contain: "paint",
           touchAction: "pan-y",
           perspective: 1000,
           transformStyle: "preserve-3d",
@@ -749,7 +754,12 @@ export default function CoverflowCarousel(props: Props) {
         width: "100%",
         height: sizing.activeHeight + 60,
         minHeight: sizing.activeHeight + 60,
-        overflow: "visible",
+        // overflow:visible let 3D-rotated cards extend the page's scrollable
+        // overflow area, widening the document and breaking Chrome's mobile
+        // "Desktop site" layout viewport. contain:layout paint clips the
+        // offscreen cards without creating a scroll container (so the
+        // perspective/3D rendering of visible cards is unaffected).
+        contain: "layout paint",
         userSelect: "none",
         touchAction: "pan-y",
         outline: "none",
