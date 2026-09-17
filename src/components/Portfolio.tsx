@@ -667,7 +667,7 @@ export function Nav() {
         id="mobile-menu"
         role="dialog"
         aria-label="Mobile navigation"
-        className={`mx-auto mt-2 max-w-6xl px-4 sm:px-6 md:hidden transition-all duration-200 ${open ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-2 pointer-events-none"}`}
+        className={`mx-auto mt-2 max-w-6xl px-4 sm:px-6 md:hidden transition-all duration-200 ${open ? "visible opacity-100 translate-y-0" : "invisible opacity-0 -translate-y-2 pointer-events-none"}`}
       >
         <div className="mobile-menu-panel">
           {links.map(([l, h]) => (
@@ -2265,6 +2265,7 @@ export function HomeStack() {
   ];
 
   const pinRef = useRef<HTMLDivElement | null>(null);
+  const [heroFits, setHeroFits] = useState(true);
   const { scrollYProgress } = useScroll({
     target: pinRef,
     offset: ["start start", "end start"],
@@ -2275,25 +2276,50 @@ export function HomeStack() {
   const panelY = useTransform(scrollYProgress, [0, 1], ["100%", "0%"]);
   const panelRadius = useTransform(scrollYProgress, [0, 0.85, 1], [36, 20, 0]);
 
+  // The hero is only pinnable when it actually fits the viewport. If its
+  // content (badge -> title -> CTAs -> dashboard) is taller than the screen,
+  // pinning would clip the dashboard; fall back to natural document flow.
+  useEffect(() => {
+    const check = () => {
+      const hero = pinRef.current?.querySelector("section");
+      if (!hero) return;
+      setHeroFits(hero.offsetHeight <= window.innerHeight);
+    };
+    check();
+    window.addEventListener("resize", check);
+    return () => window.removeEventListener("resize", check);
+  }, []);
+
   return (
     <>
-      <div ref={pinRef} className="relative h-[130vh] md:h-[170vh]">
-        <div className="sticky top-0 h-[100dvh] h-[100svh] w-full overflow-hidden">
+      <div
+        ref={pinRef}
+        className={heroFits ? "relative min-h-[130vh] md:min-h-[170vh]" : "relative"}
+      >
+        <div
+          className={
+            heroFits
+              ? "sticky top-0 min-h-[100dvh] min-h-[100svh] w-full overflow-hidden"
+              : "min-h-[100dvh] min-h-[100svh] w-full overflow-hidden"
+          }
+        >
           <motion.div
             style={{ scale: heroScale, opacity: heroOpacity, borderRadius: heroRadius }}
-            className="absolute inset-0 origin-center overflow-hidden will-change-transform"
+            className="relative min-h-[100dvh] min-h-[100svh] origin-center overflow-hidden will-change-transform"
           >
             <Hero />
           </motion.div>
-          <motion.div
-            style={{
-              y: panelY,
-              borderTopLeftRadius: panelRadius,
-              borderTopRightRadius: panelRadius,
-            }}
-            aria-hidden
-            className="hidden md:block absolute inset-x-0 bottom-0 top-auto h-[18vh] z-10 overflow-hidden border-t border-[var(--border-subtle)] bg-transparent shadow-[0_-40px_110px_-30px_rgba(0,0,0,0.95)] will-change-transform"
-          />
+          {heroFits && (
+            <motion.div
+              style={{
+                y: panelY,
+                borderTopLeftRadius: panelRadius,
+                borderTopRightRadius: panelRadius,
+              }}
+              aria-hidden
+              className="hidden md:block absolute inset-x-0 bottom-0 top-auto h-[18vh] z-10 overflow-hidden border-t border-[var(--border-subtle)] bg-transparent shadow-[0_-40px_110px_-30px_rgba(0,0,0,0.95)] will-change-transform"
+            />
+          )}
         </div>
       </div>
       <div className="relative z-20">
