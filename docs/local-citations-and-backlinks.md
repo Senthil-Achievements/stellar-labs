@@ -68,7 +68,7 @@ Submit profiles to these leading Indian B2B and local directories:
 2. **Inc42 DataLabs**:
    - Register as an Indian AI product engineering startup studio.
 3. **LinkedIn Company Page**:
-   - Verify `https://www.linkedin.com/company/theruins-ai` with official Chennai address, phone number, and link back to `https://theruins.in/`.
+   - Create or verify the "The Ruins AI" company page with the official Chennai address, phone number, and a link back to `https://theruins.in/`. Do not publish a LinkedIn or X URL on the site until the page is live and verified. Use the About copy in `docs/public-presence-playbook.md`.
 
 ---
 
