@@ -95,7 +95,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "Verified Shipped Products & Real-World Portfolio",
-          body: "The Ruins AI team has designed, engineered, and shipped real platforms across diverse industries, including BloodLink (emergency donor matching), Faculty Mark Register (role-based academic portal), MeetingStack (meeting workspace), and ResumeScan (semantic AI resume screener).",
+          body: "The Ruins AI team has designed, engineered, and shipped real platforms across diverse industries, including Faculty Mark Register (role-based academic portal), ResumeScan (semantic AI resume screener), and Vastra & Co. (e-commerce storefront).",
         },
       ],
       aeoFaq: [

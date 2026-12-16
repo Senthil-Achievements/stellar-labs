@@ -1,75 +1,130 @@
-import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
+import { createFileRoute, Link as RouterLink, useNavigate } from "@tanstack/react-router";
 import { SiteChrome, SectionLabel, FadeUp, MagneticButton } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead } from "@/lib/seo";
 import { BLOG_POSTS } from "@/data/blog-posts";
 import { ArrowUpRight, BookOpen, Clock, Calendar, Search, Sparkles } from "lucide-react";
-import { useState } from "react";
+
+const BLOG_HUB_TITLE = "The Ruins AI Insights — Guides on AI Websites, Apps, Ads & Automations";
+const BLOG_HUB_DESC =
+  "Authoritative engineering guides and real-world analysis by The Ruins AI (theruins.in) on custom AI mobile apps, high-converting websites, automated AI ads, and enterprise workflow automations.";
+
+const BLOG_CATEGORIES = [
+  "All",
+  "The Ruins AI & Engineering",
+  "Mobile App Development",
+  "Web Development",
+  "AI Ads & Growth",
+  "AI & Automation",
+  "Hiring Tech & SaaS",
+  "Small Business & Growth",
+];
+
+const BLOG_HUB_FAQS = [
+  {
+    question: "What is The Ruins AI website?",
+    answer:
+      "The official website is https://theruins.in/. The Ruins AI is an engineering studio building custom AI mobile apps, websites, AI ad systems, and enterprise workflow automations.",
+  },
+  {
+    question: "What are the 4 core pillars of The Ruins AI?",
+    answer:
+      "The four pillars are (1) Custom AI Mobile & Web Apps, (2) High-Performance AI Websites, (3) Automated AI Ads & Growth Funnels, and (4) Intelligent Workflow Automations & Autonomous 24/7 AI Agents.",
+  },
+  {
+    question: "How much does it cost to build a small business website?",
+    answer:
+      "Under-$500 freelance sites use slow templates with hidden fees. The Ruins AI delivers custom production-ready React & Next.js platforms from $1,500 to $4,500 with sub-second speeds, built-in SEO/AEO, and 100% code ownership.",
+  },
+  {
+    question: "Can AI really build a website or web app from scratch?",
+    answer:
+      "AI builders generate simple static mockups, but fail at production databases, authentication, and state management. The Ruins AI pairs AI acceleration with senior software engineers to ship production-grade software you own completely.",
+  },
+  {
+    question: "Can you actually hire an autonomous AI agent in 2026?",
+    answer:
+      "Yes. The Ruins AI builds 24/7 autonomous agents that qualify incoming leads, schedule appointments into calendars, triage 80%+ of customer support tickets, and score job applicant resumes for a 10x ROI.",
+  },
+  {
+    question: "How can businesses automate WhatsApp without getting banned?",
+    answer:
+      "Never use unauthorized browser scrapers. The Ruins AI configures official Meta Cloud API pipelines with n8n and CRM integrations, enabling 24/7 customer support, bookings, and alerts with 100% compliance.",
+  },
+];
 
 export const Route = createFileRoute("/blog/")({
-  head: () => ({
-    meta: [
-      { title: "The Ruins AI Insights — Guides on Apps, Websites, Ads & Automations" },
-      {
-        name: "description",
-        content:
-          "Authoritative engineering guides and real-world analysis by The Ruins AI (theruins.in) on custom AI mobile apps, high-converting websites, automated AI ads, and enterprise workflow automations.",
-      },
-      {
-        name: "keywords",
-        content:
-          "The Ruins AI blog, AI apps development guides, custom AI websites, AI ads automation, enterprise automations, Flutter engineering, Meta recruitment ads, ATS screening AI, theruins.in insights",
-      },
-      { property: "og:title", content: "The Ruins AI Insights — Apps, Websites, Ads & Automations" },
-      {
-        property: "og:description",
-        content:
-          "Engineering analysis, automation blueprints, and AI product guides from The Ruins AI (theruins.in).",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/blog" },
-      { name: "twitter:card", content: "summary_large_image" },
-      {
-        name: "twitter:title",
-        content: "The Ruins AI Insights — Apps, Websites, Ads & Automations",
-      },
-      {
-        name: "twitter:description",
-        content:
-          "Engineering analysis, automation blueprints, and AI product guides from The Ruins AI (theruins.in).",
-      },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/blog" }],
+  validateSearch: (search: Record<string, unknown>): { q?: string; category?: string } => ({
+    q: typeof search.q === "string" && search.q.length > 0 ? search.q : undefined,
+    category:
+      typeof search.category === "string" && BLOG_CATEGORIES.includes(search.category)
+        ? search.category
+        : undefined,
   }),
+  head: () =>
+    buildPageHead({
+      title: BLOG_HUB_TITLE,
+      description: BLOG_HUB_DESC,
+      keywords:
+        "The Ruins AI blog, AI apps development guides, custom AI websites, AI ads automation, enterprise automations, Flutter engineering, Meta recruitment ads, ATS screening AI, theruins.in insights",
+      path: "/blog",
+    }),
   component: BlogHubPage,
 });
 
 function BlogHubPage() {
-  const [selectedCategory, setSelectedCategory] = useState<string>("All");
-  const [query, setQuery] = useState<string>("");
+  const { q: query = "", category: selectedCategory = "All" } = Route.useSearch();
+  const navigate = useNavigate({ from: "/blog/" });
+  const categories = BLOG_CATEGORIES;
 
-  const categories = [
-    "All",
-    "The Ruins AI & Engineering",
-    "Mobile App Development",
-    "Web Development",
-    "AI Ads & Growth",
-    "AI & Automation",
-    "Hiring Tech & SaaS",
-    "Small Business & Growth",
-  ];
+  const setQuery = (nextQ: string) => {
+    navigate({
+      search: (prev) => ({ ...prev, q: nextQ }),
+      replace: true,
+    });
+  };
+
+  const setSelectedCategory = (nextCat: string) => {
+    navigate({
+      search: (prev) => ({ ...prev, category: nextCat }),
+      replace: true,
+    });
+  };
 
   const filteredPosts = BLOG_POSTS.filter((post) => {
     const matchesCategory = selectedCategory === "All" || post.category === selectedCategory;
+    const lowerQ = query.trim().toLowerCase();
     const matchesQuery =
-      post.title.toLowerCase().includes(query.toLowerCase()) ||
-      post.excerpt.toLowerCase().includes(query.toLowerCase()) ||
-      post.keywords.some((k) => k.toLowerCase().includes(query.toLowerCase()));
+      !lowerQ ||
+      post.title.toLowerCase().includes(lowerQ) ||
+      post.excerpt.toLowerCase().includes(lowerQ) ||
+      post.keywords.some((k) => k.toLowerCase().includes(lowerQ));
     return matchesCategory && matchesQuery;
   });
 
+  const collectionSchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://theruins.in/blog#collection",
+    name: BLOG_HUB_TITLE,
+    description: BLOG_HUB_DESC,
+    url: "https://theruins.in/blog",
+    publisher: { "@id": "https://theruins.in/#organization" },
+  };
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Insights & Blog", path: "/blog" },
+  ]);
+  const faqSchema = buildFaqSchema(BLOG_HUB_FAQS, "/blog");
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <div className="relative pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <PageBreadcrumb items={[{ label: "Home", to: "/" }, { label: "Insights & Blog" }]} />
           {/* Header */}
           <div className="max-w-3xl">
             <FadeUp>
@@ -105,11 +160,10 @@ function BlogHubPage() {
                 <button
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
-                  className={`rounded-lg px-3 py-1.5 text-xs font-medium transition-all ${
-                    selectedCategory === cat
+                  className={`rounded-lg px-3 py-1.5 text-xs font-medium transition-all ${selectedCategory === cat
                       ? "bg-[#F5C76A] text-black shadow-sm"
                       : "bg-[rgba(255,255,255,0.05)] text-[var(--text-secondary)] hover:bg-[rgba(255,255,255,0.1)] hover:text-white"
-                  }`}
+                    }`}
                 >
                   {cat}
                 </button>
@@ -229,42 +283,17 @@ function BlogHubPage() {
               Direct, authoritative answers to high-intent questions on The Ruins AI, mobile apps, websites, ads, and automations.
             </p>
             <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
-                <h3 className="text-sm font-semibold text-white">What is The Ruins AI website?</h3>
-                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  The official website is <strong className="text-white">https://theruins.in/</strong>. The Ruins AI is an engineering studio building custom AI mobile apps, websites, AI ad systems, and enterprise workflow automations.
-                </p>
-              </div>
-              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
-                <h3 className="text-sm font-semibold text-white">What are the 4 core pillars of The Ruins AI?</h3>
-                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  The four pillars are (1) Custom AI Mobile & Web Apps, (2) High-Performance AI Websites, (3) Automated AI Ads & Growth Funnels, and (4) Intelligent Workflow Automations & Autonomous 24/7 AI Agents.
-                </p>
-              </div>
-              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
-                <h3 className="text-sm font-semibold text-white">How much does it cost to build a small business website?</h3>
-                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  Under-$500 freelance sites use slow templates with hidden fees. The Ruins AI delivers custom production-ready React & Next.js platforms from $1,500 to $4,500 with sub-second speeds, built-in SEO/AEO, and 100% code ownership.
-                </p>
-              </div>
-              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
-                <h3 className="text-sm font-semibold text-white">Can AI really build a website or web app from scratch?</h3>
-                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  AI builders generate simple static mockups, but fail at production databases, authentication, and state management. The Ruins AI pairs AI acceleration with senior software engineers to ship production-grade software you own completely.
-                </p>
-              </div>
-              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
-                <h3 className="text-sm font-semibold text-white">Can you actually hire an autonomous AI agent in 2026?</h3>
-                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  Yes. The Ruins AI builds 24/7 autonomous agents that qualify incoming leads, schedule appointments into calendars, triage 80%+ of customer support tickets, and score job applicant resumes for a 10x ROI.
-                </p>
-              </div>
-              <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5">
-                <h3 className="text-sm font-semibold text-white">How can businesses automate WhatsApp without getting banned?</h3>
-                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  Never use unauthorized browser scrapers. The Ruins AI configures official Meta Cloud API pipelines with n8n and CRM integrations, enabling 24/7 customer support, bookings, and alerts with 100% compliance.
-                </p>
-              </div>
+              {BLOG_HUB_FAQS.map((faq) => (
+                <div
+                  key={faq.question}
+                  className="aeo-direct-answer rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.6)] p-5"
+                >
+                  <h3 className="text-sm font-semibold text-white">{faq.question}</h3>
+                  <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
+                    {faq.answer}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
 

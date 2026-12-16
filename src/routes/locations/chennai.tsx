@@ -1,38 +1,22 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 import { MapPin, Phone, Mail, Clock, CheckCircle2, ArrowLeft, Building2 } from "lucide-react";
 
+const PAGE_TITLE = "AI Software Company in Chennai, India — The Ruins AI";
+const PAGE_DESC =
+  "Headquartered in Chennai, Tamil Nadu. The Ruins AI builds custom AI mobile apps, Next.js web platforms, and enterprise automations across India.";
+
 export const Route = createFileRoute("/locations/chennai")({
-  head: () => ({
-    meta: [
-      {
-        title: "AI Software Company in Chennai, India — The Ruins AI",
-      },
-      {
-        name: "description",
-        content:
-          "Headquartered in Chennai, Tamil Nadu. The Ruins AI builds custom AI mobile apps, Next.js web platforms, and enterprise automations across India.",
-      },
-      {
-        name: "keywords",
-        content:
-          "AI software company in Chennai, software development Chennai, Flutter developers Chennai, Next.js agency Chennai, AI automation studio Tamil Nadu, The Ruins AI Chennai",
-      },
-      {
-        property: "og:title",
-        content: "AI Software Company in Chennai, India — The Ruins AI",
-      },
-      {
-        property: "og:description",
-        content:
-          "Engineering headquarters in Chennai, India. Custom AI software, mobile apps, and business automations for Indian founders and global leaders.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/locations/chennai" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/locations/chennai" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords:
+        "AI software company in Chennai, software development Chennai, Flutter developers Chennai, Next.js agency Chennai, AI automation studio Tamil Nadu, The Ruins AI Chennai",
+      path: "/locations/chennai",
+    }),
   component: ChennaiLocationPage,
 });
 
@@ -90,14 +74,40 @@ function ChennaiLocationPage() {
     },
   ];
 
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Service Areas", path: "/locations" },
+    { name: "Chennai, India", path: "/locations/chennai" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/locations/chennai",
+  });
+
   return (
     <SiteChrome>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localSchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
+      />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <PageBreadcrumb
+            items={[
+              { label: "Home", to: "/" },
+              { label: "Locations", to: "/locations" },
+              { label: "Chennai, India" },
+            ]}
+          />
           <RouterLink
             to="/locations"
             className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"

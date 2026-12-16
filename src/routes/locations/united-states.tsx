@@ -1,38 +1,22 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
 import { Globe, DollarSign, Shield, Clock, CheckCircle2, ArrowLeft, ArrowRight } from "lucide-react";
 
+const PAGE_TITLE = "Custom AI Software Studio for US Startups — The Ruins AI";
+const PAGE_DESC =
+  "Custom Flutter mobile apps, Next.js web platforms, and AI ad funnels for US founders in NYC, SF, Austin, and Miami engineered by The Ruins AI.";
+
 export const Route = createFileRoute("/locations/united-states")({
-  head: () => ({
-    meta: [
-      {
-        title: "Custom AI Software Studio for US Startups — The Ruins AI",
-      },
-      {
-        name: "description",
-        content:
-          "Custom Flutter mobile apps, Next.js web platforms, and AI ad funnels for US founders in NYC, SF, Austin, and Miami engineered by The Ruins AI.",
-      },
-      {
-        name: "keywords",
-        content:
-          "US startup software studio, AI software engineering USA, Flutter development US, Next.js development agency New York, San Francisco AI studio, The Ruins AI USA",
-      },
-      {
-        property: "og:title",
-        content: "Custom AI Software Studio for US Startups — The Ruins AI",
-      },
-      {
-        property: "og:description",
-        content:
-          "High-speed custom AI software, apps, and automations for American founders and venture-backed scaleups.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/locations/united-states" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/locations/united-states" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords:
+        "US startup software studio, AI software engineering USA, Flutter development US, Next.js development agency New York, San Francisco AI studio, The Ruins AI USA",
+      path: "/locations/united-states",
+    }),
   component: UnitedStatesLocationPage,
 });
 
@@ -60,10 +44,42 @@ function UnitedStatesLocationPage() {
     },
   ];
 
+  const regionalServiceSchema = buildServiceSchema({
+    name: "US Startup AI Apps, Websites & Automation Engineering",
+    serviceType: "AI Software Engineering Studio (United States)",
+    description: PAGE_DESC,
+    path: "/locations/united-states",
+    priceLow: "1500",
+    priceHigh: "7500",
+    deliveryWindow: "2 to 6 week",
+    features: usFeatures.map((f) => f.title),
+    areaServed: ["United States", "New York", "San Francisco", "Austin", "Miami"],
+  });
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Locations", path: "/locations" },
+    { name: "United States", path: "/locations/united-states" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/locations/united-states",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(regionalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <PageBreadcrumb
+            items={[
+              { label: "Home", to: "/" },
+              { label: "Locations", to: "/locations" },
+              { label: "United States" },
+            ]}
+          />
           <RouterLink
             to="/locations"
             className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"

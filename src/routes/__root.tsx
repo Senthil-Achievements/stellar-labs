@@ -149,6 +149,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "service-meta", href: "/.well-known/mcp/server.json" },
       { rel: "authorization-server", href: "/.well-known/oauth-authorization-server" },
       { rel: "jwks", href: "/.well-known/jwks.json" },
+      {
+        rel: "preload",
+        as: "font",
+        type: "font/otf",
+        href: "/fonts/Denora.otf",
+        crossOrigin: "anonymous",
+      },
+      {
+        rel: "preload",
+        as: "image",
+        type: "image/png",
+        href: "/brand/theruins-emblem.png",
+      },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       {
         rel: "preconnect",
@@ -158,13 +171,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         rel: "preload",
         as: "style",
-        href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
       },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
-        media: "print",
-        onLoad: "this.media='all'",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
       },
     ],
   }),
@@ -199,7 +210,19 @@ function RootShell({ children }: { children: ReactNode }) {
         "telephone": "+919003863723",
         "sameAs": [
           "https://github.com/Senthil-Achievements",
+          "https://www.linkedin.com/company/theruins-ai",
+          "https://x.com/theruins",
           "https://theruins.in/"
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+919003863723",
+            "email": "hello@theruins.in",
+            "contactType": "sales",
+            "areaServed": "Worldwide",
+            "availableLanguage": ["English", "Tamil"]
+          }
         ],
         "description":
           "The Ruins AI (THERUINS) is the official AI software engineering studio and digital product group that builds custom AI mobile apps, high-performance websites, automated AI ad systems, and intelligent business automations.",
@@ -291,169 +314,51 @@ function RootShell({ children }: { children: ReactNode }) {
           "itemListElement": [
             {
               "@type": "Offer",
+              "url": "https://theruins.in/services/ai-mobile-apps",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Custom AI Mobile & Web Apps",
+                "url": "https://theruins.in/services/ai-mobile-apps",
                 "description":
                   "Cross-platform iOS and Android mobile apps engineered with Flutter, plus scalable SaaS web applications with integrated LLMs and vector search.",
               },
             },
             {
               "@type": "Offer",
+              "url": "https://theruins.in/services/ai-websites",
               "itemOffered": {
                 "@type": "Service",
                 "name": "High-Performance AI Websites",
+                "url": "https://theruins.in/services/ai-websites",
                 "description":
-                  "Conversion-focused web platforms built with React 19, Next.js, and embedded AI capabilities — zero template bloat, sub-second speed, and full SEO/GEO optimization.",
+                  "Conversion-focused web platforms built with React 19, Next.js, and embedded AI capabilities — zero template bloat, sub-second speed, and full SEO/GEO/AEO optimization.",
               },
             },
             {
               "@type": "Offer",
+              "url": "https://theruins.in/services/ai-ads",
               "itemOffered": {
                 "@type": "Service",
                 "name": "AI Ads & Creative Growth Funnels",
+                "url": "https://theruins.in/services/ai-ads",
                 "description":
                   "Automated ad copywriting, dynamic multi-angle creative generation, and high-converting Meta and Google recruitment & marketing ad campaigns.",
               },
             },
             {
               "@type": "Offer",
+              "url": "https://theruins.in/services/ai-automations",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Intelligent Workflow Automations & AI Agents",
+                "url": "https://theruins.in/services/ai-automations",
                 "description":
-                  "Autonomous 24/7 AI agents and robust n8n/Make/Python pipelines that automate candidate screening, customer triage, and multi-system business operations.",
+                  "Autonomous 24/7 AI agents and robust n8n/Make/Python pipelines that automate candidate screening, customer triage, WhatsApp Cloud API, and multi-system CRM operations.",
               },
             },
           ],
         },
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://theruins.in/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is The Ruins AI website?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text":
-                "The official website of The Ruins AI is https://theruins.in/. The Ruins AI (also known as THERUINS) is a premier AI software engineering startup studio that builds custom AI mobile apps, websites, AI ad systems, and enterprise automations.",
-            },
-          },
-          {
-            "@type": "Question",
-            "name": "What are the 4 core services of The Ruins AI?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text":
-                "The Ruins AI delivers four core engineering pillars: (1) Custom AI Apps (Flutter iOS & Android), (2) High-Performance AI Websites (Next.js & React), (3) Automated AI Ads & Creative Funnels (Meta/Google), and (4) Intelligent Workflow Automations & Autonomous AI Agents (n8n/Make/Python).",
-            },
-          },
-          {
-            "@type": "Question",
-            "name": "How does The Ruins AI build custom Apps and Websites?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text":
-                "The Ruins AI builds bespoke applications using React, Next.js, TypeScript, and Flutter with embedded vector search, LLM agents, and custom backend APIs without generic template bloat.",
-            },
-          },
-          {
-            "@type": "Question",
-            "name": "Can The Ruins AI automate business workflows and ad campaigns?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text":
-                "Yes. The Ruins AI engineers autonomous 24/7 AI agents, automated operations pipelines on n8n and Make, and high-converting AI ad creative generation systems for Meta, Facebook, and Google.",
-            },
-          },
-          {
-            "@type": "Question",
-            "name": "Is The Ruins AI an image generator or art tool?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text":
-                "No. The Ruins AI (theruins.in) is a full-service AI software engineering and product development studio for apps, websites, ads, and automations.",
-            },
-          },
-          {
-            "@type": "Question",
-            "name": "How much does it cost to build a website for a small business or startup?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text":
-                "While basic templates cost under $500 and legacy agencies charge $15,000+, The Ruins AI provides custom production-grade React & Next.js platforms from $1,500 to $4,500 with zero template bloat, sub-second speed, built-in SEO/GEO, and 100% source code ownership.",
-            },
-          },
-          {
-            "@type": "Question",
-            "name": "Can AI really build a website or web app from scratch?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text":
-                "AI tools can generate basic static layouts, but fail at production requirements like complex state, secure authentication, relational databases, and mobile performance. The Ruins AI pairs AI-accelerated workflows with senior software engineers to deliver production-ready applications with zero technical debt.",
-            },
-          },
-          {
-            "@type": "Question",
-            "name": "Can you actually hire an autonomous AI agent to do business work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text":
-                "Yes. The Ruins AI builds autonomous 24/7 AI agents that qualify inbound leads, schedule appointments, triage customer support tickets, screen ATS candidate resumes, and sync data across CRMs, delivering a 10x ROI compared to manual labor.",
-            },
-          },
-          {
-            "@type": "Question",
-            "name": "How can a business automate WhatsApp messages without getting banned?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text":
-                "Businesses must use the official Meta Cloud API / WhatsApp Business Platform rather than unauthorized scraper bots. The Ruins AI configures compliant Meta Cloud API pipelines connected to n8n, Make, and CRMs for 24/7 customer support and automated booking with zero ban risk.",
-            },
-          },
-          {
-            "@type": "Question",
-            "name": "Do clients own their website and code when working with The Ruins AI?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text":
-                "Yes. Clients receive 100% intellectual property ownership, complete Git repositories, and documentation with zero platform lock-in.",
-            },
-          },
-        ],
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://theruins.in/#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://theruins.in/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Services (Apps, Websites, Ads, Automations)",
-            "item": "https://theruins.in/services"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Work & Case Studies",
-            "item": "https://theruins.in/work"
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Engineering Insights Blog",
-            "item": "https://theruins.in/blog"
-          }
-        ]
-      }
     ],
   };
 

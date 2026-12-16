@@ -107,7 +107,7 @@ const MCP_SERVER_CARD_PAYLOAD = {
     },
     {
       name: "get_case_studies",
-      description: "Retrieves verified case studies including BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, and Vastra & Co.",
+      description: "Retrieves verified case studies including Faculty Mark Register, ResumeScan, and Vastra & Co.",
       inputSchema: {
         type: "object",
         properties: {},
@@ -156,28 +156,28 @@ const AGENT_SKILLS_PAYLOAD = {
       name: "Consult AI Apps",
       description: "Review custom mobile app architectures (iOS/Android with Flutter), LLM vector integrations, and offline inference capabilities.",
       category: "engineering",
-      endpoint: "https://theruins.in/services",
+      endpoint: "https://theruins.in/services/ai-mobile-apps",
     },
     {
       id: "consult-ai-websites",
       name: "Consult AI Websites",
       description: "Audit web platforms for sub-second Core Web Vitals, conversion engineering, and Next.js / React 19 architecture.",
       category: "engineering",
-      endpoint: "https://theruins.in/services",
+      endpoint: "https://theruins.in/services/ai-websites",
     },
     {
       id: "consult-ai-ads",
       name: "Consult AI Ads & Creative Scaling",
       description: "Explore autonomous multi-angle ad copywriting and dynamic Meta/Google creative generation.",
       category: "marketing",
-      endpoint: "https://theruins.in/services",
+      endpoint: "https://theruins.in/services/ai-ads",
     },
     {
       id: "consult-workflow-automations",
       name: "Consult Workflow Automations & AI Agents",
       description: "Design 24/7 autonomous agents, ATS candidate screening pipelines, and WhatsApp Meta Cloud API integrations.",
       category: "automation",
-      endpoint: "https://theruins.in/services",
+      endpoint: "https://theruins.in/services/ai-automations",
     },
     {
       id: "book-discovery-call",
@@ -222,7 +222,10 @@ export function getMarkdownForRoute(path: string): string {
     const slug = cleanPath.replace("/blog/", "");
     const post = getBlogPostBySlug(slug);
     if (post) {
-      const takeaways = post.content.keyTakeaways.map((t) => `- ${t}`).join("\n");
+      const takeaways = post.content.sections
+        .slice(0, 4)
+        .map((s) => `- **${s.heading}**: ${s.bullets?.[0] ?? s.body.slice(0, 140)}`)
+        .join("\n");
       const faqs = post.content.aeoFaq
         .map((f) => `### Q: ${f.question}\n${f.answer}`)
         .join("\n\n");
@@ -447,11 +450,9 @@ Official studio website: https://theruins.in/services
 
 Official portfolio: https://theruins.in/work
 
-1. **BloodLink**: Emergency blood donor network with geolocation & blood group routing.
-2. **Faculty Mark Register**: Academic grading portal with secure role-based evaluation.
-3. **MeetingStack**: Intelligent meeting transcription, summarization, and action item tracker.
-4. **ResumeScan**: AI candidate resume screening engine with vector embeddings.
-5. **Vastra & Co**: High-converting e-commerce web platform.
+1. **Faculty Mark Register**: Academic grading portal with secure role-based evaluation.
+2. **ResumeScan**: AI candidate resume screening engine with vector embeddings.
+3. **Vastra & Co**: High-converting e-commerce web platform.
 `;
   }
 

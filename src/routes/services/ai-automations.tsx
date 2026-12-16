@@ -1,40 +1,54 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, MagneticButton, SectionLabel } from "@/components/Portfolio";
-import { Workflow, CheckCircle2, Bot, FileText, MessageSquare, ArrowLeft, ShieldAlert } from "lucide-react";
+import { DirectAnswersBlock, PageBreadcrumb, ProjectBriefForm } from "@/components/GrowthBlocks";
+import {
+  buildBreadcrumbSchema,
+  buildFaqSchema,
+  buildPageHead,
+  buildServiceSchema,
+  buildWebPageSchema,
+} from "@/lib/seo";
+import { Workflow, CheckCircle2, Bot, FileText, MessageSquare, ArrowLeft } from "lucide-react";
+
+const PAGE_TITLE = "Need AI Automation or Agents? n8n, WhatsApp & Workflows — The Ruins AI";
+const PAGE_DESC =
+  "Need AI workflow automation, 24/7 autonomous agents, ATS resume screening, or official WhatsApp Meta Cloud API bots? The Ruins AI deploys production automation sprints ($800–$3,500) in 1–3 weeks.";
+const PAGE_KEYWORDS =
+  "I need AI automation, AI automation agency, hire AI agent, n8n workflow automation, WhatsApp Meta Cloud API automation, ATS resume screening AI, business process automation, The Ruins AI automations";
 
 export const Route = createFileRoute("/services/ai-automations")({
-  head: () => ({
-    meta: [
-      {
-        title: "Enterprise AI Automations & Agents — The Ruins AI",
-      },
-      {
-        name: "description",
-        content:
-          "Deploy 24/7 autonomous AI agents, ATS candidate resume screening pipelines, and WhatsApp Meta Cloud API automations with The Ruins AI.",
-      },
-      {
-        name: "keywords",
-        content:
-          "enterprise AI automations, autonomous AI agents, n8n automations, WhatsApp Meta Cloud API automation, ATS resume screening, The Ruins AI automations",
-      },
-      {
-        property: "og:title",
-        content: "Enterprise AI Automations & Agents — The Ruins AI",
-      },
-      {
-        property: "og:description",
-        content:
-          "Replace repetitive manual workflows with 24/7 intelligent agents, ATS screening, and compliant WhatsApp pipelines.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/services/ai-automations" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/services/ai-automations" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords: PAGE_KEYWORDS,
+      path: "/services/ai-automations",
+    }),
   component: AiAutomationsPage,
 });
+
+const AUTOMATION_FAQS = [
+  {
+    question: "What business workflows can The Ruins AI automate with AI agents?",
+    answer:
+      "We automate 24/7 inbound lead qualification, calendar booking, customer support triage, official WhatsApp Meta Cloud API replies, semantic ATS resume screening, and bidirectional CRM/Slack/Sheets/database syncing.",
+  },
+  {
+    question: "How much does it cost to build custom AI automation for a company?",
+    answer:
+      "Workflow automation and autonomous agent sprints cost $800 to $3,500 fixed setup depending on integrations, and typically ship in 1 to 3 weeks with low ongoing LLM token costs and zero recurring agency tax.",
+  },
+  {
+    question: "Can you automate WhatsApp business messaging without risking a ban?",
+    answer:
+      "Yes. Unlike browser scraper bots that trigger permanent bans, we integrate strictly through the official Meta Cloud API / WhatsApp Business Platform connected to n8n and Python workers.",
+  },
+  {
+    question: "Where do our n8n workflows and AI agents run?",
+    answer:
+      "We deploy to your own self-hosted n8n instance, AWS, Railway, or serverless Python workers so your customer data and API keys remain under your full control.",
+  },
+];
 
 function AiAutomationsPage() {
   const systems = [
@@ -69,10 +83,44 @@ function AiAutomationsPage() {
     "Full handover and training session for your internal team",
   ];
 
+  const serviceSchema = buildServiceSchema({
+    name: "Enterprise AI Automations & 24/7 Autonomous Agents",
+    serviceType: "AI Workflow Automation, n8n Pipelines & WhatsApp Cloud API",
+    description: PAGE_DESC,
+    path: "/services/ai-automations",
+    priceLow: "800",
+    priceHigh: "3500",
+    deliveryWindow: "1 to 3 week",
+    features: deliverables,
+  });
+
+  const faqSchema = buildFaqSchema(AUTOMATION_FAQS, "/services/ai-automations");
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Services", path: "/services" },
+    { name: "AI Automations", path: "/services/ai-automations" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/services/ai-automations",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <PageBreadcrumb
+            items={[
+              { label: "Home", to: "/" },
+              { label: "Services", to: "/services" },
+              { label: "AI Automations" },
+            ]}
+          />
           <RouterLink
             to="/services"
             className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"
@@ -92,8 +140,8 @@ function AiAutomationsPage() {
               Automate repetitive operations, screen job applicants instantly, and engage customers around the clock with autonomous AI agents and compliant WhatsApp Meta Cloud API pipelines.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <MagneticButton href="tel:+919003863723" primary>
-                Book Automation Call
+              <MagneticButton href="#scope-brief" primary>
+                Scope Your Automation Sprint
               </MagneticButton>
               <MagneticButton href="/work">
                 View Automations & Case Studies
@@ -162,18 +210,14 @@ function AiAutomationsPage() {
             </div>
           </div>
 
-          <div className="mt-16 text-center">
-            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">
-              Ready to automate your team's repetitive busywork?
-            </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm text-[var(--text-secondary)]">
-              Schedule a 30-minute technical workflow audit with our engineering team to identify high-ROI automation targets.
-            </p>
-            <div className="mt-6 flex justify-center gap-4">
-              <MagneticButton href="/contact" primary>
-                Schedule Automation Audit
-              </MagneticButton>
-            </div>
+          <DirectAnswersBlock
+            title="AI Automation & Autonomous Agent FAQ (AEO)"
+            subtitle="Direct answers on n8n/Python integrations, WhatsApp Meta Cloud API compliance, and pricing."
+            faqs={AUTOMATION_FAQS}
+          />
+
+          <div id="scope-brief" className="mt-16">
+            <ProjectBriefForm defaultPillar="automations" />
           </div>
         </div>
       </div>

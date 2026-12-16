@@ -1,4 +1,5 @@
 import { CSSProperties, useEffect, useRef } from "react";
+import { isIntroPlaying } from "./Intro/introState";
 
 function parseColor(input: string): [number, number, number, number] {
   if (!input) return [255, 255, 255, 1];
@@ -341,6 +342,12 @@ export default function GlitterWrap(userProps: Props) {
     };
 
     const loop = (t: number) => {
+      // Hidden behind the intro overlay: skip drawing entirely.
+      if (isIntroPlaying()) {
+        lastT = t;
+        rafRef.current = requestAnimationFrame(loop);
+        return;
+      }
       const delta = t - lastT;
       if (delta >= FRAME_MS) {
         lastT = t - (delta % FRAME_MS);
@@ -352,7 +359,7 @@ export default function GlitterWrap(userProps: Props) {
     };
 
     // Defer loop start until main thread is idle to guarantee 0ms TBT impact
-    let idleTimeout = setTimeout(() => {
+    const idleTimeout = setTimeout(() => {
       lastT = performance.now();
       rafRef.current = requestAnimationFrame(loop);
     }, isMobile ? 800 : 300);

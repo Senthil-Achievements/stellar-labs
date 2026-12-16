@@ -1,40 +1,54 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, MagneticButton, SectionLabel } from "@/components/Portfolio";
-import { Sparkles, CheckCircle2, TrendingUp, Target, BarChart3, ArrowLeft, Megaphone } from "lucide-react";
+import { DirectAnswersBlock, PageBreadcrumb, ProjectBriefForm } from "@/components/GrowthBlocks";
+import {
+  buildBreadcrumbSchema,
+  buildFaqSchema,
+  buildPageHead,
+  buildServiceSchema,
+  buildWebPageSchema,
+} from "@/lib/seo";
+import { Sparkles, CheckCircle2, TrendingUp, Target, ArrowLeft, Megaphone } from "lucide-react";
+
+const PAGE_TITLE = "Need AI Ads & Automated Funnels? Meta & Google Ads Studio — The Ruins AI";
+const PAGE_DESC =
+  "Need automated AI ads for Meta, Instagram, or Google? The Ruins AI builds dynamic ad creative engines, copywriting systems, and high-converting lead & recruitment funnels in 7–10 days ($1,200–$3,000).";
+const PAGE_KEYWORDS =
+  "I need AI ads, AI ads agency, Meta ads automation, Google ads creative automation, automated ad copywriting, Meta recruitment ads, lower CPA with AI ads, The Ruins AI ads";
 
 export const Route = createFileRoute("/services/ai-ads")({
-  head: () => ({
-    meta: [
-      {
-        title: "Meta & Google AI Ads Automation — The Ruins AI",
-      },
-      {
-        name: "description",
-        content:
-          "Automate Meta and Google ad copywriting, multi-angle creative testing, and high-converting recruitment funnels with The Ruins AI.",
-      },
-      {
-        name: "keywords",
-        content:
-          "AI ads automation, Meta ads AI, Google ads creative automation, recruitment marketing ads, automated copywriting, The Ruins AI ads",
-      },
-      {
-        property: "og:title",
-        content: "Meta & Google AI Ads Automation — The Ruins AI",
-      },
-      {
-        property: "og:description",
-        content:
-          "High-converting automated ad creative engines and recruitment advertising systems engineered for maximum return on ad spend.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/services/ai-ads" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/services/ai-ads" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords: PAGE_KEYWORDS,
+      path: "/services/ai-ads",
+    }),
   component: AiAdsPage,
 });
+
+const ADS_FAQS = [
+  {
+    question: "How do The Ruins AI ad systems differ from a regular marketing agency?",
+    answer:
+      "Traditional agencies sell slow monthly retainers with 2–4 static ads. We engineer complete acquisition infrastructure in 7 to 10 days ($1,200–$3,000): 20–50+ multi-angle creative variants, Meta CAPI / Google tracking, fast conversion landing pages, and direct CRM webhook routing.",
+  },
+  {
+    question: "Can AI ads work for hiring and high-volume recruitment?",
+    answer:
+      "Yes. Meta (Facebook & Instagram) recruitment funnels paired with automated candidate pre-qualification typically cut cost-per-qualified-applicant compared to passive job boards.",
+  },
+  {
+    question: "What platforms and tracking integrations are included?",
+    answer:
+      "We configure Meta Ads Manager + Conversions API (CAPI), Google Ads + GA4 server-side conversion events, UTM attribution, and instant lead delivery to HubSpot, Airtable, Slack, or WhatsApp.",
+  },
+  {
+    question: "How fast can our ad engine go live?",
+    answer:
+      "Complete creative packs, landing pages, CAPI tracking, and CRM lead pipelines launch within 7 to 10 business days.",
+  },
+];
 
 function AiAdsPage() {
   const capabilities = [
@@ -69,10 +83,44 @@ function AiAdsPage() {
     "Dedicated analytics dashboard tracking cost per qualified lead",
   ];
 
+  const serviceSchema = buildServiceSchema({
+    name: "Meta & Google AI Ads Automation Systems",
+    serviceType: "AI Advertising Creative & Growth Funnel Engineering",
+    description: PAGE_DESC,
+    path: "/services/ai-ads",
+    priceLow: "1200",
+    priceHigh: "3000",
+    deliveryWindow: "7 to 10 day",
+    features: deliverables,
+  });
+
+  const faqSchema = buildFaqSchema(ADS_FAQS, "/services/ai-ads");
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Services", path: "/services" },
+    { name: "AI Ads", path: "/services/ai-ads" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/services/ai-ads",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <PageBreadcrumb
+            items={[
+              { label: "Home", to: "/" },
+              { label: "Services", to: "/services" },
+              { label: "AI Ads & Funnels" },
+            ]}
+          />
           <RouterLink
             to="/services"
             className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"
@@ -92,8 +140,8 @@ function AiAdsPage() {
               Stop burning budget on slow agency retainers. We deploy automated creative generation systems, psychological copywriting funnels, and high-ROI recruitment campaigns.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <MagneticButton href="tel:+919003863723" primary>
-                Book Ads Strategy Call
+              <MagneticButton href="#scope-brief" primary>
+                Scope Your Ad Engine
               </MagneticButton>
               <MagneticButton href="/work">
                 View Campaign Metrics
@@ -162,18 +210,14 @@ function AiAdsPage() {
             </div>
           </div>
 
-          <div className="mt-16 text-center">
-            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">
-              Ready to lower your customer and applicant acquisition costs?
-            </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm text-[var(--text-secondary)]">
-              Discover how AI ad funnels can generate consistent, qualified leads for your company.
-            </p>
-            <div className="mt-6 flex justify-center gap-4">
-              <MagneticButton href="/contact" primary>
-                Book Ads Audit
-              </MagneticButton>
-            </div>
+          <DirectAnswersBlock
+            title="AI Ads & Growth Funnel FAQ (AEO)"
+            subtitle="Direct answers on Meta/Google AI creative systems, CAPI tracking, and turnaround speed."
+            faqs={ADS_FAQS}
+          />
+
+          <div id="scope-brief" className="mt-16">
+            <ProjectBriefForm defaultPillar="ads" />
           </div>
         </div>
       </div>

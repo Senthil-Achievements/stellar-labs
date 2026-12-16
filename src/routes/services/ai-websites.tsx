@@ -1,40 +1,54 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, MagneticButton, SectionLabel } from "@/components/Portfolio";
+import { DirectAnswersBlock, PageBreadcrumb, ProjectBriefForm } from "@/components/GrowthBlocks";
+import {
+  buildBreadcrumbSchema,
+  buildFaqSchema,
+  buildPageHead,
+  buildServiceSchema,
+  buildWebPageSchema,
+} from "@/lib/seo";
 import { Globe, CheckCircle2, Zap, Gauge, Search, ArrowLeft, Code2 } from "lucide-react";
 
+const PAGE_TITLE = "Need a Custom AI Website? Next.js & React Studio — The Ruins AI";
+const PAGE_DESC =
+  "Looking to build a fast custom AI website or web platform? The Ruins AI engineers sub-second React 19 & Next.js sites ($1,500–$4,500, 2–4 weeks) with built-in SEO, GEO, AEO & 100% code ownership.";
+const PAGE_KEYWORDS =
+  "I need a website, build AI website, custom website development agency, Next.js web development, React 19 engineering studio, high speed web platforms, SEO AEO GEO website, The Ruins AI websites";
+
 export const Route = createFileRoute("/services/ai-websites")({
-  head: () => ({
-    meta: [
-      {
-        title: "Custom Next.js & AI Web Development — The Ruins AI",
-      },
-      {
-        name: "description",
-        content:
-          "High-performance React 19 & Next.js web platforms with sub-second speed, zero template bloat, and built-in AI answer engine optimization.",
-      },
-      {
-        name: "keywords",
-        content:
-          "custom AI websites, Next.js web development, React 19 engineering studio, high speed web platforms, bespoke web design, The Ruins AI websites",
-      },
-      {
-        property: "og:title",
-        content: "Custom Next.js & AI Web Development — The Ruins AI",
-      },
-      {
-        property: "og:description",
-        content:
-          "Production-grade custom web platforms with sub-second Core Web Vitals and built-in AI search optimization.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/services/ai-websites" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/services/ai-websites" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords: PAGE_KEYWORDS,
+      path: "/services/ai-websites",
+    }),
   component: AiWebsitesPage,
 });
+
+const WEBSITE_FAQS = [
+  {
+    question: "I need a custom website built fast — how much does it cost and how long does it take?",
+    answer:
+      "At The Ruins AI, production React 19 & Next.js websites range from $1,500 to $4,500 and ship in 2 to 4 weeks. You get sub-second Core Web Vitals, zero template bloat, built-in SEO/GEO/AEO indexing, and 100% source code ownership.",
+  },
+  {
+    question: "Should I use an AI website builder (Wix/Framer AI) or hire an AI web agency?",
+    answer:
+      "AI site builders generate quick visual mockups but trap you in monthly fees and lack database state, secure auth, custom APIs, and technical SEO/AEO schema graphs. We use AI-assisted workflows paired with senior engineers so you own clean, high-converting production code.",
+  },
+  {
+    question: "Do your websites come optimized for ChatGPT, Perplexity, and Google AI Overviews?",
+    answer:
+      "Yes. Every web platform ships with Schema.org JSON-LD graphs, llms.txt markdown endpoints, semantic HTML headings, and conversion-focused SXO layouts built specifically for traditional and AI answer engines.",
+  },
+  {
+    question: "Will I own the source code and hosting after launch?",
+    answer:
+      "Yes, 100%. You receive full GitHub repository access, deployment pipelines (Vercel, Cloudflare, or AWS), and zero ongoing vendor lock-in.",
+  },
+];
 
 function AiWebsitesPage() {
   const pillars = [
@@ -69,10 +83,44 @@ function AiWebsitesPage() {
     "Responsive testing across 12+ real mobile and desktop viewports",
   ];
 
+  const serviceSchema = buildServiceSchema({
+    name: "Custom AI Websites & Next.js Platforms",
+    serviceType: "Custom AI Web Development & SEO/GEO Engineering",
+    description: PAGE_DESC,
+    path: "/services/ai-websites",
+    priceLow: "1500",
+    priceHigh: "4500",
+    deliveryWindow: "2 to 4 week",
+    features: deliverables,
+  });
+
+  const faqSchema = buildFaqSchema(WEBSITE_FAQS, "/services/ai-websites");
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Services", path: "/services" },
+    { name: "AI Websites", path: "/services/ai-websites" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/services/ai-websites",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <PageBreadcrumb
+            items={[
+              { label: "Home", to: "/" },
+              { label: "Services", to: "/services" },
+              { label: "AI Websites" },
+            ]}
+          />
           <RouterLink
             to="/services"
             className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"
@@ -92,8 +140,8 @@ function AiWebsitesPage() {
               We design and code production-grade web applications with zero template bloat, sub-second speed, and built-in AI search engine optimization.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <MagneticButton href="tel:+919003863723" primary>
-                Book Web Strategy Call
+              <MagneticButton href="#scope-brief" primary>
+                Scope Your Website Sprint
               </MagneticButton>
               <MagneticButton href="/work">
                 Explore Shipped Platforms
@@ -162,18 +210,14 @@ function AiWebsitesPage() {
             </div>
           </div>
 
-          <div className="mt-16 text-center">
-            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">
-              Ready for a custom web platform that ranks and converts?
-            </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm text-[var(--text-secondary)]">
-              Skip agency bureaucracy. Book a direct technical discovery session with our founding engineering team.
-            </p>
-            <div className="mt-6 flex justify-center gap-4">
-              <MagneticButton href="/contact" primary>
-                Get Web Proposal
-              </MagneticButton>
-            </div>
+          <DirectAnswersBlock
+            title="Website Engineering FAQ (AEO & Cost Breakdown)"
+            subtitle="Clear answers for founders & businesses looking to build a custom high-converting website."
+            faqs={WEBSITE_FAQS}
+          />
+
+          <div id="scope-brief" className="mt-16">
+            <ProjectBriefForm defaultPillar="websites" />
           </div>
         </div>
       </div>

@@ -1,38 +1,22 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 import { MapPin, Globe, ArrowRight, ShieldCheck, Clock, Building2 } from "lucide-react";
 
+const PAGE_TITLE = "Service Areas & Regional Hubs — The Ruins AI";
+const PAGE_DESC =
+  "Explore The Ruins AI global software engineering coverage: Headquarters in Chennai, India, and dedicated service delivery for US, UK, and UAE clients.";
+
 export const Route = createFileRoute("/locations/")({
-  head: () => ({
-    meta: [
-      {
-        title: "Service Areas & Regional Hubs — The Ruins AI",
-      },
-      {
-        name: "description",
-        content:
-          "Explore The Ruins AI global software engineering coverage: Headquarters in Chennai, India, and dedicated service delivery for US, UK, and UAE clients.",
-      },
-      {
-        name: "keywords",
-        content:
-          "The Ruins AI service areas, AI software studio Chennai, AI software agency USA, UK AI development studio, UAE AI software engineering",
-      },
-      {
-        property: "og:title",
-        content: "Service Areas & Regional Hubs — The Ruins AI",
-      },
-      {
-        property: "og:description",
-        content:
-          "Global AI software engineering with dedicated delivery in India, United States, United Kingdom, and the UAE.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/locations" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/locations" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords:
+        "The Ruins AI service areas, AI software studio Chennai, AI software agency USA, UK AI development studio, UAE AI software engineering",
+      path: "/locations",
+    }),
   component: LocationsIndexPage,
 });
 
@@ -72,10 +56,23 @@ const LOCATIONS = [
 ];
 
 function LocationsIndexPage() {
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Service Areas", path: "/locations" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/locations",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <PageBreadcrumb items={[{ label: "Home", to: "/" }, { label: "Service Areas" }]} />
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
               <span>Global Reach · Local Accountability</span>

@@ -1,5 +1,6 @@
 import * as React from "react";
 import { useEffect, useRef } from "react";
+import { isIntroPlaying } from "./Intro/introState";
 
 type Props = {
   className?: string;
@@ -331,6 +332,13 @@ export default function RisingLines(userProps: Props) {
 
     let lastT = performance.now();
     const loop = (t: number) => {
+      // The intro overlay covers this field; skip the draw entirely so it does
+      // not compete with the intro for main-thread and compositor time.
+      if (isIntroPlaying()) {
+        lastT = t;
+        rafRef.current = requestAnimationFrame(loop);
+        return;
+      }
       const delta = t - lastT;
       if (delta >= FRAME_MS && visible) {
         lastT = t - (delta % FRAME_MS);

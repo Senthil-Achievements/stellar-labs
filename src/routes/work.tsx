@@ -1,54 +1,42 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteChrome, Work, Testimonials } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
+
+const PAGE_TITLE = "Case Studies & Work — The Ruins AI Studio";
+const PAGE_DESC =
+  "Explore shipped digital products, custom AI mobile apps, web platforms, and automated systems engineered by The Ruins AI studio.";
 
 export const Route = createFileRoute("/work")({
-  head: () => ({
-    meta: [
-      {
-        title: "Case Studies & Work — The Ruins AI Studio",
-      },
-      {
-        name: "description",
-        content:
-          "Explore shipped digital products, custom AI mobile apps, web platforms, and automated systems engineered by The Ruins AI studio.",
-      },
-      {
-        name: "keywords",
-        content:
-          "The Ruins AI work, THERUINS portfolio, AI software case studies, shipped Flutter apps, custom web platforms, BloodLink, MeetingStack, ResumeScan",
-      },
-      {
-        property: "og:title",
-        content: "Case Studies & Work — The Ruins AI Studio",
-      },
-      {
-        property: "og:description",
-        content:
-          "Featured case studies: BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, Vastra & Co. Shipped by The Ruins AI (theruins.in).",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/work" },
-      { name: "twitter:card", content: "summary_large_image" },
-      {
-        name: "twitter:title",
-        content: "Case Studies & Work — The Ruins AI Studio",
-      },
-      {
-        name: "twitter:description",
-        content:
-          "Featured case studies: BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, Vastra & Co. Shipped by The Ruins AI (theruins.in).",
-      },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/work" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords:
+        "The Ruins AI work, THERUINS portfolio, AI software case studies, shipped Flutter apps, custom web platforms, ResumeScan, Faculty Mark Register, Vastra",
+      path: "/work",
+    }),
   component: WorkPage,
 });
 
 function WorkPage() {
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Work & Case Studies", path: "/work" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/work",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-4 sm:pt-8 pb-4">
+          <PageBreadcrumb items={[{ label: "Home", to: "/" }, { label: "Work & Case Studies" }]} />
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
             <span>Shipped Products & Case Studies</span>
           </div>

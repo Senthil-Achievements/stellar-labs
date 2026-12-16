@@ -1,42 +1,42 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteChrome, EntityFactsheet, WhyUs, Testimonials, Industries } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
+
+const PAGE_TITLE = "About Us — The Ruins AI | Engineering Philosophy";
+const PAGE_DESC =
+  "Learn how The Ruins AI combines software engineering and artificial intelligence to build high-impact apps, websites, ads, and automations.";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      {
-        title: "About Us — The Ruins AI | Engineering Philosophy",
-      },
-      {
-        name: "description",
-        content:
-          "Learn how The Ruins AI combines software engineering and artificial intelligence to build high-impact apps, websites, ads, and automations.",
-      },
-      {
-        name: "keywords",
-        content:
-          "about The Ruins AI, THERUINS team, AI startup studio, software engineering studio, AI engineering philosophy, Apps Websites Ads Automations",
-      },
-      { property: "og:title", content: "About Us — The Ruins AI | Engineering Philosophy" },
-      {
-        property: "og:description",
-        content:
-          "The official team, engineering standard, and 4 pillars behind The Ruins AI (theruins.in).",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/about" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/about" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords:
+        "about The Ruins AI, THERUINS team, AI startup studio, software engineering studio, AI engineering philosophy, Apps Websites Ads Automations",
+      path: "/about",
+    }),
   component: AboutPage,
 });
 
 function AboutPage() {
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "About", path: "/about" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/about",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-4 sm:pt-8 pb-4">
+          <PageBreadcrumb items={[{ label: "Home", to: "/" }, { label: "About" }]} />
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
             <span>Studio & Philosophy</span>
           </div>

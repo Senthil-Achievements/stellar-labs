@@ -1,47 +1,22 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
-import { SiteChrome, PillarsSection, Services, TechStack, FaqSection, FadeUp, SectionLabel } from "@/components/Portfolio";
+import { SiteChrome, PillarsSection, Services, TechStack, FaqSection } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 import { Smartphone, Globe, Sparkles, Workflow, ArrowRight } from "lucide-react";
 
+const PAGE_TITLE = "Services — Custom AI Websites, Apps, Ads & Automation | The Ruins AI";
+const PAGE_DESC =
+  "Explore The Ruins AI 4 core engineering pillars: custom AI mobile apps, high-performance Next.js websites, automated Meta & Google AI ads, and 24/7 enterprise automations.";
+
 export const Route = createFileRoute("/services/")({
-  head: () => ({
-    meta: [
-      {
-        title: "Services — The Ruins AI | Apps, Websites & Automations",
-      },
-      {
-        name: "description",
-        content:
-          "Explore The Ruins AI 4 core engineering pillars: custom mobile apps, high-performance websites, automated ads, and intelligent enterprise automations.",
-      },
-      {
-        name: "keywords",
-        content:
-          "The Ruins AI services, AI mobile apps development, custom AI websites, AI ads automation, enterprise automations, Flutter app engineering, Meta recruitment ads, autonomous AI agents, SaaS development",
-      },
-      {
-        property: "og:title",
-        content: "Services — The Ruins AI | Apps, Websites & Automations",
-      },
-      {
-        property: "og:description",
-        content:
-          "Custom AI apps, high-speed websites, AI ad systems, and enterprise workflow automations engineered by The Ruins AI (theruins.in).",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/services" },
-      { name: "twitter:card", content: "summary_large_image" },
-      {
-        name: "twitter:title",
-        content: "Services — The Ruins AI | Apps, Websites & Automations",
-      },
-      {
-        name: "twitter:description",
-        content:
-          "Custom AI apps, high-speed websites, AI ad systems, and enterprise workflow automations engineered by The Ruins AI (theruins.in).",
-      },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/services" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords:
+        "The Ruins AI services, I need a website, need a mobile app, AI ads agency, AI automation agency, Flutter app engineering, Meta recruitment ads, autonomous AI agents, custom Next.js website",
+      path: "/services",
+    }),
   component: ServicesPage,
 });
 
@@ -85,10 +60,23 @@ const DEDICATED_SERVICES = [
 ];
 
 function ServicesPage() {
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Services", path: "/services" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/services",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-4 sm:pt-8 pb-8">
+          <PageBreadcrumb items={[{ label: "Home", to: "/" }, { label: "Services" }]} />
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
             <span>4 Core Engineering Pillars</span>
           </div>

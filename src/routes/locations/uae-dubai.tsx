@@ -1,38 +1,22 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
 import { Sparkles, Clock, CheckCircle2, ArrowLeft, Building2, Zap } from "lucide-react";
 
+const PAGE_TITLE = "AI Software Studio in Dubai & UAE — The Ruins AI";
+const PAGE_DESC =
+  "Custom AI apps, Next.js web platforms, and automated business workflows for Dubai, Abu Dhabi, and UAE enterprises engineered by The Ruins AI.";
+
 export const Route = createFileRoute("/locations/uae-dubai")({
-  head: () => ({
-    meta: [
-      {
-        title: "AI Software Studio in Dubai & UAE — The Ruins AI",
-      },
-      {
-        name: "description",
-        content:
-          "Custom AI apps, Next.js web platforms, and automated business workflows for Dubai, Abu Dhabi, and UAE enterprises engineered by The Ruins AI.",
-      },
-      {
-        name: "keywords",
-        content:
-          "AI software development Dubai, UAE software engineering studio, custom apps Abu Dhabi, Next.js agency Dubai, AI automations Middle East, The Ruins AI Dubai",
-      },
-      {
-        property: "og:title",
-        content: "AI Software Studio in Dubai & UAE — The Ruins AI",
-      },
-      {
-        property: "og:description",
-        content:
-          "High-performance custom AI applications and autonomous workflow automations engineered for leaders across the United Arab Emirates.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/locations/uae-dubai" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/locations/uae-dubai" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords:
+        "AI software development Dubai, UAE software engineering studio, custom apps Abu Dhabi, Next.js agency Dubai, AI automations Middle East, The Ruins AI Dubai",
+      path: "/locations/uae-dubai",
+    }),
   component: UaeDubaiLocationPage,
 });
 
@@ -60,10 +44,42 @@ function UaeDubaiLocationPage() {
     },
   ];
 
+  const regionalServiceSchema = buildServiceSchema({
+    name: "Dubai & UAE AI Apps, Websites & Enterprise Automations",
+    serviceType: "AI Software Engineering Studio (United Arab Emirates)",
+    description: PAGE_DESC,
+    path: "/locations/uae-dubai",
+    priceLow: "1500",
+    priceHigh: "7500",
+    deliveryWindow: "2 to 6 week",
+    features: uaeFeatures.map((f) => f.title),
+    areaServed: ["United Arab Emirates", "Dubai", "Abu Dhabi"],
+  });
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Locations", path: "/locations" },
+    { name: "Dubai & UAE", path: "/locations/uae-dubai" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/locations/uae-dubai",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(regionalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <PageBreadcrumb
+            items={[
+              { label: "Home", to: "/" },
+              { label: "Locations", to: "/locations" },
+              { label: "Dubai & UAE" },
+            ]}
+          />
           <RouterLink
             to="/locations"
             className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"

@@ -36,3 +36,6 @@ dist-ssr
 
 # Local GUI test scripts + screenshots
 gui-test-screenshots/
+
+# Local design-review scratch (hallmark skill)
+.hallmark/

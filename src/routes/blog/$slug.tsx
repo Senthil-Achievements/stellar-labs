@@ -1,7 +1,9 @@
 import { createFileRoute, Link as RouterLink, useParams } from "@tanstack/react-router";
-import { SiteChrome, SectionLabel, FadeUp, MagneticButton } from "@/components/Portfolio";
+import { SiteChrome } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildPageHead } from "@/lib/seo";
 import { getBlogPostBySlug, BLOG_POSTS } from "@/data/blog-posts";
-import { ArrowLeft, Clock, Calendar, User, Share2, CheckCircle2, HelpCircle } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Clock, Calendar, User, CheckCircle2, HelpCircle, List } from "lucide-react";
 
 export const Route = createFileRoute("/blog/$slug")({
   head: ({ params }) => {
@@ -13,25 +15,22 @@ export const Route = createFileRoute("/blog/$slug")({
     const keywords = post
       ? `${post.keywords.join(", ")}, The Ruins AI, The Ruins, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, intelligent automations`
       : "The Ruins AI, THERUINS, AI apps, custom websites, AI ads, automation, engineering";
-    const canonical = `https://theruins.in/blog/${params.slug}`;
+
+    const head = buildPageHead({
+      title,
+      description,
+      keywords,
+      path: `/blog/${params.slug}`,
+      type: "article",
+    });
 
     return {
+      ...head,
       meta: [
-        { title },
-        { name: "description", content: description },
-        { name: "keywords", content: keywords },
-        { name: "author", content: "The Ruins AI Engineering Group" },
+        ...head.meta,
+        { name: "author", content: post?.author ?? "The Ruins AI Engineering Group" },
         { name: "publisher", content: "The Ruins AI" },
-        { property: "og:site_name", content: "The Ruins AI (THERUINS)" },
-        { property: "og:title", content: title },
-        { property: "og:description", content: description },
-        { property: "og:type", content: "article" },
-        { property: "og:url", content: canonical },
-        { name: "twitter:card", content: "summary_large_image" },
-        { name: "twitter:title", content: title },
-        { name: "twitter:description", content: description },
       ],
-      links: [{ rel: "canonical", href: canonical }],
     };
   },
   component: BlogPostDetailPage,
@@ -71,6 +70,7 @@ function BlogPostDetailPage() {
     "@type": "BlogPosting",
     "headline": post.title,
     "description": post.excerpt,
+    "image": "https://theruins.in/og-image.svg",
     "author": {
       "@type": "Organization",
       "name": post.author,
@@ -87,12 +87,17 @@ function BlogPostDetailPage() {
       },
     },
     "datePublished": post.date,
+    "dateModified": "2026-12-07",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": `https://theruins.in/blog/${post.slug}`,
     },
     "keywords": post.keywords.join(", "),
   };
+
+  const relatedPosts = BLOG_POSTS.filter((p) => p.slug !== post.slug)
+    .sort((a, b) => (a.category === post.category ? -1 : b.category === post.category ? 1 : 0))
+    .slice(0, 3);
 
   // Breadcrumb Schema
   const breadcrumbJsonLd = {
@@ -152,6 +157,13 @@ function BlogPostDetailPage() {
 
       <article className="relative pt-32 pb-24">
         <div className="mx-auto max-w-4xl px-5 sm:px-6">
+          <PageBreadcrumb
+            items={[
+              { label: "Home", to: "/" },
+              { label: "Insights", to: "/blog" },
+              { label: post.title },
+            ]}
+          />
           {/* Back button */}
           <RouterLink
             to="/blog"
@@ -195,12 +207,47 @@ function BlogPostDetailPage() {
 
           {/* Article Main Body */}
           <div className="mt-8 space-y-8 text-xs sm:text-base leading-relaxed text-[var(--text-primary)]">
-            <p className="text-sm sm:text-lg leading-relaxed text-white font-medium">
+            <p className="aeo-direct-answer text-sm sm:text-lg leading-relaxed text-white font-medium">
               {post.content.intro}
             </p>
 
+            {/* SXO Table of Contents */}
+            <nav
+              aria-label="Article contents"
+              className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.65)] p-4 sm:p-5"
+            >
+              <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-wider text-[#F5C76A]">
+                <List className="h-3.5 w-3.5" />
+                <span>In This Engineering Guide</span>
+              </div>
+              <ul className="mt-3 grid grid-cols-1 gap-1.5 sm:grid-cols-2 text-xs">
+                {post.content.sections.map((s, idx) => (
+                  <li key={idx}>
+                    <a
+                      href={`#section-${idx + 1}`}
+                      className="text-[var(--text-secondary)] hover:text-[#F5C76A] transition-colors"
+                    >
+                      {idx + 1}. {s.heading}
+                    </a>
+                  </li>
+                ))}
+                <li>
+                  <a
+                    href="#aeo-faq"
+                    className="text-[#F5C76A]/90 hover:text-[#F5C76A] transition-colors"
+                  >
+                    Direct Answers & AEO FAQ →
+                  </a>
+                </li>
+              </ul>
+            </nav>
+
             {post.content.sections.map((section, i) => (
-              <section key={i} className="space-y-4 pt-4 border-t border-[rgba(255,255,255,0.05)]">
+              <section
+                id={`section-${i + 1}`}
+                key={i}
+                className="scroll-mt-28 space-y-4 pt-4 border-t border-[rgba(255,255,255,0.05)]"
+              >
                 <h2 className="font-display text-xl sm:text-2xl font-semibold text-white">
                   {section.heading}
                 </h2>
@@ -221,7 +268,10 @@ function BlogPostDetailPage() {
             ))}
 
             {/* AEO / Answer Engine Q&A Block */}
-            <div className="mt-12 rounded-2xl border border-[rgba(245,199,106,0.3)] bg-[radial-gradient(ellipse_at_top,rgba(245,199,106,0.08),rgba(15,18,24,0.9))] p-6 sm:p-8">
+            <div
+              id="aeo-faq"
+              className="scroll-mt-28 mt-12 rounded-2xl border border-[rgba(245,199,106,0.3)] bg-[radial-gradient(ellipse_at_top,rgba(245,199,106,0.08),rgba(15,18,24,0.9))] p-6 sm:p-8"
+            >
               <div className="flex items-center gap-2 text-xs font-mono text-[#F5C76A]">
                 <HelpCircle className="h-4 w-4" />
                 <span>Answer Engine Optimization (AEO) · Direct Key Answers</span>
@@ -248,6 +298,34 @@ function BlogPostDetailPage() {
               <p className="mt-2 text-sm sm:text-base text-[var(--text-secondary)]">
                 {post.content.conclusion}
               </p>
+            </div>
+          </div>
+
+          {/* Related Guides */}
+          <div className="mt-12">
+            <h3 className="font-display text-lg font-semibold text-white">
+              Related Engineering Guides
+            </h3>
+            <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+              {relatedPosts.map((rel) => (
+                <RouterLink
+                  key={rel.slug}
+                  to="/blog/$slug"
+                  params={{ slug: rel.slug }}
+                  className="group flex flex-col justify-between rounded-xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.7)] p-4 transition-colors hover:border-[#F5C76A]/50"
+                >
+                  <div>
+                    <div className="text-[10px] font-mono text-[#F5C76A]">{rel.category}</div>
+                    <div className="mt-1.5 text-xs font-semibold text-white group-hover:text-[#F5C76A] transition-colors line-clamp-2">
+                      {rel.title}
+                    </div>
+                  </div>
+                  <div className="mt-3 inline-flex items-center gap-1 text-[11px] font-mono text-[var(--text-muted)] group-hover:text-[#F5C76A]">
+                    <span>Read guide</span>
+                    <ArrowUpRight className="h-3 w-3" />
+                  </div>
+                </RouterLink>
+              ))}
             </div>
           </div>
 

@@ -1,40 +1,54 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, MagneticButton, SectionLabel } from "@/components/Portfolio";
-import { Smartphone, CheckCircle2, Cpu, Zap, Shield, ArrowRight, Layers, ArrowLeft } from "lucide-react";
+import { DirectAnswersBlock, PageBreadcrumb, ProjectBriefForm } from "@/components/GrowthBlocks";
+import {
+  buildBreadcrumbSchema,
+  buildFaqSchema,
+  buildPageHead,
+  buildServiceSchema,
+  buildWebPageSchema,
+} from "@/lib/seo";
+import { Smartphone, CheckCircle2, Cpu, Zap, Shield, ArrowLeft } from "lucide-react";
+
+const PAGE_TITLE = "Need an AI Mobile App? Flutter iOS & Android Studio — The Ruins AI";
+const PAGE_DESC =
+  "Need a custom iOS & Android mobile app or AI SaaS application? The Ruins AI ships cross-platform Flutter apps ($2,500–$7,500, 3–6 weeks) with offline sync, LLM integration & 100% code ownership.";
+const PAGE_KEYWORDS =
+  "I need a mobile app, build AI mobile app, AI mobile app development company, Flutter iOS Android developers, on-device LLM mobile app, startup MVP app agency, The Ruins AI mobile apps";
 
 export const Route = createFileRoute("/services/ai-mobile-apps")({
-  head: () => ({
-    meta: [
-      {
-        title: "AI Mobile App Development Company — The Ruins AI",
-      },
-      {
-        name: "description",
-        content:
-          "Custom Flutter iOS & Android mobile apps with embedded LLM inference, offline sync, and sub-second performance engineered by The Ruins AI.",
-      },
-      {
-        name: "keywords",
-        content:
-          "AI mobile app development, Flutter mobile apps, custom iOS Android apps, on-device AI mobile apps, mobile AI studio, The Ruins AI mobile apps",
-      },
-      {
-        property: "og:title",
-        content: "AI Mobile App Development Company — The Ruins AI",
-      },
-      {
-        property: "og:description",
-        content:
-          "High-performance Flutter mobile applications with native speeds and embedded intelligence for founders worldwide.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/services/ai-mobile-apps" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/services/ai-mobile-apps" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords: PAGE_KEYWORDS,
+      path: "/services/ai-mobile-apps",
+    }),
   component: AiMobileAppsPage,
 });
+
+const MOBILE_APP_FAQS = [
+  {
+    question: "How much does it cost to build a custom iOS and Android AI mobile app?",
+    answer:
+      "At The Ruins AI, cross-platform Flutter MVP builds run $2,500 to $7,500 and launch in 3 to 6 weeks. Using a single Flutter codebase cuts dual-native iOS/Android engineering cost by nearly 45% while delivering 60fps native performance.",
+  },
+  {
+    question: "Can my mobile app include ChatGPT/Claude AI features and work offline?",
+    answer:
+      "Yes. We build hybrid architectures combining cloud LLM APIs (OpenAI, Anthropic, vector RAG) with local SQLite/Hive caching and on-device inference (ONNX, MediaPipe) so core workflows still respond without connectivity.",
+  },
+  {
+    question: "Do you handle App Store and Google Play publishing?",
+    answer:
+      "Yes. Every mobile sprint includes production IPA & AAB builds, store asset prep, compliance checklist fixes, CI/CD pipelines, and 30 days of post-launch warranty support.",
+  },
+  {
+    question: "Do I own the Flutter codebase and backend API?",
+    answer:
+      "Yes, 100%. Full GitHub repository ownership, Clean Architecture code, and cloud backend credentials transfer directly to your team.",
+  },
+];
 
 function AiMobileAppsPage() {
   const features = [
@@ -69,10 +83,44 @@ function AiMobileAppsPage() {
     "30 days of post-launch warranty and SLA support",
   ];
 
+  const serviceSchema = buildServiceSchema({
+    name: "AI Mobile App Development (Flutter iOS & Android)",
+    serviceType: "Cross-Platform AI Mobile Application Engineering",
+    description: PAGE_DESC,
+    path: "/services/ai-mobile-apps",
+    priceLow: "2500",
+    priceHigh: "7500",
+    deliveryWindow: "3 to 6 week",
+    features: deliverables,
+  });
+
+  const faqSchema = buildFaqSchema(MOBILE_APP_FAQS, "/services/ai-mobile-apps");
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Services", path: "/services" },
+    { name: "AI Mobile Apps", path: "/services/ai-mobile-apps" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/services/ai-mobile-apps",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <PageBreadcrumb
+            items={[
+              { label: "Home", to: "/" },
+              { label: "Services", to: "/services" },
+              { label: "AI Mobile Apps" },
+            ]}
+          />
           {/* Back link */}
           <RouterLink
             to="/services"
@@ -94,8 +142,8 @@ function AiMobileAppsPage() {
               We engineer custom, cross-platform mobile apps with Flutter that combine native 60fps fluidity with embedded AI capabilities. From startup MVPs to enterprise platforms, shipped in 3 to 6 weeks.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <MagneticButton href="tel:+919003863723" primary>
-                Book Mobile Strategy Call
+              <MagneticButton href="#scope-brief" primary>
+                Scope Your App Build
               </MagneticButton>
               <MagneticButton href="/work">
                 View Shipped Apps
@@ -166,19 +214,14 @@ function AiMobileAppsPage() {
             </div>
           </div>
 
-          {/* CTA Box */}
-          <div className="mt-16 text-center">
-            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">
-              Ready to ship your iOS and Android mobile app?
-            </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm text-[var(--text-secondary)]">
-              Talk directly with senior mobile engineers. Get a realistic technical timeline and fixed-price quote within 24 hours.
-            </p>
-            <div className="mt-6 flex justify-center gap-4">
-              <MagneticButton href="/contact" primary>
-                Schedule Architecture Call
-              </MagneticButton>
-            </div>
+          <DirectAnswersBlock
+            title="Mobile App Engineering FAQ (AEO & Cost Breakdown)"
+            subtitle="Direct answers on Flutter timelines, AI LLM features, App Store deployment, and build investment."
+            faqs={MOBILE_APP_FAQS}
+          />
+
+          <div id="scope-brief" className="mt-16">
+            <ProjectBriefForm defaultPillar="apps" />
           </div>
         </div>
       </div>

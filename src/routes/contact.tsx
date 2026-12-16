@@ -1,45 +1,53 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SiteChrome, FinalCta, FaqSection } from "@/components/Portfolio";
+import { SiteChrome, FaqSection } from "@/components/Portfolio";
+import { PageBreadcrumb, ProjectBriefForm, type PillarKey } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
+
+const PAGE_TITLE = "Contact The Ruins AI — Start Your Website, App, Ads or Automation";
+const PAGE_DESC =
+  "Contact The Ruins AI at hello@theruins.in or scope your project instantly to build custom AI websites, mobile apps, Meta/Google AI ads, or 24/7 workflow automations.";
+
+const VALID_PILLARS: PillarKey[] = ["websites", "apps", "ads", "automations"];
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      {
-        title: "Contact The Ruins AI — Book Strategy Call",
-      },
-      {
-        name: "description",
-        content:
-          "Contact The Ruins AI at hello@theruins.in or book a strategy call with our engineering team to build your next market advantage.",
-      },
-      {
-        name: "keywords",
-        content:
-          "contact The Ruins AI, hire AI software studio, book strategy call, contact hello@theruins.in, hire Flutter mobile developers, custom AI website agency, AI ads consultation",
-      },
-      {
-        property: "og:title",
-        content: "Contact The Ruins AI — Book Strategy Call",
-      },
-      {
-        property: "og:description",
-        content:
-          "Let's discuss your next app, website, ad campaign, or automation. Book a strategy call with The Ruins AI.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/contact" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/contact" }],
-  }),
+  validateSearch: (search: Record<string, unknown>): { service?: PillarKey } => {
+    const raw = typeof search.service === "string" ? search.service : undefined;
+    return {
+      service: raw && VALID_PILLARS.includes(raw as PillarKey) ? (raw as PillarKey) : undefined,
+    };
+  },
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords:
+        "contact The Ruins AI, hire AI software studio, I need a website, need a mobile app, hire AI automation agency, hello@theruins.in, book strategy call",
+      path: "/contact",
+    }),
   component: ContactPage,
 });
 
 function ContactPage() {
+  const { service = "websites" } = Route.useSearch();
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Contact", path: "/contact" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/contact",
+  });
+
   return (
     <SiteChrome showGlitter={false}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-4 sm:pt-8 pb-4 text-center">
+          <div className="flex justify-center">
+            <PageBreadcrumb items={[{ label: "Home", to: "/" }, { label: "Contact" }]} />
+          </div>
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
             <span>Direct Consultation</span>
           </div>
@@ -99,7 +107,10 @@ function ContactPage() {
           </div>
         </div>
 
-        <FinalCta />
+        <div className="mx-auto max-w-6xl px-5 sm:px-6 my-8">
+          <ProjectBriefForm defaultPillar={service} />
+        </div>
+
         <FaqSection />
       </div>
     </SiteChrome>

@@ -1,45 +1,42 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteChrome, Process, TechStack } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
+
+const PAGE_TITLE = "Engineering Process — The Ruins AI Studio";
+const PAGE_DESC =
+  "Explore the 6-stage engineering process at The Ruins AI, from discovery and UI/UX to full-stack development and scale.";
 
 export const Route = createFileRoute("/process")({
-  head: () => ({
-    meta: [
-      {
-        title: "Engineering Process — The Ruins AI Studio",
-      },
-      {
-        name: "description",
-        content:
-          "Explore the 6-stage engineering process at The Ruins AI, from discovery and UI/UX to full-stack development and scale.",
-      },
-      {
-        name: "keywords",
-        content:
-          "software engineering process, The Ruins AI process, agile AI studio roadmap, shipping mobile apps, website development process, automation rollout",
-      },
-      {
-        property: "og:title",
-        content: "Engineering Process — The Ruins AI Studio",
-      },
-      {
-        property: "og:description",
-        content:
-          "Discovery, Strategy, Design, Development, Launch, Scale — the way The Ruins AI builds.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/process" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/process" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords:
+        "software engineering process, The Ruins AI process, agile AI studio roadmap, shipping mobile apps, website development process, automation rollout",
+      path: "/process",
+    }),
   component: ProcessPage,
 });
 
 function ProcessPage() {
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Process", path: "/process" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/process",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-4 sm:pt-8 pb-4">
+          <PageBreadcrumb items={[{ label: "Home", to: "/" }, { label: "Process" }]} />
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
             <span>6-Stage Lifecycle</span>
           </div>

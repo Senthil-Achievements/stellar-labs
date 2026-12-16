@@ -2,40 +2,40 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://theruins.in/</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://theruins.in/services</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <!-- Dedicated Service Pillars -->
   <url>
     <loc>https://theruins.in/services/ai-mobile-apps</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
+    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://theruins.in/services/ai-websites</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
+    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://theruins.in/services/ai-ads</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
+    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://theruins.in/services/ai-automations</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
+    <priority>0.95</priority>
   </url>
   <!-- Service Areas & Regional Hubs -->
   <url>
@@ -168,7 +168,13 @@
   </url>
   <url>
     <loc>https://theruins.in/blog/job-application-bots-vs-ethical-automation</loc>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://theruins.in/blog/small-business-hiring-automation-guide</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>

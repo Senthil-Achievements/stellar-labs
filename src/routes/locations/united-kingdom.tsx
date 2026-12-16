@@ -1,38 +1,22 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
+import { PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
 import { ShieldCheck, Clock, CheckCircle2, ArrowLeft, Building, Lock } from "lucide-react";
 
+const PAGE_TITLE = "AI Engineering Studio for UK & Europe — The Ruins AI";
+const PAGE_DESC =
+  "Custom Flutter mobile apps, Next.js web applications, and enterprise automations for UK scaleups and London founders. GDPR compliant engineering.";
+
 export const Route = createFileRoute("/locations/united-kingdom")({
-  head: () => ({
-    meta: [
-      {
-        title: "AI Engineering Studio for UK & Europe — The Ruins AI",
-      },
-      {
-        name: "description",
-        content:
-          "Custom Flutter mobile apps, Next.js web applications, and enterprise automations for UK scaleups and London founders. GDPR compliant engineering.",
-      },
-      {
-        name: "keywords",
-        content:
-          "UK AI software development, London AI studio, Flutter developers UK, Next.js development London, GDPR compliant AI software, The Ruins AI UK",
-      },
-      {
-        property: "og:title",
-        content: "AI Engineering Studio for UK & Europe — The Ruins AI",
-      },
-      {
-        property: "og:description",
-        content:
-          "Production AI software, mobile apps, and autonomous agents engineered for London startups and European enterprises.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/locations/united-kingdom" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://theruins.in/locations/united-kingdom" }],
-  }),
+  head: () =>
+    buildPageHead({
+      title: PAGE_TITLE,
+      description: PAGE_DESC,
+      keywords:
+        "UK AI software development, London AI studio, Flutter developers UK, Next.js development London, GDPR compliant AI software, The Ruins AI UK",
+      path: "/locations/united-kingdom",
+    }),
   component: UnitedKingdomLocationPage,
 });
 
@@ -60,10 +44,42 @@ function UnitedKingdomLocationPage() {
     },
   ];
 
+  const regionalServiceSchema = buildServiceSchema({
+    name: "UK & Europe AI Apps, Websites & GDPR Automations",
+    serviceType: "GDPR-Compliant AI Software Engineering (UK & Europe)",
+    description: PAGE_DESC,
+    path: "/locations/united-kingdom",
+    priceLow: "1500",
+    priceHigh: "7500",
+    deliveryWindow: "2 to 6 week",
+    features: ukFeatures.map((f) => f.title),
+    areaServed: ["United Kingdom", "London", "Manchester", "Europe"],
+  });
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Locations", path: "/locations" },
+    { name: "United Kingdom", path: "/locations/united-kingdom" },
+  ]);
+  const webPageSchema = buildWebPageSchema({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: "/locations/united-kingdom",
+  });
+
   return (
     <SiteChrome>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(regionalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <PageBreadcrumb
+            items={[
+              { label: "Home", to: "/" },
+              { label: "Locations", to: "/locations" },
+              { label: "United Kingdom" },
+            ]}
+          />
           <RouterLink
             to="/locations"
             className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"

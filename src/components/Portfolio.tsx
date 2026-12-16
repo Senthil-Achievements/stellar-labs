@@ -8,7 +8,7 @@ import {
   useTransform,
   AnimatePresence,
 } from "framer-motion";
-import { Link as RouterLink } from "@tanstack/react-router";
+import { Link as RouterLink, useRouterState } from "@tanstack/react-router";
 import {
   ArrowUpRight,
   Github,
@@ -62,12 +62,15 @@ import {
   XCircle,
 } from "lucide-react";
 import ShaderBackground from "./ShaderBackground";
+import HeroAtmosphere from "./HeroAtmosphere";
+import { BrandEmblem, BrandLockup } from "./BrandMark";
 import RisingLines from "./RisingLines";
 import GlitterWrap from "./GlitterWrap";
 import SmoothScroll from "./SmoothScroll";
-import WelcomeLoader from "./WelcomeLoader";
+import IntroSheet from "./Intro/IntroSheet";
 import ThemeToggle from "./ThemeToggle";
 import CoverflowCarousel from "./CoverflowCarousel";
+import { ProjectBriefForm } from "./GrowthBlocks";
 import { useIsMobile } from "@/hooks/use-mobile";
 
 /* ============================================================
@@ -76,7 +79,7 @@ import { useIsMobile } from "@/hooks/use-mobile";
 
 const BRAND = "THE RUINS AI";
 const SHORT_BRAND = "THERUINS";
-const TAGLINE = "The Birthplace of Tomorrow · Apps, Websites, Ads & Automations.";
+const TAGLINE = "Apps, Websites, Ads & Automations — engineered end-to-end.";
 const CONTACT_EMAIL = "hello@theruins.in";
 const GITHUB_URL = "https://github.com/Senthil-Achievements";
 const CANONICAL_URL = "https://theruins.in/";
@@ -101,41 +104,49 @@ const SERVICES = [
   {
     icon: Globe,
     title: "AI Websites",
+    href: "/services/ai-websites",
     desc: "Conversion-focused web applications with intelligent content, vector search, and automated lead capture.",
   },
   {
     icon: Code2,
     title: "Custom Web Apps",
+    href: "/services/ai-websites",
     desc: "Full-stack platforms — React, Next.js, TypeScript — engineered to scale from day one.",
   },
   {
     icon: Smartphone,
     title: "Flutter Mobile Apps",
+    href: "/services/ai-mobile-apps",
     desc: "Cross-platform iOS and Android mobile apps built with a single codebase and native performance.",
   },
   {
     icon: Bot,
     title: "Autonomous AI Agents",
+    href: "/services/ai-automations",
     desc: "24/7 intelligent agents that qualify leads, answer candidate queries, and execute multi-step workflows.",
   },
   {
     icon: Workflow,
     title: "Intelligent Automations",
+    href: "/services/ai-automations",
     desc: "n8n, Make, and Python pipelines that remove repetitive operational busywork across your business.",
   },
   {
     icon: Sparkle,
     title: "AI Ads & Campaign Systems",
+    href: "/services/ai-ads",
     desc: "Automated ad creative generation, high-converting copy, and Meta/Facebook recruitment & marketing ad campaigns.",
   },
   {
     icon: Boxes,
     title: "Business Systems",
+    href: "/services/ai-automations",
     desc: "Custom CRM, admin dashboards, and internal tools designed around your exact operational workflows.",
   },
   {
     icon: Palette,
     title: "Brand & Digital Identity",
+    href: "/work",
     desc: "Logos, visual systems, and brand guidelines built to stand out across web, mobile, and ad channels.",
   },
 ];
@@ -347,7 +358,11 @@ const TESTIMONIALS = [
   },
 ];
 
-const FAQ = [
+export const FAQ = [
+  {
+    q: "I need an AI website, mobile app, AI ads, or automation — how do I start with The Ruins AI?",
+    a: "Pick what you need on our Instant Scope Brief or visit /contact: (1) Custom AI Websites ($1,500–$4,500, 2–4 weeks), (2) Flutter Mobile & SaaS Apps ($2,500–$7,500, 3–6 weeks), (3) AI Ads & Growth Funnels ($1,200–$3,000, 7–10 days), or (4) Autonomous AI Agents & n8n/WhatsApp Automations ($800–$3,500, 1–3 weeks). Every engagement includes fixed pricing and 100% source code ownership.",
+  },
   {
     q: "What is The Ruins AI website and what does the studio do?",
     a: "The official website of The Ruins AI is https://theruins.in/. The Ruins AI (THERUINS) is an AI software engineering studio and digital production house. We specialize in four core capabilities: (1) Custom AI Mobile & Web Apps, (2) High-Performance AI Websites, (3) Automated AI Ads & Growth Funnels, and (4) Intelligent Workflow Automations & Autonomous 24/7 AI Agents.",
@@ -614,18 +629,26 @@ export function Nav() {
 
   return (
     <header
+      data-intro-nav
       className={`fixed inset-x-0 top-0 z-50 safe-area-top transition-all ${scrolled ? "py-3" : "py-4 sm:py-5"}`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6">
         <div className={`nav-container ${scrolled ? "scrolled" : ""}`}>
           <RouterLink
             to="/"
-            className="flex items-center gap-2.5 text-sm font-semibold tracking-[0.14em]"
+            className="brand-lockup group flex items-center gap-2.5 text-sm font-semibold tracking-[0.14em]"
           >
-            <span className="grid h-6 w-6 place-items-center rounded-md bg-[#F5C76A] text-[10px] font-bold text-black">
-              T
+            <span
+              data-intro-logo-slot
+              className="brand-lockup-mark relative grid h-8 w-8 place-items-center"
+            >
+              <span className="brand-mark-glow" aria-hidden="true" />
+              <BrandEmblem animated className="brand-mark-svg relative h-7 w-7" />
             </span>
-            <span className="font-display" style={{ color: "var(--text-primary)" }}>
+            <span
+              className="brand-lockup-word font-display"
+              style={{ color: "var(--text-primary)" }}
+            >
               {BRAND}
             </span>
           </RouterLink>
@@ -690,14 +713,10 @@ export function Nav() {
 
 function HeroMockup() {
   return (
-    <div className="relative aspect-[5/6] w-full sm:aspect-[5/6] lg:aspect-[4/5]">
+    <div className="hero-mockup-float relative aspect-[5/6] w-full sm:aspect-[5/6] lg:aspect-[4/5]">
       {/* Main card */}
-      <motion.div
-        initial={{ opacity: 0, y: 40 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1], delay: 0.3 }}
-        className="glass-card relative z-10 h-full rounded-2xl sm:rounded-3xl p-4 sm:p-5"
-      >
+      <div className="glass-card relative z-10 h-full overflow-hidden rounded-2xl sm:rounded-3xl p-4 sm:p-5">
+        <span className="hero-mockup-scan pointer-events-none" aria-hidden="true" />
         {/* header */}
         <div className="hero-mockup-header">
           <div className="flex items-center gap-1.5 sm:gap-2">
@@ -719,17 +738,11 @@ function HeroMockup() {
             { l: "Stack", v: "Full-Stack", d: "apps · web · ads · auto" },
             { l: "Projects", v: "6+", d: "production live" },
           ].map((k, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.6 + i * 0.08 }}
-              className="hero-mockup-section"
-            >
+            <div key={i} className="hero-mockup-section">
               <div className="hero-stat-label">{k.l}</div>
               <div className="mt-0.5 sm:mt-1 hero-stat-value text-xs sm:text-base">{k.v}</div>
               <div className="mt-0.5 hero-stat-desc">{k.d}</div>
-            </motion.div>
+            </div>
           ))}
         </div>
 
@@ -803,7 +816,7 @@ function HeroMockup() {
             <span className="text-[#F5C76A]">▸</span> official url · https://theruins.in/
           </div>
         </div>
-      </motion.div>
+      </div>
     </div>
   );
 }
@@ -823,39 +836,77 @@ export function Hero() {
         horizonColor="#F5C76A"
         className="opacity-90"
       />
+      <HeroAtmosphere />
       <ShaderBackground className="opacity-30 [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_75%)]" />
-      <div className="relative mx-auto grid w-full max-w-6xl grid-cols-1 gap-8 px-5 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:gap-10">
+      <div
+        data-hero-stage
+        className="relative mx-auto grid w-full max-w-6xl grid-cols-1 gap-8 px-5 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:gap-10"
+      >
         <div className="flex flex-col justify-center">
-          <FadeUp>
+          <div data-hero-stagger>
             <SectionLabel>The Ruins AI · Official Software Studio</SectionLabel>
-          </FadeUp>
-          <FadeUp delay={0.1}>
+          </div>
+          <div data-hero-stagger>
             <h1 className="mt-6 font-display text-[38px] font-semibold leading-[1.04] tracking-tight sm:text-5xl lg:text-[68px]">
               The Ruins AI — Custom <br className="hidden sm:block" />
-              <span className="text-gradient-accent">Apps, Websites, Ads</span> <br className="hidden sm:block" />
+              <span className="text-gradient-accent text-gradient-live">Apps, Websites, Ads</span> <br className="hidden sm:block" />
               & Automations.
             </h1>
-          </FadeUp>
-          <FadeUp delay={0.2}>
+          </div>
+          <div data-hero-stagger>
             <p
               className="mt-5 sm:mt-7 max-w-xl text-sm sm:text-base leading-relaxed md:text-lg"
               style={{ color: "var(--text-secondary)" }}
             >
               The official engineering studio at <strong className="text-foreground">theruins.in</strong>. We design, engineer, and deploy custom <strong className="text-foreground">AI Mobile Apps</strong>, conversion-focused <strong className="text-foreground">Websites</strong>, automated <strong className="text-foreground">AI Ads</strong>, and intelligent enterprise <strong className="text-foreground">Automations</strong>.
             </p>
-          </FadeUp>
-          <FadeUp delay={0.3}>
+          </div>
+          <div data-hero-stagger>
             <div className="mt-6 sm:mt-9 flex flex-wrap items-center gap-3">
               <MagneticButton href="#pillars" primary>
                 Explore 4 Pillars
               </MagneticButton>
               <MagneticButton href="#work">View Shipped Work</MagneticButton>
               <MagneticButton href="#contact">Book Strategy Call</MagneticButton>
+              <button
+                type="button"
+                onClick={() => window.dispatchEvent(new Event("theruins:replay-intro"))}
+                className="intro-replay-btn"
+              >
+                Replay intro
+              </button>
             </div>
-          </FadeUp>
+            <div className="mt-4 flex flex-wrap items-center gap-2 text-[11px] font-mono">
+              <span className="text-[var(--text-muted)]">Jump to:</span>
+              <RouterLink
+                to="/services/ai-websites"
+                className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
+              >
+                Need a Website →
+              </RouterLink>
+              <RouterLink
+                to="/services/ai-mobile-apps"
+                className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
+              >
+                Need an App →
+              </RouterLink>
+              <RouterLink
+                to="/services/ai-ads"
+                className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
+              >
+                Need AI Ads →
+              </RouterLink>
+              <RouterLink
+                to="/services/ai-automations"
+                className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
+              >
+                Need Automation →
+              </RouterLink>
+            </div>
+          </div>
         </div>
 
-        <div className="relative">
+        <div data-hero-stagger className="relative">
           <HeroMockup />
         </div>
       </div>
@@ -918,7 +969,7 @@ export function PillarsSection() {
         "App Store & Google Play compliance & publishing",
       ],
       linkText: "Explore Mobile & Web Apps",
-      linkHref: "/services",
+      linkHref: "/services/ai-mobile-apps",
       badge: "Mobile & SaaS",
     },
     {
@@ -936,7 +987,7 @@ export function PillarsSection() {
         "Conversion-focused UX tailored for high-ticket clients",
       ],
       linkText: "Explore Custom Websites",
-      linkHref: "/services",
+      linkHref: "/services/ai-websites",
       badge: "Web Platforms",
     },
     {
@@ -954,7 +1005,7 @@ export function PillarsSection() {
         "Automated A/B creative testing & telemetry",
       ],
       linkText: "Explore AI Ad Systems",
-      linkHref: "/services",
+      linkHref: "/services/ai-ads",
       badge: "Growth & Ads",
     },
     {
@@ -972,7 +1023,7 @@ export function PillarsSection() {
         "Multi-platform database sync & automated alerting",
       ],
       linkText: "Explore Automations",
-      linkHref: "/services",
+      linkHref: "/services/ai-automations",
       badge: "Ops & Agents",
     },
   ];
@@ -1176,7 +1227,7 @@ export function WeFixThat() {
             className="mt-4 sm:mt-6 max-w-2xl text-sm sm:text-base md:text-lg leading-relaxed"
             style={{ color: "var(--text-secondary)" }}
           >
-            The web is flooded with cheap AI slop, intrusive ad bloat, and broken mobile apps. 
+            The web is flooded with cheap AI slop, intrusive ad bloat, and broken mobile apps.
             At <strong className="text-foreground">The Ruins AI (THERUINS)</strong>, we build high-performing digital infrastructure, custom AI mobile apps, websites, automated ad systems, and intelligent workflow automations built to scale.
           </p>
         </FadeUp>
@@ -1281,18 +1332,27 @@ export function Services() {
               const s = SERVICES[i];
               if (!s) return null;
               return (
-                <div className="flex h-full flex-col justify-start gap-4 p-5 md:p-7">
-                  <div className="carousel-card-icon h-10 w-10 md:h-11 md:w-11 shrink-0">
-                    <s.icon className="h-5 w-5 md:h-5 md:w-5 text-[#F5C76A]" />
-                  </div>
-                  <div className="flex flex-col gap-2 min-h-0 overflow-hidden">
-                    <div className="carousel-card-title text-base md:text-xl font-semibold">
-                      {s.title}
+                <div className="flex h-full flex-col justify-between gap-4 p-5 md:p-7">
+                  <div>
+                    <div className="carousel-card-icon h-10 w-10 md:h-11 md:w-11 shrink-0">
+                      <s.icon className="h-5 w-5 md:h-5 md:w-5 text-[#F5C76A]" />
                     </div>
-                    <div className="text-xs md:text-sm leading-relaxed carousel-card-desc">
-                      {s.desc}
+                    <div className="mt-4 flex flex-col gap-2 min-h-0 overflow-hidden">
+                      <div className="carousel-card-title text-base md:text-xl font-semibold">
+                        {s.title}
+                      </div>
+                      <div className="text-xs md:text-sm leading-relaxed carousel-card-desc">
+                        {s.desc}
+                      </div>
                     </div>
                   </div>
+                  <RouterLink
+                    to={s.href}
+                    className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[#F5C76A] hover:underline"
+                  >
+                    <span>Explore {s.title}</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </RouterLink>
                 </div>
               );
             }}
@@ -1532,10 +1592,21 @@ function ProjectCard({ p, index }: { p: (typeof PROJECTS)[number]; index: number
 }
 
 export function Work() {
-  const isMobile = useIsMobile();
   const containerRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const [scrollRange, setScrollRange] = useState(0);
+  // Pin geometry measured from the rendered cards: when a card is TALLER than
+  // the viewport (small phones), the pinned box must grow to fit it, and the
+  // horizontal travel must be mapped onto the *pinned* portion of the scroll
+  // range only — otherwise the cards keep sliding after the pin releases or
+  // never reach the final card.
+  const [pin, setPin] = useState<{
+    boxH: number;
+    containerH: number;
+    frac: number;
+    yFrom: number;
+    yTo: number;
+  } | null>(null);
   const { scrollYProgress } = useScroll({
     target: containerRef,
     offset: ["start start", "end end"],
@@ -1552,73 +1623,67 @@ export function Work() {
       const items = Array.from(trackRef.current.querySelectorAll<HTMLElement>(':scope > div'));
       if (items.length < 2) {
         setScrollRange(0);
+        setPin(null);
         return;
       }
       const range = items[items.length - 1].offsetLeft - items[0].offsetLeft;
       setScrollRange(Math.max(0, range));
+
+      const vh = window.innerHeight;
+      const cardH = items.reduce((m, el) => Math.max(m, el.offsetHeight), 0);
+      // The pinned box must be at least as tall as the card it holds, so a tall
+      // card on a small phone is never clipped while the section is pinned.
+      const boxH = Math.max(vh, cardH);
+      // Vertical scroll budget for the horizontal animation. Mirrors the desktop
+      // formula (max(300, range/10) vh) in px, with a floor so the pin never
+      // becomes too short to scroll through comfortably.
+      const containerH = Math.max(boxH + 600, Math.max(300, range / 10) * (vh / 100));
+      // The sticky box releases after (containerH - boxH) px of scroll, while
+      // scrollYProgress spans (containerH - vh) px. Mapping x onto that fraction
+      // makes the horizontal travel finish exactly when the pin lets go.
+      // boxH === vh on desktop (the card fits), so frac is 1 there and this is
+      // identical to the plain [0, 1] mapping.
+      const frac = Math.min(1, Math.max(0.0001, (containerH - boxH) / (containerH - vh)));
+      // Vertical pan for a card taller than the viewport: start with its top at
+      // the top of the pinned box, end with its bottom 48px above the box floor.
+      // Both are 0 on desktop, where the card fits and no pan is wanted.
+      const pan = Math.max(0, boxH - cardH - 48);
+      setPin({ boxH, containerH, frac, yFrom: 0, yTo: pan });
     };
     measure();
     window.addEventListener("resize", measure);
-    return () => window.removeEventListener("resize", measure);
+    // Card geometry can settle late (web fonts, hydration, content-visibility
+    // laying out offscreen sections). Re-measure once the user is about to reach
+    // the section, so the pin height always matches the rendered cards.
+    const late = setTimeout(measure, 1600);
+    return () => {
+      clearTimeout(late);
+      window.removeEventListener("resize", measure);
+    };
   }, []);
 
-  // Transform scroll progress (0 to 1) to horizontal translate (0 to -scrollRange)
-  const x = useTransform(scrollYProgress, [0, 1], [0, -scrollRange]);
-
-  if (isMobile) {
-    return (
-      <section id="work" className="relative py-12 sm:py-20">
-        <div className="mx-auto max-w-6xl px-5 sm:px-6">
-          <FadeUp>
-            <SectionLabel>Featured Work</SectionLabel>
-          </FadeUp>
-          <FadeUp delay={0.1}>
-            <h2 className="mt-4 sm:mt-6 max-w-3xl font-display text-2xl sm:text-4xl font-semibold leading-[1.1]">
-              Products we're <span className="text-gradient-accent">proud</span> to have built.
-            </h2>
-          </FadeUp>
-          <FadeUp delay={0.15}>
-            <p className="mt-3 max-w-md text-sm" style={{ color: "var(--text-muted)" }}>
-              A selection of platforms, mobile apps, and AI systems shipped for founders and teams
-              across industries. Swipe to explore.
-            </p>
-          </FadeUp>
-        </div>
-        <div
-          className="mt-6 sm:mt-8 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4 -mx-5 px-5 sm:-mx-6 sm:px-6"
-          style={{ WebkitOverflowScrolling: "touch" }}
-        >
-          <div className="flex gap-4 sm:gap-6" style={{ width: "max-content" }}>
-            {PROJECTS.map((p, i) => (
-              <div key={p.id} className="shrink-0 w-[85vw] max-w-[360px] snap-center">
-                <ProjectCard p={p} index={i} />
-              </div>
-            ))}
-          </div>
-        </div>
-        <div className="mx-auto mt-4 flex justify-center gap-1.5 px-5 sm:px-6">
-          {PROJECTS.map((_, idx) => (
-            <span
-              key={idx}
-              className="h-1.5 w-1.5 rounded-full"
-              style={{ background: "var(--border)" }}
-            />
-          ))}
-        </div>
-      </section>
-    );
-  }
+  // Horizontal travel mapped onto the pinned fraction of the scroll range.
+  // frac === 1 when the card fits the viewport (desktop), so this is identical
+  // to the previous [0, 1] mapping there.
+  const x = useTransform(scrollYProgress, [0, pin ? pin.frac : 1], [0, -scrollRange]);
+  // Vertical pan for tall cards, synced to the same fraction. No-op on desktop
+  // where the card fits and yFrom === yTo === 0.
+  const y = useTransform(
+    scrollYProgress,
+    [0, pin ? pin.frac : 1],
+    [pin ? pin.yFrom : 0, pin ? pin.yTo : 0],
+  );
 
   return (
-    <section id="work" className="relative py-16 sm:py-24 md:py-32">
+    <section id="work" className="relative py-12 sm:py-16 md:py-24">
       <div className="mx-auto max-w-6xl px-5 sm:px-6">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div className="flex flex-col justify-between gap-4 sm:gap-6 md:flex-row md:items-end">
           <div>
             <FadeUp>
               <SectionLabel>Featured Work</SectionLabel>
             </FadeUp>
             <FadeUp delay={0.1}>
-              <h2 className="mt-6 max-w-3xl font-display text-3xl sm:text-4xl font-semibold leading-[1.05] sm:text-5xl md:text-6xl">
+              <h2 className="mt-4 sm:mt-6 max-w-3xl font-display text-2xl font-semibold leading-[1.1] sm:text-4xl sm:leading-[1.05] md:text-6xl">
                 Products we're <span className="text-gradient-accent">proud</span> to have built.
               </h2>
             </FadeUp>
@@ -1634,17 +1699,23 @@ export function Work() {
 
       <div
         ref={containerRef}
-        className="relative mt-10 sm:mt-16 overflow-x-clip"
-        style={{ height: `${scrollRange > 0 ? Math.max(300, scrollRange / 10) : 100}vh` }}
+        className="relative mt-8 sm:mt-12 md:mt-16 overflow-x-clip"
+        style={{ height: pin ? `${pin.containerH}px` : `${scrollRange > 0 ? Math.max(300, scrollRange / 10) : 100}vh` }}
       >
-        <div className="sticky top-0 flex h-[100dvh] h-[100svh] items-center overflow-visible">
+        <div
+          className="sticky top-0 flex h-[100dvh] h-[100svh] items-center overflow-visible"
+          style={pin ? { height: `${pin.boxH}px` } : undefined}
+        >
           <motion.div
             ref={trackRef}
-            style={{ x }}
+            style={{ x, y }}
             className="flex gap-4 sm:gap-6 md:gap-8 will-change-transform pl-[var(--card-inset,20px)]"
           >
             {PROJECTS.map((p, i) => (
-              <div key={p.id} className="flex shrink-0 w-[min(760px,68vw)]">
+              <div
+                key={p.id}
+                className="flex shrink-0 w-[92vw] max-w-[460px] md:w-[min(760px,68vw)] md:max-w-none"
+              >
                 <ProjectCard p={p} index={i} />
               </div>
             ))}
@@ -1983,19 +2054,8 @@ export function FinalCta() {
               </p>
             </FadeUp>
             <FadeUp delay={0.3}>
-              <div className="mt-6 sm:mt-10 flex flex-wrap justify-center gap-3">
-                <MagneticButton href="tel:+919003863723" primary>
-                  Book Discovery Call
-                </MagneticButton>
-                <MagneticButton href={`mailto:${CONTACT_EMAIL}`}>
-                  Start Your Project
-                </MagneticButton>
-              </div>
-            </FadeUp>
-            <FadeUp delay={0.4}>
-              <div className="mt-6 sm:mt-10 inline-flex items-center gap-2 text-[11px] sm:text-xs cta-email">
-                <Mail className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
-                {CONTACT_EMAIL}
+              <div className="mt-8 sm:mt-10 mx-auto max-w-4xl">
+                <ProjectBriefForm compact />
               </div>
             </FadeUp>
           </div>
@@ -2016,17 +2076,11 @@ export function Footer() {
         <FadeUp>
           <div className="flex flex-col items-start justify-between gap-8 sm:gap-10 border-b border-[var(--border-subtle)] pb-8 sm:pb-10 lg:flex-row lg:items-end">
             <div>
-              <div className="flex items-center gap-3">
-                <span className="grid h-9 w-9 sm:h-10 sm:w-10 place-items-center rounded-lg bg-[#F5C76A] font-display text-base sm:text-lg font-bold text-black">
-                  T
-                </span>
-                <span
-                  className="font-display text-2xl sm:text-3xl font-semibold tracking-[0.12em]"
-                  style={{ color: "var(--text-primary)" }}
-                >
-                  {BRAND}
-                </span>
-              </div>
+              <BrandLockup
+                animated
+                label="The Ruins AI — The Birthplace of Tomorrow"
+                className="h-24 sm:h-28"
+              />
               <div className="mt-3 max-w-md text-xs sm:text-sm footer-link">{TAGLINE}</div>
             </div>
             <div className="flex items-center gap-3">
@@ -2195,13 +2249,16 @@ export function Footer() {
 export function SiteChrome({
   children,
   showGlitter = true,
+  showIntro = false,
 }: {
   children: React.ReactNode;
   showGlitter?: boolean;
+  showIntro?: boolean;
 }) {
   const { scrollYProgress } = useScroll();
   const progress = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
   const isMobile = useIsMobile();
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
 
   useEffect(() => {
     document.documentElement.classList.add("dark");
@@ -2209,7 +2266,7 @@ export function SiteChrome({
 
   return (
     <div className="relative min-h-screen text-foreground">
-      <WelcomeLoader />
+      {showIntro && <IntroSheet />}
       <SmoothScroll />
       <AmbientBackground />
       <CursorGlow />
@@ -2232,11 +2289,13 @@ export function SiteChrome({
       )}
       <motion.div
         style={{ width: progress }}
-        className="fixed left-0 top-0 z-[60] h-0.5 bg-gradient-to-r from-white via-[#F5C76A] to-[#d4a94a]"
+        className="fixed left-0 top-0 z-[60] h-0.5 bg-gradient-to-r from-white via-[#F5C76A] to-[#d4a94a] shadow-[0_0_14px_rgba(245,199,106,0.65)]"
       />
       <Nav />
       <main id="main-content" className="relative z-10">
-        {children}
+        <div key={pathname} className="page-enter">
+          {children}
+        </div>
       </main>
       <Footer />
     </div>
@@ -2333,7 +2392,7 @@ export function HomeStack() {
 
 export default function Portfolio() {
   return (
-    <SiteChrome>
+    <SiteChrome showIntro>
       <HomeStack />
     </SiteChrome>
   );
