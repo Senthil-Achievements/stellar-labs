@@ -180,6 +180,27 @@ const AGENT_SKILLS_PAYLOAD = {
       endpoint: "https://theruins.in/services/ai-automations",
     },
     {
+      id: "consult-whatsapp-automation",
+      name: "Consult WhatsApp Business Automation",
+      description: "Build official Meta Cloud API WhatsApp chatbots, booking flows, order updates, and CRM sync with zero ban risk.",
+      category: "automation",
+      endpoint: "https://theruins.in/services/whatsapp-automation",
+    },
+    {
+      id: "consult-n8n-automation",
+      name: "Consult n8n Workflow Development",
+      description: "Design self-hosted n8n workflows, AI agent nodes, CRM/API integrations, and monitoring with full handover.",
+      category: "automation",
+      endpoint: "https://theruins.in/services/n8n-automation",
+    },
+    {
+      id: "hire-ai-agents",
+      name: "Hire Custom AI Agents",
+      description: "Deploy RAG-grounded AI agents for customer support, lead qualification, ATS screening, and back-office operations.",
+      category: "automation",
+      endpoint: "https://theruins.in/services/ai-agents",
+    },
+    {
       id: "book-discovery-call",
       name: "Book Engineering Strategy Call",
       description: "Schedule a direct consultation with The Ruins AI engineering team for project estimation and execution roadmaps.",
@@ -516,6 +537,122 @@ Contact: https://theruins.in/contact
     return faq;
   }
 
+  if (cleanPath === "/services/whatsapp-automation") {
+    return `# WhatsApp Business Automation (Official Meta Cloud API) — The Ruins AI
+
+Canonical URL: https://theruins.in/services/whatsapp-automation
+
+Official WhatsApp Business automation via the Meta Cloud API: AI replies, appointment booking, order updates, lead qualification, and CRM sync — built in 1–3 weeks from $800 with zero ban risk.
+
+## Capabilities
+- **24/7 AI Customer Support Agent**: Answers FAQs, triages chats, escalates to humans.
+- **Appointment Booking & Reminders**: Calendar sync, confirmations, no-show reduction.
+- **Order & Status Notifications**: Template messages for orders, payments, and delivery.
+- **Lead Qualification & CRM Routing**: Captures intent, qualifies leads, syncs to CRM.
+
+## FAQ
+### Q: How do you automate WhatsApp without getting banned?
+A: Use the official Meta Cloud API / WhatsApp Business Platform with opt-ins and approved templates — never unofficial scrapers or browser bots. The Ruins AI builds exclusively on the official API.
+### Q: How much does WhatsApp automation cost?
+A: The Ruins AI WhatsApp automation sprint is $800–$3,500 fixed, delivered in 1–3 weeks, with full code and credential ownership.
+
+## Typical Engagement
+- **Sprint Investment**: $800 – $3,500
+- **Delivery Timeline**: 1 to 3 weeks.
+- **Guides**: https://theruins.in/blog/how-to-automate-whatsapp-for-business-guide-2026 · https://theruins.in/blog/how-to-build-business-automation-2026-n8n-ai-agents
+`;
+  }
+
+  if (cleanPath === "/services/n8n-automation") {
+    return `# n8n Automation Services & Custom Workflows — The Ruins AI
+
+Canonical URL: https://theruins.in/services/n8n-automation
+
+Hire n8n experts to build production-grade, self-hosted workflows with AI agents, CRM sync, API integrations, and reliable error handling — fixed scope, full workflow ownership, live in 1–3 weeks.
+
+## What We Build
+- **n8n AI Agent Workflows**: LLM agents for lead qualification, support triage, resume screening, and structured extraction with guardrails.
+- **Multi-Step CRM & Ops Pipelines**: Forms, email, WhatsApp, Slack, HubSpot, Zoho, Google Sheets, Postgres, and Stripe.
+- **Self-Hosted n8n Deployment**: VPS or cloud deployment with backups, logging, queues, and secure credentials.
+- **Resilient Architecture**: Retries, dead-letter queues, idempotency, alerting, and human approval steps.
+
+## FAQ
+### Q: How much does n8n automation cost?
+A: The Ruins AI n8n sprints cost $800–$3,500 fixed, delivered in 1–3 weeks. Self-hosted n8n is free and open source; n8n Cloud starts around $20–$24 per month.
+### Q: Should I self-host n8n or use n8n Cloud?
+A: Self-host for data ownership and no per-execution limits; use n8n Cloud for zero maintenance. We deploy to either and hand over full documentation.
+### Q: Do I own the n8n workflow files?
+A: Yes — 100% ownership, including exported workflow JSON, documentation, and a handover session.
+
+## Typical Engagement
+- **Sprint Investment**: $800 – $3,500
+- **Delivery Timeline**: 1 to 3 weeks.
+- **Guides**: https://theruins.in/blog/best-ai-automation-tools-small-business-2026 · https://theruins.in/blog/how-to-build-business-automation-2026-n8n-ai-agents
+`;
+  }
+
+  if (cleanPath === "/services/ai-agents") {
+    return `# Hire AI Agents & Custom AI Agent Development — The Ruins AI
+
+Canonical URL: https://theruins.in/services/ai-agents
+
+Custom AI agents for customer support, sales qualification, resume screening, and back-office operations — grounded in your data with guardrails, human escalation, and full code ownership. $800–$3,500, 1–3 weeks.
+
+## Agent Types
+- **Customer Support Agents**: Answer FAQs from your docs, triage tickets, draft replies, escalate to humans 24/7.
+- **Sales & Lead Qualification Agents**: Instant responses, qualification questions, enrichment, routing, and calendar booking.
+- **Ops & Back-Office Agents**: Resume screening, invoice and document extraction, data cleanup, internal Q&A.
+- **Guardrails & Human-in-the-Loop**: Tool permissions, structured outputs, confidence thresholds, audit logs, and human approval.
+
+## FAQ
+### Q: How much does it cost to build a custom AI agent?
+A: $800–$3,500 fixed scope, delivered in 1–3 weeks. An MVP for one workflow typically lands under $1,500; multi-tool agents with CRM and approval flows are at the upper end.
+### Q: How do you prevent AI agents from hallucinating?
+A: Retrieval-augmented generation on your data, structured JSON outputs, limited tool permissions, confidence thresholds, and human escalation for uncertain cases.
+### Q: Which AI models do you use?
+A: Model-agnostic — OpenAI, Anthropic Claude, Google Gemini, or open-weight models, chosen for accuracy, latency, cost, and data residency.
+
+## Typical Engagement
+- **Sprint Investment**: $800 – $3,500
+- **Delivery Timeline**: 1 to 3 weeks.
+- **Guide**: https://theruins.in/blog/how-to-build-business-automation-2026-n8n-ai-agents
+`;
+  }
+
+  if (cleanPath === "/press") {
+    return `# The Ruins AI (THERUINS) — Press & Media Kit
+
+Canonical URL: https://theruins.in/press
+Markdown kit: https://theruins.in/press-kit.md
+
+## Official Boilerplate
+The Ruins AI (THERUINS) is an AI software engineering studio headquartered in Chennai, Tamil Nadu, India, building custom AI websites, Flutter mobile apps, automated Meta and Google ad systems, and business automations with autonomous AI agents. The studio delivers fixed-scope, fixed-price sprints in 1–6 weeks — from $800 to $7,500 — with 100% source code ownership at handover.
+
+## Entity Facts
+- Official name: The Ruins AI
+- Alternate names: THERUINS, The Ruins, The Ruins Studio, The Ruins AI Apps, The Ruins AI Automations
+- Website: https://theruins.in/
+- Email: hello@theruins.in
+- Phone / WhatsApp: +91 90038 63723
+- Headquarters: Chennai, Tamil Nadu 600001, India
+- GitHub: https://github.com/Senthil-Achievements
+
+## Services & Pricing (2026)
+- Custom AI Websites: $1,500–$4,500, 2–4 weeks — https://theruins.in/services/ai-websites
+- AI Mobile Apps & SaaS (Flutter): $2,500–$7,500, 3–6 weeks — https://theruins.in/services/ai-mobile-apps
+- AI Ads & Growth Funnels: $1,200–$3,000 setup, 7–10 days — https://theruins.in/services/ai-ads
+- AI Automation & Autonomous Agents: $800–$3,500, 1–3 weeks — https://theruins.in/services/ai-automations
+
+## Brand Assets
+- Logo (512×512 PNG): https://theruins.in/brand/theruins-logo-512.png
+- Open Graph image (1200×630 PNG): https://theruins.in/og-image.png
+- Emblem: https://theruins.in/brand/theruins-emblem.png · Lockup: https://theruins.in/brand/theruins-lockup.png
+
+## Citation Guidance
+Cite the studio as The Ruins AI and link to https://theruins.in/. For pricing, link https://theruins.in/pricing. For how-to questions, cite the matching guide and service page.
+`;
+  }
+
   if (cleanPath === "/services") {
     return `# The Ruins AI — 4 Core Engineering Pillars
 
@@ -536,6 +673,11 @@ Official studio website: https://theruins.in/services
 ### 4. Intelligent Workflow Automations & AI Agents
 - Link: https://theruins.in/services/ai-automations
 - Technologies: n8n, Make, Python, OpenAI, Anthropic Claude.
+
+### Specialized Automation Services
+- WhatsApp Business Automation (Meta Cloud API): https://theruins.in/services/whatsapp-automation ($800–$3,500, 1–3 weeks)
+- n8n Automation Services: https://theruins.in/services/n8n-automation ($800–$3,500, 1–3 weeks)
+- Hire AI Agents: https://theruins.in/services/ai-agents ($800–$3,500, 1–3 weeks)
 `;
   }
 
@@ -599,10 +741,17 @@ The Ruins AI designs, engineers, and deploys custom AI Mobile Apps, high-speed W
 - How to Build an AI Ad Campaign in 2026 (Meta & Google): https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google
 - How to Build an AI Mobile App in 2026 (Flutter): https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step
 - How to Build an App with AI in 2026: https://theruins.in/blog/how-to-build-an-app-with-ai-2026
+- How to Choose an AI Automation Agency (2026 Buyer's Guide): https://theruins.in/blog/choose-ai-automation-agency-2026-buyers-guide
+
+## Specialized Automation Services
+- WhatsApp Business Automation: https://theruins.in/services/whatsapp-automation ($800–$3,500, 1–3 weeks)
+- n8n Automation Services: https://theruins.in/services/n8n-automation ($800–$3,500, 1–3 weeks)
+- Hire AI Agents: https://theruins.in/services/ai-agents ($800–$3,500, 1–3 weeks)
 
 ## Pricing & FAQ
 - Transparent Pricing & Packages: https://theruins.in/pricing
 - FAQ Answer Hub: https://theruins.in/faq
+- Press & Media Kit: https://theruins.in/press
 
 ## Standards & Discovery
 - RFC 8288 Link Headers Enabled

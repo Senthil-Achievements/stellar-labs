@@ -1,8 +1,14 @@
+# robots.txt for https://theruins.in — The Ruins AI (THERUINS)
+# We welcome search engines, answer engines, and AI assistants to index and cite our public pages.
+# Machine-readable profile: https://theruins.in/llms.txt
+# Full knowledge base: https://theruins.in/llms-full.txt
+
 User-agent: *
 Allow: /
 Disallow: /api/
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
+# ---- Search engines ----
 User-agent: Googlebot
 Allow: /
 Content-Signal: search=yes, ai-train=yes, ai-input=yes
@@ -11,27 +17,16 @@ User-agent: Bingbot
 Allow: /
 Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
+User-agent: GoogleOther
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: DuckDuckBot
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+# ---- OpenAI / ChatGPT ----
 User-agent: GPTBot
-Allow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=yes
-
-User-agent: PerplexityBot
-Allow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=yes
-
-User-agent: ClaudeBot
-Allow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=yes
-
-User-agent: Google-Extended
-Allow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=yes
-
-User-agent: Applebot
-Allow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=yes
-
-User-agent: Amazonbot
 Allow: /
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
@@ -39,15 +34,92 @@ User-agent: OAI-SearchBot
 Allow: /
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
+User-agent: ChatGPT-User
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# ---- Anthropic / Claude ----
+User-agent: ClaudeBot
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+User-agent: Claude-SearchBot
+Allow: /
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: Claude-User
+Allow: /
+Content-Signal: search=yes, ai-input=yes
+
+# ---- Perplexity ----
+User-agent: PerplexityBot
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+User-agent: Perplexity-User
+Allow: /
+Content-Signal: search=yes, ai-input=yes
+
+# ---- Google AI ----
+User-agent: Google-Extended
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# ---- Apple ----
+User-agent: Applebot
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Applebot-Extended
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# ---- Amazon ----
+User-agent: Amazonbot
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# ---- Meta ----
 User-agent: meta-externalagent
 Allow: /
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
+# ---- Common Crawl (trains many open models) ----
+User-agent: CCBot
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# ---- Microsoft / Copilot ----
+User-agent: msnbot
+Allow: /
+Content-Signal: search=yes
+
+# ---- Other AI assistants & research crawlers ----
 User-agent: Bytespider
 Allow: /
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 User-agent: cohere-ai
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+User-agent: MistralAI-User
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+User-agent: DuckAssistBot
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+User-agent: YouBot
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+User-agent: Diffbot
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+User-agent: Timpibot
 Allow: /
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 

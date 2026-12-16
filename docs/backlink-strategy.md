@@ -48,8 +48,13 @@ Because `theruins.in` now exposes standardized MCP server cards, Agent Skills, a
    - Ensure the official GitHub organization/user (`https://github.com/Senthil-Achievements`) lists `https://theruins.in/` in the website bio.
 2. **Awesome-MCP & Awesome-AI-Agents Repositories**:
    - Submit PRs to curated awesome-lists (`awesome-mcp-servers`, `awesome-agents`) linking to `theruins.in`.
-3. **README Badges & Case Studies**:
-   - On open-source repositories for BloodLink, MeetingStack, or ResumeScan, link back to `[The Ruins AI](https://theruins.in/)`.
+3. **README Links & Case Studies**:
+   - In public repositories and the profile repo (`https://github.com/Senthil-Achievements/Senthil-Achievements`), link back to `[The Ruins AI](https://theruins.in/)`, the relevant service page, and the matching how-to guide. Do not link retired or private repositories (e.g., old BloodLink / MeetingStack / ResumeScan repos) unless they are public and actively maintained.
+4. **Press Kit & Citation Assets**:
+   - Directories and journalists can cite `https://theruins.in/press` (HTML) or `https://theruins.in/press-kit.md` (Markdown) for boilerplate, entity facts, logos, and pricing.
+   - LLM and AI-directory listings should point to `https://theruins.in/llms.txt` and `https://theruins.in/llms-full.txt`.
+5. **Action Playbook**:
+   - Follow `docs/public-presence-playbook.md` for copy-paste bios, NAP, directory checklist, review templates, and weekly cadence.
 
 ---
 

@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaqRouteImport } from './routes/faq'
+import { Route as PressRouteImport } from './routes/press'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as ProcessRouteImport } from './routes/process'
 import { Route as WorkRouteImport } from './routes/work'
@@ -25,9 +26,12 @@ import { Route as LocationsUnitedKingdomRouteImport } from './routes/locations/u
 import { Route as LocationsUnitedStatesRouteImport } from './routes/locations/united-states'
 import { Route as ServicesIndexRouteImport } from './routes/services/index'
 import { Route as ServicesAiAdsRouteImport } from './routes/services/ai-ads'
+import { Route as ServicesAiAgentsRouteImport } from './routes/services/ai-agents'
 import { Route as ServicesAiAutomationsRouteImport } from './routes/services/ai-automations'
 import { Route as ServicesAiMobileAppsRouteImport } from './routes/services/ai-mobile-apps'
 import { Route as ServicesAiWebsitesRouteImport } from './routes/services/ai-websites'
+import { Route as ServicesN8nAutomationRouteImport } from './routes/services/n8n-automation'
+import { Route as ServicesWhatsappAutomationRouteImport } from './routes/services/whatsapp-automation'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -47,6 +51,11 @@ const ContactRoute = ContactRouteImport.update({
 const FaqRoute = FaqRouteImport.update({
   id: '/faq',
   path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PressRoute = PressRouteImport.update({
+  id: '/press',
+  path: '/press',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PricingRoute = PricingRouteImport.update({
@@ -109,6 +118,11 @@ const ServicesAiAdsRoute = ServicesAiAdsRouteImport.update({
   path: '/services/ai-ads',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesAiAgentsRoute = ServicesAiAgentsRouteImport.update({
+  id: '/services/ai-agents',
+  path: '/services/ai-agents',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesAiAutomationsRoute = ServicesAiAutomationsRouteImport.update({
   id: '/services/ai-automations',
   path: '/services/ai-automations',
@@ -124,12 +138,24 @@ const ServicesAiWebsitesRoute = ServicesAiWebsitesRouteImport.update({
   path: '/services/ai-websites',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesN8nAutomationRoute = ServicesN8nAutomationRouteImport.update({
+  id: '/services/n8n-automation',
+  path: '/services/n8n-automation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesWhatsappAutomationRoute =
+  ServicesWhatsappAutomationRouteImport.update({
+    id: '/services/whatsapp-automation',
+    path: '/services/whatsapp-automation',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/press': typeof PressRoute
   '/pricing': typeof PricingRoute
   '/process': typeof ProcessRoute
   '/work': typeof WorkRoute
@@ -139,9 +165,12 @@ export interface FileRoutesByFullPath {
   '/locations/united-kingdom': typeof LocationsUnitedKingdomRoute
   '/locations/united-states': typeof LocationsUnitedStatesRoute
   '/services/ai-ads': typeof ServicesAiAdsRoute
+  '/services/ai-agents': typeof ServicesAiAgentsRoute
   '/services/ai-automations': typeof ServicesAiAutomationsRoute
   '/services/ai-mobile-apps': typeof ServicesAiMobileAppsRoute
   '/services/ai-websites': typeof ServicesAiWebsitesRoute
+  '/services/n8n-automation': typeof ServicesN8nAutomationRoute
+  '/services/whatsapp-automation': typeof ServicesWhatsappAutomationRoute
   '/blog/': typeof BlogIndexRoute
   '/locations/': typeof LocationsIndexRoute
   '/services/': typeof ServicesIndexRoute
@@ -151,6 +180,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/press': typeof PressRoute
   '/pricing': typeof PricingRoute
   '/process': typeof ProcessRoute
   '/work': typeof WorkRoute
@@ -160,9 +190,12 @@ export interface FileRoutesByTo {
   '/locations/united-kingdom': typeof LocationsUnitedKingdomRoute
   '/locations/united-states': typeof LocationsUnitedStatesRoute
   '/services/ai-ads': typeof ServicesAiAdsRoute
+  '/services/ai-agents': typeof ServicesAiAgentsRoute
   '/services/ai-automations': typeof ServicesAiAutomationsRoute
   '/services/ai-mobile-apps': typeof ServicesAiMobileAppsRoute
   '/services/ai-websites': typeof ServicesAiWebsitesRoute
+  '/services/n8n-automation': typeof ServicesN8nAutomationRoute
+  '/services/whatsapp-automation': typeof ServicesWhatsappAutomationRoute
   '/blog': typeof BlogIndexRoute
   '/locations': typeof LocationsIndexRoute
   '/services': typeof ServicesIndexRoute
@@ -173,6 +206,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/press': typeof PressRoute
   '/pricing': typeof PricingRoute
   '/process': typeof ProcessRoute
   '/work': typeof WorkRoute
@@ -182,9 +216,12 @@ export interface FileRoutesById {
   '/locations/united-kingdom': typeof LocationsUnitedKingdomRoute
   '/locations/united-states': typeof LocationsUnitedStatesRoute
   '/services/ai-ads': typeof ServicesAiAdsRoute
+  '/services/ai-agents': typeof ServicesAiAgentsRoute
   '/services/ai-automations': typeof ServicesAiAutomationsRoute
   '/services/ai-mobile-apps': typeof ServicesAiMobileAppsRoute
   '/services/ai-websites': typeof ServicesAiWebsitesRoute
+  '/services/n8n-automation': typeof ServicesN8nAutomationRoute
+  '/services/whatsapp-automation': typeof ServicesWhatsappAutomationRoute
   '/blog/': typeof BlogIndexRoute
   '/locations/': typeof LocationsIndexRoute
   '/services/': typeof ServicesIndexRoute
@@ -196,6 +233,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/faq'
+    | '/press'
     | '/pricing'
     | '/process'
     | '/work'
@@ -205,9 +243,12 @@ export interface FileRouteTypes {
     | '/locations/united-kingdom'
     | '/locations/united-states'
     | '/services/ai-ads'
+    | '/services/ai-agents'
     | '/services/ai-automations'
     | '/services/ai-mobile-apps'
     | '/services/ai-websites'
+    | '/services/n8n-automation'
+    | '/services/whatsapp-automation'
     | '/blog/'
     | '/locations/'
     | '/services/'
@@ -217,6 +258,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/faq'
+    | '/press'
     | '/pricing'
     | '/process'
     | '/work'
@@ -226,9 +268,12 @@ export interface FileRouteTypes {
     | '/locations/united-kingdom'
     | '/locations/united-states'
     | '/services/ai-ads'
+    | '/services/ai-agents'
     | '/services/ai-automations'
     | '/services/ai-mobile-apps'
     | '/services/ai-websites'
+    | '/services/n8n-automation'
+    | '/services/whatsapp-automation'
     | '/blog'
     | '/locations'
     | '/services'
@@ -238,6 +283,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/faq'
+    | '/press'
     | '/pricing'
     | '/process'
     | '/work'
@@ -247,9 +293,12 @@ export interface FileRouteTypes {
     | '/locations/united-kingdom'
     | '/locations/united-states'
     | '/services/ai-ads'
+    | '/services/ai-agents'
     | '/services/ai-automations'
     | '/services/ai-mobile-apps'
     | '/services/ai-websites'
+    | '/services/n8n-automation'
+    | '/services/whatsapp-automation'
     | '/blog/'
     | '/locations/'
     | '/services/'
@@ -260,6 +309,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
   FaqRoute: typeof FaqRoute
+  PressRoute: typeof PressRoute
   PricingRoute: typeof PricingRoute
   ProcessRoute: typeof ProcessRoute
   WorkRoute: typeof WorkRoute
@@ -269,9 +319,12 @@ export interface RootRouteChildren {
   LocationsUnitedKingdomRoute: typeof LocationsUnitedKingdomRoute
   LocationsUnitedStatesRoute: typeof LocationsUnitedStatesRoute
   ServicesAiAdsRoute: typeof ServicesAiAdsRoute
+  ServicesAiAgentsRoute: typeof ServicesAiAgentsRoute
   ServicesAiAutomationsRoute: typeof ServicesAiAutomationsRoute
   ServicesAiMobileAppsRoute: typeof ServicesAiMobileAppsRoute
   ServicesAiWebsitesRoute: typeof ServicesAiWebsitesRoute
+  ServicesN8nAutomationRoute: typeof ServicesN8nAutomationRoute
+  ServicesWhatsappAutomationRoute: typeof ServicesWhatsappAutomationRoute
   BlogIndexRoute: typeof BlogIndexRoute
   LocationsIndexRoute: typeof LocationsIndexRoute
   ServicesIndexRoute: typeof ServicesIndexRoute
@@ -305,6 +358,13 @@ declare module '@tanstack/react-router' {
       path: '/faq'
       fullPath: '/faq'
       preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/press': {
+      id: '/press'
+      path: '/press'
+      fullPath: '/press'
+      preLoaderRoute: typeof PressRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/pricing': {
@@ -391,6 +451,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesAiAdsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services/ai-agents': {
+      id: '/services/ai-agents'
+      path: '/services/ai-agents'
+      fullPath: '/services/ai-agents'
+      preLoaderRoute: typeof ServicesAiAgentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/ai-automations': {
       id: '/services/ai-automations'
       path: '/services/ai-automations'
@@ -412,6 +479,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesAiWebsitesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services/n8n-automation': {
+      id: '/services/n8n-automation'
+      path: '/services/n8n-automation'
+      fullPath: '/services/n8n-automation'
+      preLoaderRoute: typeof ServicesN8nAutomationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/whatsapp-automation': {
+      id: '/services/whatsapp-automation'
+      path: '/services/whatsapp-automation'
+      fullPath: '/services/whatsapp-automation'
+      preLoaderRoute: typeof ServicesWhatsappAutomationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -420,6 +501,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
   FaqRoute: FaqRoute,
+  PressRoute: PressRoute,
   PricingRoute: PricingRoute,
   ProcessRoute: ProcessRoute,
   WorkRoute: WorkRoute,
@@ -429,9 +511,12 @@ const rootRouteChildren: RootRouteChildren = {
   LocationsUnitedKingdomRoute: LocationsUnitedKingdomRoute,
   LocationsUnitedStatesRoute: LocationsUnitedStatesRoute,
   ServicesAiAdsRoute: ServicesAiAdsRoute,
+  ServicesAiAgentsRoute: ServicesAiAgentsRoute,
   ServicesAiAutomationsRoute: ServicesAiAutomationsRoute,
   ServicesAiMobileAppsRoute: ServicesAiMobileAppsRoute,
   ServicesAiWebsitesRoute: ServicesAiWebsitesRoute,
+  ServicesN8nAutomationRoute: ServicesN8nAutomationRoute,
+  ServicesWhatsappAutomationRoute: ServicesWhatsappAutomationRoute,
   BlogIndexRoute: BlogIndexRoute,
   LocationsIndexRoute: LocationsIndexRoute,
   ServicesIndexRoute: ServicesIndexRoute,

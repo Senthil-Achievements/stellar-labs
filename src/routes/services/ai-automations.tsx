@@ -180,6 +180,53 @@ function AiAutomationsPage() {
             </div>
           </div>
 
+          <div className="mt-16">
+            <FadeUp>
+              <SectionLabel>Specialized Automation Services</SectionLabel>
+              <h2 className="mt-3 font-display text-2xl sm:text-4xl font-semibold text-white">
+                Deep-dive services for the workflows buyers ask about most
+              </h2>
+            </FadeUp>
+            <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-3">
+              {[
+                {
+                  to: "/services/whatsapp-automation",
+                  title: "WhatsApp Business Automation",
+                  desc: "Official Meta Cloud API bots for 24/7 support, booking, order updates, and CRM sync — zero ban risk.",
+                },
+                {
+                  to: "/services/n8n-automation",
+                  title: "n8n Automation Services",
+                  desc: "Self-hosted n8n workflows, AI agent nodes, CRM and API integrations, monitoring, and full handover.",
+                },
+                {
+                  to: "/services/ai-agents",
+                  title: "Hire AI Agents",
+                  desc: "Custom RAG-grounded AI agents for support, sales qualification, resume screening, and back-office ops.",
+                },
+              ].map((s, i) => (
+                <RouterLink
+                  key={s.to}
+                  to={s.to}
+                  className="glass-card group flex h-full flex-col rounded-2xl border border-[var(--border-subtle)] p-6 transition-colors hover:border-[#F5C76A]/50"
+                >
+                  <span className="text-[11px] font-mono uppercase tracking-wider text-[#F5C76A]">
+                    0{i + 1} · Specialized Service
+                  </span>
+                  <h3 className="mt-2 font-display text-lg font-semibold text-white group-hover:text-[#F5C76A] transition-colors">
+                    {s.title}
+                  </h3>
+                  <p className="mt-2 flex-1 text-xs sm:text-sm leading-relaxed text-[var(--text-secondary)]">
+                    {s.desc}
+                  </p>
+                  <span className="mt-4 text-xs font-semibold text-[#F5C76A]">
+                    Explore service →
+                  </span>
+                </RouterLink>
+              ))}
+            </div>
+          </div>
+
           <div className="mt-16 rounded-3xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.8)] p-8 sm:p-12">
             <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
               <div className="max-w-xl">
@@ -224,6 +271,15 @@ function AiAutomationsPage() {
                 How to Build Business Automation in 2026: n8n, AI Agents & Workflow
               </RouterLink>{" "}
               — workflow mapping, tool comparison, pricing, and AI guardrails.
+              {" "}Hiring help? Read our{" "}
+              <RouterLink
+                to="/blog/$slug"
+                params={{ slug: "choose-ai-automation-agency-2026-buyers-guide" }}
+                className="font-semibold text-[#F5C76A] underline underline-offset-2 hover:text-white transition-colors"
+              >
+                AI automation agency buyer's guide
+              </RouterLink>
+              .
             </p>
           </div>
 

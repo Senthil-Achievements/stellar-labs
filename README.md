@@ -18,6 +18,14 @@ Official source code for **[The Ruins AI (THERUINS)](https://theruins.in/)** —
 
 Every engagement includes fixed scope, fixed pricing, and **100% source code ownership**.
 
+### Specialized automation services
+
+| Service | Pricing | Timeline | Page |
+| --- | --- | --- | --- |
+| **WhatsApp Business Automation** (official Meta Cloud API) | $800 – $3,500 | 1–3 weeks | [/services/whatsapp-automation](https://theruins.in/services/whatsapp-automation) |
+| **n8n Automation Services** (self-hosted workflows, AI agent nodes) | $800 – $3,500 | 1–3 weeks | [/services/n8n-automation](https://theruins.in/services/n8n-automation) |
+| **Hire AI Agents** (custom RAG-grounded agents) | $800 – $3,500 | 1–3 weeks | [/services/ai-agents](https://theruins.in/services/ai-agents) |
+
 ## How-to guides
 
 Step-by-step, answer-first guides for the exact questions buyers ask before hiring:
@@ -29,16 +37,17 @@ Step-by-step, answer-first guides for the exact questions buyers ask before hiri
 - [How to Build an AI Ad Campaign in 2026 (Meta & Google)](https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google)
 - [How to Build an AI Mobile App in 2026 (Flutter)](https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step)
 - [How to Build an App with AI in 2026](https://theruins.in/blog/how-to-build-an-app-with-ai-2026)
+- [How to Choose an AI Automation Agency (2026 Buyer's Guide)](https://theruins.in/blog/choose-ai-automation-agency-2026-buyers-guide)
 - [All engineering insights](https://theruins.in/blog) · [RSS feed](https://theruins.in/feed.xml)
 
-Also see: [Transparent Pricing & Packages](https://theruins.in/pricing) · [FAQ Answer Hub](https://theruins.in/faq) · [Press & Media Kit](https://theruins.in/press-kit.md)
+Also see: [Transparent Pricing & Packages](https://theruins.in/pricing) · [FAQ Answer Hub](https://theruins.in/faq) · [Press & Media Kit](https://theruins.in/press) ([Markdown](https://theruins.in/press-kit.md))
 
 ## Tech stack
 
 - **Framework:** [TanStack Start](https://tanstack.com/start) (React 19, file-based routing, SSR) on Vite
 - **Styling:** Tailwind CSS v4, custom design tokens, Framer Motion, GSAP, Three.js / WebGL accents
 - **Deployment:** Vercel (Nitro Vercel preset, edge-cached static assets + server function)
-- **Content:** TypeScript data layer (`src/data/blog-posts.ts`) with 26 engineering guides and structured AEO FAQ blocks
+- **Content:** TypeScript data layer (`src/data/blog-posts.ts`) with 30 engineering guides and structured AEO FAQ blocks
 
 ## SEO / AEO / GEO / SXO architecture
 
@@ -64,11 +73,12 @@ npm run format   # prettier
 
 ```text
 src/
-  routes/                # /, /services/*, /blog/*, /locations/*, /pricing, /faq, /about, /work, /process, /contact
+  routes/                # /, /services/* (+ whatsapp/n8n/ai-agents), /blog/*, /locations/*, /pricing, /faq, /press, /about, /work, /process, /contact
   components/            # Portfolio (home stack), GrowthBlocks, BrandMark, Intro, UI chrome
-  data/blog-posts.ts     # 29 blog posts: content, FAQs, HowTo steps, meta fields
+  data/blog-posts.ts     # 30 blog posts: content, FAQs, HowTo steps, meta fields
   lib/seo.ts             # SITE_URL, buildPageHead, JSON-LD builders
   lib/agent-endpoints.ts # llms.txt / markdown negotiation / MCP / OAuth endpoints
+docs/                    # public-presence-playbook, backlink-strategy, GBP & local citation guides
 public/
   llms.txt, llms-full.txt, press-kit.md, feed.xml, sitemap.xml, robots.txt
   og-image.png, brand/*, fonts/*

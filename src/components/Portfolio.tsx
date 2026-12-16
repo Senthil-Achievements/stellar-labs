@@ -2141,6 +2141,11 @@ export function Footer() {
                   Contact
                 </RouterLink>
               </li>
+              <li>
+                <RouterLink to="/press" className="footer-link">
+                  Press & Media Kit
+                </RouterLink>
+              </li>
             </ul>
           </div>
           <div>

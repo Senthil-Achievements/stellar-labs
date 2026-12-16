@@ -6,8 +6,8 @@
     <atom:link href="https://theruins.in/feed.xml" rel="self" type="application/rss+xml" />
     <description>Step-by-step guides on how to build websites, mobile apps, AI ad campaigns, and business automations — from The Ruins AI (theruins.in).</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <image>
       <url>https://theruins.in/og-image.png</url>
       <title>The Ruins AI — Engineering Insights</title>
@@ -36,6 +36,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI &amp; Automation</category>
       <description>Compare the best AI automation tools for small business in 2026: n8n vs Make vs Zapier vs custom AI agents — pricing, use cases, and what to automate first.</description>
+    </item>
+    <item>
+      <title>How to Choose an AI Automation Agency in 2026: Pricing, Vetting Questions &amp; Contract Checklist</title>
+      <link>https://theruins.in/blog/choose-ai-automation-agency-2026-buyers-guide</link>
+      <guid isPermaLink="true">https://theruins.in/blog/choose-ai-automation-agency-2026-buyers-guide</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI &amp; Automation</category>
+      <description>How to choose an AI automation agency in 2026: pricing models, 10 vetting questions, red flags, contract checklist, timelines, and ownership terms explained.</description>
     </item>
     <item>
       <title>How to Build a Website in 2026: Step-by-Step Guide (Cost, Tools &amp; AI)</title>
