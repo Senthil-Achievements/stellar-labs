@@ -144,8 +144,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:image:height", content: "630" },
       { property: "og:image:alt", content: "The Ruins AI — Custom Apps, Websites, Ads & Automations" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@theruins" },
-      { name: "twitter:creator", content: "@theruins" },
       {
         name: "twitter:title",
         content: "The Ruins AI — AI Apps, Websites, Ads & Automations",
@@ -244,8 +242,6 @@ function RootShell({ children }: { children: ReactNode }) {
         "telephone": "+919003863723",
         "sameAs": [
           "https://github.com/Senthil-Achievements",
-          "https://www.linkedin.com/company/theruins-ai",
-          "https://x.com/theruins",
           "https://theruins.in/"
         ],
         "contactPoint": [
@@ -315,9 +311,7 @@ function RootShell({ children }: { children: ReactNode }) {
         "email": "hello@theruins.in",
         "telephone": "+919003863723",
         "sameAs": [
-          "https://github.com/Senthil-Achievements",
-          "https://www.linkedin.com/company/theruins-ai",
-          "https://x.com/theruins"
+          "https://github.com/Senthil-Achievements"
         ],
         "currenciesAccepted": "USD, INR, GBP, AED, EUR",
         "address": {

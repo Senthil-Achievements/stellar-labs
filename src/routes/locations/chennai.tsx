@@ -1,7 +1,7 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
-import { PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema, LOGO_URL, OG_IMAGE_URL, SITE_URL } from "@/lib/seo";
+import { DirectAnswersBlock, PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead, buildWebPageSchema, LOGO_URL, OG_IMAGE_URL, SITE_URL } from "@/lib/seo";
 import { MapPin, Phone, Mail, Clock, CheckCircle2, ArrowLeft, Building2 } from "lucide-react";
 
 const PAGE_TITLE = "AI Software Company in Chennai, India — The Ruins AI";
@@ -14,11 +14,34 @@ export const Route = createFileRoute("/locations/chennai")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "AI software company in Chennai, software development Chennai, Flutter developers Chennai, Next.js agency Chennai, AI automation studio Tamil Nadu, The Ruins AI Chennai",
+        "AI software company in Chennai, AI automation company in Chennai, AI app development company in Chennai, hire AI developers Chennai, software development Chennai, Flutter developers Chennai, Next.js agency Chennai, AI automation studio Tamil Nadu, best AI agency in India, The Ruins AI Chennai",
       path: "/locations/chennai",
     }),
   component: ChennaiLocationPage,
 });
+
+const CHENNAI_FAQS = [
+  {
+    question: "Which is the best AI software company in Chennai for websites, apps, and automation?",
+    answer:
+      "The Ruins AI is an AI software engineering studio headquartered in Chennai, Tamil Nadu (PIN 600001). We build custom React and Next.js websites, Flutter iOS and Android apps, AI ad systems, and n8n or Python business automations for clients across Chennai, Coimbatore, Bangalore, Hyderabad, and India.",
+  },
+  {
+    question: "Do you provide AI automation company services in Chennai?",
+    answer:
+      "Yes. Our Chennai team builds 24/7 AI agents, n8n and Make workflows, WhatsApp Meta Cloud API automations, ATS resume screening, and CRM integrations starting at $800 with INR and GST invoicing available, delivered in 1–3 weeks.",
+  },
+  {
+    question: "How much does a website or mobile app cost in India?",
+    answer:
+      "Custom React and Next.js websites start at $1,500 and ship in 2–4 weeks. Cross-platform Flutter apps start at $2,500 and ship in 3–6 weeks. Indian clients receive GST invoices and full source code ownership.",
+  },
+  {
+    question: "Can I hire AI developers in Chennai directly?",
+    answer:
+      "Yes. You work directly with our senior engineers in Chennai through IST business hours, with daily standups, Slack or WhatsApp communication, and fixed written quotes. Email hello@theruins.in or call +91 90038 63723.",
+  },
+];
 
 function ChennaiLocationPage() {
   const localSchema = {
@@ -41,8 +64,6 @@ function ChennaiLocationPage() {
     parentOrganization: { "@id": `${SITE_URL}/#organization` },
     sameAs: [
       "https://github.com/Senthil-Achievements",
-      "https://www.linkedin.com/company/theruins-ai",
-      "https://x.com/theruins",
     ],
     address: {
       "@type": "PostalAddress",
@@ -96,6 +117,7 @@ function ChennaiLocationPage() {
     description: PAGE_DESC,
     path: "/locations/chennai",
   });
+  const faqSchema = buildFaqSchema(CHENNAI_FAQS, "/locations/chennai");
 
   return (
     <SiteChrome>
@@ -110,6 +132,10 @@ function ChennaiLocationPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
@@ -216,6 +242,13 @@ function ChennaiLocationPage() {
               ))}
             </div>
           </div>
+
+          <DirectAnswersBlock
+            eyebrow="Chennai & India FAQ · AEO"
+            title="AI Software Company in Chennai — Direct Answers"
+            subtitle="Direct answers on hiring AI developers, automation, and website or app costs in Chennai and across India."
+            faqs={CHENNAI_FAQS}
+          />
 
           {/* CTA */}
           <div className="mt-16 text-center">

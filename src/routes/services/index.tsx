@@ -138,6 +138,21 @@ function ServicesPage() {
           </div>
         </div>
 
+        <div className="mx-auto max-w-6xl px-5 sm:px-6 pb-4">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[rgba(245,199,106,0.3)] bg-[rgba(15,18,24,0.7)] p-5">
+            <p className="text-xs sm:text-sm text-[var(--text-secondary)]">
+              Every pillar is a fixed-scope sprint with 100% code ownership. Compare prices, timelines, and deliverables on our pricing page.
+            </p>
+            <RouterLink
+              to="/pricing"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#F5C76A] px-4 py-2.5 text-xs font-semibold text-black transition-all hover:bg-[#e0b255]"
+            >
+              See Pricing & Packages
+              <ArrowRight className="h-3.5 w-3.5" />
+            </RouterLink>
+          </div>
+        </div>
+
         <PillarsSection />
         <Services />
         <TechStack />

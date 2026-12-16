@@ -86,8 +86,6 @@ export function buildPageHead({
       { property: "og:image:alt", content: alt },
       ...articleMeta,
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@theruins" },
-      { name: "twitter:creator", content: "@theruins" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
       { name: "twitter:image", content: OG_IMAGE_URL },

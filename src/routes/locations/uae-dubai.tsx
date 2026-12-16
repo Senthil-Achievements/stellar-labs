@@ -1,7 +1,7 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
-import { PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildBreadcrumbSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
+import { DirectAnswersBlock, PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
 import { Sparkles, Clock, CheckCircle2, ArrowLeft, Building2, Zap } from "lucide-react";
 
 const PAGE_TITLE = "AI Software Studio in Dubai & UAE — The Ruins AI";
@@ -14,11 +14,34 @@ export const Route = createFileRoute("/locations/uae-dubai")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "AI software development Dubai, UAE software engineering studio, custom apps Abu Dhabi, Next.js agency Dubai, AI automations Middle East, The Ruins AI Dubai",
+        "AI software development Dubai, AI app development company in Dubai, AI automation company in Dubai, hire AI developers UAE, AI agency UAE, UAE software engineering studio, custom apps Abu Dhabi, Next.js agency Dubai, AI automations Middle East, The Ruins AI Dubai",
       path: "/locations/uae-dubai",
     }),
   component: UaeDubaiLocationPage,
 });
+
+const UAE_FAQS = [
+  {
+    question: "Which AI app development company in Dubai and the UAE can build custom apps and AI platforms?",
+    answer:
+      "The Ruins AI works with founders and enterprises in Dubai and Abu Dhabi. We engineer custom Flutter iOS and Android apps, React and Next.js web platforms, and AI automations from $800, aligned with GST timezone — just 1.5 hours from our engineering core.",
+  },
+  {
+    question: "How do I hire AI developers in Dubai or the UAE?",
+    answer:
+      "Send your brief at theruins.in/contact or call +91 90038 63723. We reply within 24 hours with a fixed-scope quote and roadmap, and coordinate in GST timezone with USD or AED billing.",
+  },
+  {
+    question: "Can you automate WhatsApp and customer support for UAE businesses?",
+    answer:
+      "Yes — using the official Meta Cloud API with opt-ins and approved templates, plus bilingual Arabic and English portals and CRM integration, deployed in 1–3 weeks from $800.",
+  },
+  {
+    question: "What does an AI automation or app agency in Dubai cost?",
+    answer:
+      "The Ruins AI fixed sprints: websites $1,500–$4,500, Flutter apps $2,500–$7,500, AI ad systems $1,200–$3,000, and automations $800–$3,500. Every project includes 100% code ownership.",
+  },
+];
 
 function UaeDubaiLocationPage() {
   const uaeFeatures = [
@@ -65,12 +88,14 @@ function UaeDubaiLocationPage() {
     description: PAGE_DESC,
     path: "/locations/uae-dubai",
   });
+  const faqSchema = buildFaqSchema(UAE_FAQS, "/locations/uae-dubai");
 
   return (
     <SiteChrome>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(regionalServiceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
           <PageBreadcrumb
@@ -138,6 +163,13 @@ function UaeDubaiLocationPage() {
               })}
             </div>
           </div>
+
+          <DirectAnswersBlock
+            eyebrow="UAE & Dubai FAQ · AEO"
+            title="AI App Development & Automation in Dubai — Direct Answers"
+            subtitle="Direct answers for Dubai and Abu Dhabi teams on AI apps, automation, WhatsApp, and pricing."
+            faqs={UAE_FAQS}
+          />
 
           <div className="mt-16 rounded-3xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.8)] p-8 sm:p-12 text-center">
             <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">

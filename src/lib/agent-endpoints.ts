@@ -433,6 +433,89 @@ High-performance custom AI applications and autonomous workflow automations engi
 `;
   }
 
+  if (cleanPath === "/pricing") {
+    return `# The Ruins AI — Transparent Pricing & Sprint Packages (2026)
+
+Canonical URL: https://theruins.in/pricing
+Pricing page: https://theruins.in/pricing
+
+All engagements are fixed-scope, fixed-price sprints with 100% source code ownership at handover.
+
+## The 4 Pillars
+1. **Custom AI Website** — $1,500–$4,500 · 2–4 weeks · https://theruins.in/services/ai-websites
+2. **AI Mobile & SaaS App (Flutter)** — $2,500–$7,500 · 3–6 weeks · https://theruins.in/services/ai-mobile-apps
+3. **AI Ads & Growth Funnel** — $1,200–$3,000 setup · 7–10 days (ad spend separate) · https://theruins.in/services/ai-ads
+4. **AI Automation & Agents (n8n, WhatsApp, ATS)** — $800–$3,500 · 1–3 weeks · https://theruins.in/services/ai-automations
+
+## Cost Comparison
+- DIY tools / AI builders: $0–$100/mo (rented platform, limited SEO/speed)
+- Freelancer: $500–$2,000 (varies)
+- Traditional agency: $10,000–$40,000+ (2–4 months)
+- The Ruins AI: $800–$7,500 fixed (7 days–6 weeks, 100% ownership)
+
+## FAQ
+### Q: How much does an AI automation agency cost?
+A: The Ruins AI automation sprints are $800–$3,500 fixed, delivered in 1–3 weeks. DIY no-code tools cost $20–$100/mo in subscriptions.
+### Q: How much does it cost to build a website in 2026?
+A: DIY builders $16–$50/mo, freelancers $500–$2,000, The Ruins AI custom builds $1,500–$4,500 (2–4 weeks), agencies $10,000–$40,000+.
+### Q: How much does it cost to build an AI mobile app?
+A: The Ruins AI Flutter iOS/Android MVP is $2,500–$7,500 and ships in 3–6 weeks.
+### Q: Do I own the code?
+A: Yes — 100% IP ownership, clean Git repository, and documentation.
+
+---
+*Get a fixed quote within 24 hours: https://theruins.in/contact · hello@theruins.in*
+`;
+  }
+
+  if (cleanPath === "/faq") {
+    const faq = `# The Ruins AI — FAQ Answer Hub (28 Direct Answers)
+
+Canonical URL: https://theruins.in/faq
+Pricing: https://theruins.in/pricing
+Contact: https://theruins.in/contact
+
+## Websites
+- **How do I build a website in 2026?** Define the goal and page map, register a domain with edge hosting, choose a stack, design for conversion and speed, write answer-first content with SEO/AEO schema, test, and launch. The Ruins AI ships custom websites in 2–4 weeks from $1,500.
+- **Can I build a website with AI for free?** Yes for drafts — free AI builders limit custom domains, forms, speed, and SEO and do not give you owned code.
+- **How much does a website cost for a small business?** DIY $16–$50/mo, freelancer $500–$2,000, The Ruins AI $1,500–$4,500, agency $10,000–$40,000+.
+- **Squarespace/Wix vs custom website?** Builders suit simple brochure sites; custom React/Next.js wins on speed, SEO, conversion, and code ownership.
+- **Can AI builders create a full-stack web app?** They generate prototypes, but production needs auth, databases, payments, and testing — hire senior engineers.
+
+## Mobile & AI Apps
+- **How do I build an app with AI in 2026?** Validate one problem, scope a 5–8 screen MVP, choose Claude/ChatGPT/no-code or Flutter, build, test on devices, launch on App Store and Google Play.
+- **How much does it cost to build an app with AI?** Prototype $0–$100/mo, freelancer $1,500–$4,000, The Ruins AI Flutter MVP $2,500–$7,500 (3–6 weeks), agency $20,000–$80,000+.
+- **Can I build an app without coding?** Yes for prototypes; production usually needs custom backend, security, and store compliance.
+- **Flutter or native?** Flutter for one codebase, fast iteration, near-native performance; native for AR and heavy hardware APIs.
+- **How do I build an app and make money?** Validate willingness to pay, launch narrow, monetize via subscriptions, freemium, usage credits, or services; optimize retention.
+
+## AI Ads & Growth
+- **How do I run ads for a small business?** One offer + matching landing page, Google Search for existing demand or Meta for demand generation, conversion tracking, 3–5 creatives, cut losers, scale winners.
+- **How do I make ads with AI?** Generate 30–50 angles with hooks, headlines, copy, and creative briefs from your persona and offer; human-review claims and policy.
+- **How much does AI advertising cost?** $500–$2,000/mo ad spend + setup: DIY $0 + tools, freelancer $500–$1,500, The Ruins AI $1,200–$3,000 one-time (7–10 days).
+- **Meta or Google first?** Google for existing search demand; Meta for demand generation and visual products; add the second once one offer converts.
+- **Can AI create Facebook/Instagram ads?** Yes, with human review for claims, brand voice, and policy compliance.
+
+## Business Automation & AI Agents
+- **How do I build automation with AI?** Pick one high-volume workflow, connect apps via n8n/Make/Python, add an LLM only for judgment steps, add guardrails and human fallback, test, monitor.
+- **How do I build automations with Claude?** Claude handles classification, extraction, summarization, and drafting; n8n/Make/Python handle triggers, API calls, retries, and logs.
+- **How do I build AI agents from scratch?** Narrow job, allowed tools/data, RAG grounding, guardrails, human approval for irreversible actions, evals, logging.
+- **What does an AI automation agency do?** Maps workflows, builds integrations and agents, tests edge cases, deploys on your infrastructure, hands over docs and credentials.
+- **How much does an AI automation agency cost?** The Ruins AI sprints $800–$3,500 fixed (1–3 weeks); DIY tools $20–$100/mo; freelancers $500–$2,000/workflow; in-house $60,000+/yr.
+- **Best AI automation tool for small business?** n8n for ownership/self-hosting/AI agents; Make for visual; Zapier for simple linear; Python/custom agents for complex logic.
+- **Can AI automate customer support and WhatsApp?** Yes using the official Meta Cloud API with opt-ins, approved templates, and human escalation.
+
+## Working With The Ruins AI
+- **What does The Ruins AI do?** AI software studio building custom websites, Flutter mobile apps, AI ad systems, and business automations.
+- **How do I hire AI agent developers?** Brief at https://theruins.in/contact — 30-min call, fixed-scope quote in 24h, sprints from $800 in 1–3 weeks.
+- **Do I own the code?** Yes — 100% ownership, Git repository, and docs.
+- **How long does a project take?** Ads 7–10 days, automations 1–3 weeks, websites 2–4 weeks, apps 3–6 weeks.
+- **Where is The Ruins AI located?** Chennai, India HQ; remote-first with US, UK, Europe, UAE, Canada, Australia, Singapore clients.
+- **Do you work with US, UK, and UAE companies?** Yes — dedicated US, UK/Europe, UAE desks plus Chennai HQ.
+`;
+    return faq;
+  }
+
   if (cleanPath === "/services") {
     return `# The Ruins AI — 4 Core Engineering Pillars
 
@@ -510,9 +593,16 @@ The Ruins AI designs, engineers, and deploys custom AI Mobile Apps, high-speed W
 
 ## How-to Build Guides (2026)
 - How to Build a Website in 2026: https://theruins.in/blog/how-to-build-a-website-2026-step-by-step-guide
+- How to Build a Website with AI in 2026: https://theruins.in/blog/how-to-build-a-website-with-ai-2026
 - How to Build Business Automation in 2026 (n8n & AI Agents): https://theruins.in/blog/how-to-build-business-automation-2026-n8n-ai-agents
+- Best AI Automation Tools for Small Business (2026): https://theruins.in/blog/best-ai-automation-tools-small-business-2026
 - How to Build an AI Ad Campaign in 2026 (Meta & Google): https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google
 - How to Build an AI Mobile App in 2026 (Flutter): https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step
+- How to Build an App with AI in 2026: https://theruins.in/blog/how-to-build-an-app-with-ai-2026
+
+## Pricing & FAQ
+- Transparent Pricing & Packages: https://theruins.in/pricing
+- FAQ Answer Hub: https://theruins.in/faq
 
 ## Standards & Discovery
 - RFC 8288 Link Headers Enabled

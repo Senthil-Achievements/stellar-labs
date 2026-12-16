@@ -23,10 +23,15 @@ Every engagement includes fixed scope, fixed pricing, and **100% source code own
 Step-by-step, answer-first guides for the exact questions buyers ask before hiring:
 
 - [How to Build a Website in 2026](https://theruins.in/blog/how-to-build-a-website-2026-step-by-step-guide)
+- [How to Build a Website with AI in 2026](https://theruins.in/blog/how-to-build-a-website-with-ai-2026)
 - [How to Build Business Automation in 2026 (n8n & AI Agents)](https://theruins.in/blog/how-to-build-business-automation-2026-n8n-ai-agents)
+- [Best AI Automation Tools for Small Business in 2026](https://theruins.in/blog/best-ai-automation-tools-small-business-2026)
 - [How to Build an AI Ad Campaign in 2026 (Meta & Google)](https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google)
 - [How to Build an AI Mobile App in 2026 (Flutter)](https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step)
+- [How to Build an App with AI in 2026](https://theruins.in/blog/how-to-build-an-app-with-ai-2026)
 - [All engineering insights](https://theruins.in/blog) · [RSS feed](https://theruins.in/feed.xml)
+
+Also see: [Transparent Pricing & Packages](https://theruins.in/pricing) · [FAQ Answer Hub](https://theruins.in/faq) · [Press & Media Kit](https://theruins.in/press-kit.md)
 
 ## Tech stack
 
@@ -42,7 +47,7 @@ This repository is engineered to be found — and cited — by Google, Bing, AI 
 - **Per-route metadata:** concise titles (≤ 60 chars), meta descriptions (≤ 160 chars), canonical URLs, Open Graph + Twitter cards with a 1200×630 PNG share image (`public/og-image.png`), and RSS discovery.
 - **Structured data (JSON-LD):** `Organization`, `WebSite` + `SearchAction`, `ProfessionalService` with `hasOfferCatalog`, `Service` + `Offer` pricing, `FAQPage`, `HowTo`, `BlogPosting`, `Blog`, `ItemList`, `BreadcrumbList`, `LocalBusiness` (Chennai), and `SpeakableSpecification`.
 - **Answer-first content:** quick-answer boxes, question-based headings, visible step-by-step playbooks matching `HowTo` schema, comparison tables, and 7–8 FAQ answers per pillar guide.
-- **AI / agent discovery:** `llms.txt`, `llms-full.txt`, `robots.txt` with explicit AI crawler allowances and content signals, RFC 8288 `Link` headers, Markdown content negotiation (`Accept: text/markdown`), MCP server card, agent skills index, and OAuth discovery metadata under `/.well-known/`.
+- **AI / agent discovery:** `llms.txt`, `llms-full.txt`, `press-kit.md`, `robots.txt` with explicit AI crawler allowances and content signals, RFC 8288 `Link` headers, Markdown content negotiation (`Accept: text/markdown`), MCP server card, agent skills index, OAuth discovery metadata under `/.well-known/`, and IndexNow submission for faster Bing/Copilot indexing.
 - **Search experience (SXO):** mobile-first responsive layout, skip link, semantic landmarks, breadcrumbs, table of contents, related guides, contextual service CTAs, accessible 404 with recovery links, RSS feed, sitemap (`public/sitemap.xml`), and fast sub-second SSR.
 
 ## Local development
@@ -59,13 +64,13 @@ npm run format   # prettier
 
 ```text
 src/
-  routes/                # /, /services/*, /blog/*, /locations/*, /about, /work, /process, /contact
+  routes/                # /, /services/*, /blog/*, /locations/*, /pricing, /faq, /about, /work, /process, /contact
   components/            # Portfolio (home stack), GrowthBlocks, BrandMark, Intro, UI chrome
-  data/blog-posts.ts     # 26 blog posts: content, FAQs, HowTo steps, meta fields
+  data/blog-posts.ts     # 29 blog posts: content, FAQs, HowTo steps, meta fields
   lib/seo.ts             # SITE_URL, buildPageHead, JSON-LD builders
   lib/agent-endpoints.ts # llms.txt / markdown negotiation / MCP / OAuth endpoints
 public/
-  llms.txt, llms-full.txt, feed.xml, sitemap.xml, robots.txt
+  llms.txt, llms-full.txt, press-kit.md, feed.xml, sitemap.xml, robots.txt
   og-image.png, brand/*, fonts/*
   .well-known/*          # api-catalog, MCP, OAuth, agent-skills, jwks
 ```

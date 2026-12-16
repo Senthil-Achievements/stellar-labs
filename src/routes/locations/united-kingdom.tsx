@@ -1,7 +1,7 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
-import { PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildBreadcrumbSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
+import { DirectAnswersBlock, PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
 import { ShieldCheck, Clock, CheckCircle2, ArrowLeft, Building, Lock } from "lucide-react";
 
 const PAGE_TITLE = "AI Engineering Studio for UK & Europe — The Ruins AI";
@@ -14,11 +14,34 @@ export const Route = createFileRoute("/locations/united-kingdom")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "UK AI software development, London AI studio, Flutter developers UK, Next.js development London, GDPR compliant AI software, The Ruins AI UK",
+        "UK AI software development, AI automation company in UK, AI app development company London, hire AI developers UK, AI agency London, London AI studio, Flutter developers UK, Next.js development London, GDPR compliant AI software, The Ruins AI UK",
       path: "/locations/united-kingdom",
     }),
   component: UnitedKingdomLocationPage,
 });
+
+const UK_FAQS = [
+  {
+    question: "Which AI development agency in London and the UK builds websites, apps, and automations?",
+    answer:
+      "The Ruins AI works with UK and European scaleups from London. We build custom React and Next.js websites, Flutter apps, and AI automations with GDPR-compliant architecture, starting at $800 with USD, GBP, or EUR invoicing.",
+  },
+  {
+    question: "How do I hire AI developers in the UK?",
+    answer:
+      "Send your brief at theruins.in/contact. We run a 30-minute discovery call, provide a fixed-scope proposal and timeline within 24 hours, and deliver in 1–6 weeks with full source code ownership.",
+  },
+  {
+    question: "Do you build GDPR-compliant AI automation?",
+    answer:
+      "Yes. We design automation with data minimization, UK and EU data residency options, self-hosted or regional cloud deployment, and audit logs. Our engineering core overlaps GMT/BST afternoons.",
+  },
+  {
+    question: "How much does a website or app cost for UK clients?",
+    answer:
+      "Custom websites are $1,500–$4,500 in 2–4 weeks, Flutter iOS and Android apps $2,500–$7,500 in 3–6 weeks, AI ad systems $1,200–$3,000 in 7–10 days, and automations $800–$3,500 in 1–3 weeks.",
+  },
+];
 
 function UnitedKingdomLocationPage() {
   const ukFeatures = [
@@ -65,12 +88,14 @@ function UnitedKingdomLocationPage() {
     description: PAGE_DESC,
     path: "/locations/united-kingdom",
   });
+  const faqSchema = buildFaqSchema(UK_FAQS, "/locations/united-kingdom");
 
   return (
     <SiteChrome>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(regionalServiceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
           <PageBreadcrumb
@@ -138,6 +163,13 @@ function UnitedKingdomLocationPage() {
               })}
             </div>
           </div>
+
+          <DirectAnswersBlock
+            eyebrow="UK & Europe FAQ · AEO"
+            title="AI Development Agency for London & the UK — Direct Answers"
+            subtitle="Direct answers for UK and European teams on AI websites, apps, automation, GDPR, and pricing."
+            faqs={UK_FAQS}
+          />
 
           <div className="mt-16 rounded-3xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.8)] p-8 sm:p-12 text-center">
             <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">

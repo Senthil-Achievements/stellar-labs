@@ -1,7 +1,7 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
-import { PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildBreadcrumbSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
+import { DirectAnswersBlock, PageBreadcrumb } from "@/components/GrowthBlocks";
+import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
 import { Globe, DollarSign, Shield, Clock, CheckCircle2, ArrowLeft, ArrowRight } from "lucide-react";
 
 const PAGE_TITLE = "Custom AI Software Studio for US Startups — The Ruins AI";
@@ -14,11 +14,34 @@ export const Route = createFileRoute("/locations/united-states")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "US startup software studio, AI software engineering USA, Flutter development US, Next.js development agency New York, San Francisco AI studio, The Ruins AI USA",
+        "US startup software studio, AI app development company in USA, hire AI developers in USA, AI automation company for US startups, AI agency in USA, AI software engineering USA, Flutter development US, Next.js development agency New York, San Francisco AI studio, The Ruins AI USA",
       path: "/locations/united-states",
     }),
   component: UnitedStatesLocationPage,
 });
+
+const US_FAQS = [
+  {
+    question: "Which AI app development company in the USA can build Flutter apps and AI SaaS platforms?",
+    answer:
+      "The Ruins AI works with startups across New York, San Francisco, Austin, and Miami. We engineer cross-platform Flutter apps, AI SaaS platforms, and Next.js websites from $2,500, with USD invoicing and EST/PST overlap.",
+  },
+  {
+    question: "How do I hire AI developers in the USA?",
+    answer:
+      "Send your brief at theruins.in/contact and we reply within 24 hours with a fixed-scope proposal and roadmap. You collaborate directly with senior engineers during US business hours; sprints start at $800 and include full IP transfer to your US entity.",
+  },
+  {
+    question: "Do you build AI automation for US small businesses?",
+    answer:
+      "Yes. We build 24/7 AI agents, n8n, Make and Python workflows, lead qualification, support triage, ATS screening, and CRM sync starting at $800 in 1–3 weeks, with data staying in infrastructure you control.",
+  },
+  {
+    question: "What does a US startup website or app sprint cost?",
+    answer:
+      "Custom websites are $1,500–$4,500 (2–4 weeks), Flutter apps $2,500–$7,500 (3–6 weeks), AI ad systems $1,200–$3,000 (7–10 days), and automations $800–$3,500 (1–3 weeks). All prices are fixed in USD.",
+  },
+];
 
 function UnitedStatesLocationPage() {
   const usFeatures = [
@@ -65,12 +88,14 @@ function UnitedStatesLocationPage() {
     description: PAGE_DESC,
     path: "/locations/united-states",
   });
+  const faqSchema = buildFaqSchema(US_FAQS, "/locations/united-states");
 
   return (
     <SiteChrome>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(regionalServiceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
           <PageBreadcrumb
@@ -138,6 +163,13 @@ function UnitedStatesLocationPage() {
               })}
             </div>
           </div>
+
+          <DirectAnswersBlock
+            eyebrow="US Client FAQ · AEO"
+            title="Hiring AI Developers in the USA — Direct Answers"
+            subtitle="Direct answers for US founders on AI app development, automation, pricing, and working with our team."
+            faqs={US_FAQS}
+          />
 
           <div className="mt-16 rounded-3xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.8)] p-8 sm:p-12 text-center">
             <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">

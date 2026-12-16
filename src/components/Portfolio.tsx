@@ -415,6 +415,22 @@ export const FAQ = [
     q: "How do we get started with The Ruins AI?",
     a: "You can book a strategy call or send an email to hello@theruins.in or call +91 90038 63723. We spend 30 minutes understanding your goals and deliver an actionable technical roadmap within days.",
   },
+  {
+    q: "Can I build a website or app with AI tools like Claude or ChatGPT?",
+    a: "Yes — AI tools such as Claude and ChatGPT can produce a website draft or app prototype quickly and cheaply. They still need engineering for speed, security, backend data, payments, App Store approval, and SEO/AEO. The Ruins AI pairs AI-accelerated workflows with senior engineers to ship production websites and Flutter apps you own completely.",
+  },
+  {
+    q: "How much does it cost to build a website or app with AI in 2026?",
+    a: "Free AI tools can produce a prototype for $0. Paid AI builders cost roughly $16–$50/month. The Ruins AI builds custom websites for $1,500–$4,500 (2–4 weeks) and production Flutter apps for $2,500–$7,500 (3–6 weeks), including SEO/AEO/GEO and 100% code ownership.",
+  },
+  {
+    q: "How much does an AI automation agency cost?",
+    a: "DIY no-code tools cost $20–$100/month. Freelancers charge $500–$2,000 per workflow. The Ruins AI delivers fixed-scope AI automation sprints — n8n workflows, 24/7 agents, WhatsApp Cloud API, ATS screening — from $800 to $3,500 in 1–3 weeks.",
+  },
+  {
+    q: "What is the best AI automation tool for a small business?",
+    a: "n8n is the strongest for ownership, self-hosting, and AI-agent workflows; Make is easier for visual builders; Zapier suits simple linear automations; Python or custom AI agents handle complex logic. See our AI automation tools comparison on the blog.",
+  },
 ];
 
 /* ============================================================
@@ -2252,24 +2268,14 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a
-                  href="https://www.linkedin.com/company/theruins-ai"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="footer-link"
-                >
-                  LinkedIn
-                </a>
+                <RouterLink to="/pricing" className="footer-link">
+                  Pricing & Packages
+                </RouterLink>
               </li>
               <li>
-                <a
-                  href="https://x.com/theruins"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="footer-link"
-                >
-                  X · Twitter
-                </a>
+                <RouterLink to="/faq" className="footer-link">
+                  FAQ Hub
+                </RouterLink>
               </li>
             </ul>
           </div>

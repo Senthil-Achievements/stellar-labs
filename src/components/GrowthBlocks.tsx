@@ -211,6 +211,23 @@ export function GuidesSection() {
             </RouterLink>
           ))}
         </div>
+
+        <div className="mt-6 flex flex-wrap items-center gap-3">
+          <RouterLink
+            to="/pricing"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#F5C76A] px-4 py-2.5 text-xs font-semibold text-black transition-all hover:bg-[#e0b255]"
+          >
+            <span>See transparent pricing</span>
+            <ArrowUpRight className="h-3.5 w-3.5" />
+          </RouterLink>
+          <RouterLink
+            to="/faq"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--border-subtle)] px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:border-[#F5C76A]/50"
+          >
+            <span>Browse the FAQ hub</span>
+            <ArrowUpRight className="h-3.5 w-3.5" />
+          </RouterLink>
+        </div>
       </div>
     </section>
   );
