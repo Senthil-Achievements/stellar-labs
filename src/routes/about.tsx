@@ -3,9 +3,9 @@ import { SiteChrome, EntityFactsheet, WhyUs, Testimonials, Industries } from "@/
 import { PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 
-const PAGE_TITLE = "About Us — The Ruins AI | Engineering Philosophy";
+const PAGE_TITLE = "About The Ruins AI — AI Engineering Studio & Team";
 const PAGE_DESC =
-  "Learn how The Ruins AI combines software engineering and artificial intelligence to build high-impact apps, websites, ads, and automations.";
+  "Learn how The Ruins AI pairs senior software engineering with AI to build custom apps, websites, AI ad systems, and business automations.";
 
 export const Route = createFileRoute("/about")({
   head: () =>
@@ -28,6 +28,7 @@ function AboutPage() {
     title: PAGE_TITLE,
     description: PAGE_DESC,
     path: "/about",
+    type: "AboutPage",
   });
 
   return (

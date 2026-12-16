@@ -10,11 +10,11 @@ import {
 } from "@/lib/seo";
 import { Globe, CheckCircle2, Zap, Gauge, Search, ArrowLeft, Code2 } from "lucide-react";
 
-const PAGE_TITLE = "Need a Custom AI Website? Next.js & React Studio — The Ruins AI";
+const PAGE_TITLE = "Custom AI Websites — Next.js & React Studio | The Ruins AI";
 const PAGE_DESC =
-  "Looking to build a fast custom AI website or web platform? The Ruins AI engineers sub-second React 19 & Next.js sites ($1,500–$4,500, 2–4 weeks) with built-in SEO, GEO, AEO & 100% code ownership.";
+  "Need a custom AI website? The Ruins AI builds sub-second Next.js & React platforms from $1,500–$4,500 in 2–4 weeks with SEO/AEO and full code ownership.";
 const PAGE_KEYWORDS =
-  "I need a website, build AI website, custom website development agency, Next.js web development, React 19 engineering studio, high speed web platforms, SEO AEO GEO website, The Ruins AI websites";
+  "I need a website, how to build a website, build AI website, custom website development agency, Next.js web development, React 19 engineering studio, high speed web platforms, SEO AEO GEO website, The Ruins AI websites";
 
 export const Route = createFileRoute("/services/ai-websites")({
   head: () =>
@@ -208,6 +208,23 @@ function AiWebsitesPage() {
                 </div>
               ))}
             </div>
+          </div>
+
+          <div className="mt-12 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.65)] p-5 sm:p-6">
+            <div className="text-[11px] font-mono uppercase tracking-wider text-[#F5C76A]">
+              Free Step-by-Step Guide
+            </div>
+            <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[var(--text-secondary)]">
+              Want the full DIY walkthrough first? Read{" "}
+              <RouterLink
+                to="/blog/$slug"
+                params={{ slug: "how-to-build-a-website-2026-step-by-step-guide" }}
+                className="font-semibold text-[#F5C76A] underline underline-offset-2 hover:text-white transition-colors"
+              >
+                How to Build a Website in 2026: Step-by-Step Guide
+              </RouterLink>{" "}
+              — costs, tools, comparison tables, and a launch checklist.
+            </p>
           </div>
 
           <DirectAnswersBlock

@@ -10,11 +10,11 @@ import {
 } from "@/lib/seo";
 import { Smartphone, CheckCircle2, Cpu, Zap, Shield, ArrowLeft } from "lucide-react";
 
-const PAGE_TITLE = "Need an AI Mobile App? Flutter iOS & Android Studio — The Ruins AI";
+const PAGE_TITLE = "Flutter AI App Development — iOS & Android | The Ruins AI";
 const PAGE_DESC =
-  "Need a custom iOS & Android mobile app or AI SaaS application? The Ruins AI ships cross-platform Flutter apps ($2,500–$7,500, 3–6 weeks) with offline sync, LLM integration & 100% code ownership.";
+  "Need an AI mobile app? The Ruins AI engineers Flutter iOS & Android apps and SaaS platforms from $2,500–$7,500 in 3–6 weeks with LLM & vector search.";
 const PAGE_KEYWORDS =
-  "I need a mobile app, build AI mobile app, AI mobile app development company, Flutter iOS Android developers, on-device LLM mobile app, startup MVP app agency, The Ruins AI mobile apps";
+  "I need a mobile app, how to build an app, how to build an AI mobile app, build AI mobile app, AI mobile app development company, Flutter iOS Android developers, on-device LLM mobile app, startup MVP app agency, The Ruins AI mobile apps";
 
 export const Route = createFileRoute("/services/ai-mobile-apps")({
   head: () =>
@@ -212,6 +212,23 @@ function AiMobileAppsPage() {
                 </div>
               ))}
             </div>
+          </div>
+
+          <div className="mt-12 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.65)] p-5 sm:p-6">
+            <div className="text-[11px] font-mono uppercase tracking-wider text-[#F5C76A]">
+              Free Step-by-Step Guide
+            </div>
+            <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[var(--text-secondary)]">
+              Want the full DIY walkthrough first? Read{" "}
+              <RouterLink
+                to="/blog/$slug"
+                params={{ slug: "how-to-build-an-ai-mobile-app-2026-step-by-step" }}
+                className="font-semibold text-[#F5C76A] underline underline-offset-2 hover:text-white transition-colors"
+              >
+                How to Build an AI Mobile App in 2026: Step-by-Step Guide
+              </RouterLink>{" "}
+              — MVP scope, Flutter vs native, AI stack, costs, and store launch.
+            </p>
           </div>
 
           <DirectAnswersBlock

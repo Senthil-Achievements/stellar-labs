@@ -11,23 +11,42 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { LOGO_URL, OG_IMAGE_URL, RSS_FEED_URL, SITE_URL } from "../lib/seo";
 
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
-      <div className="max-w-md text-center">
+      <div className="max-w-lg text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
         <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
         <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
+          The page you're looking for doesn't exist or has been moved. Try one of these instead:
         </p>
-        <div className="mt-6">
+        <div className="mt-6 flex flex-wrap justify-center gap-2">
           <Link
             to="/"
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
             Go home
           </Link>
+          <a
+            href="/services"
+            className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
+          >
+            Services & Pricing
+          </a>
+          <a
+            href="/blog"
+            className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
+          >
+            How-to Guides
+          </a>
+          <a
+            href="/contact"
+            className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
+          >
+            Contact
+          </a>
         </div>
       </div>
     </div>
@@ -117,8 +136,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://theruins.in/" },
-      { property: "og:image", content: "https://theruins.in/og-image.svg" },
+      { property: "og:url", content: `${SITE_URL}/` },
+      { property: "og:image", content: OG_IMAGE_URL },
+      { property: "og:image:secure_url", content: OG_IMAGE_URL },
+      { property: "og:image:type", content: "image/png" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
       { property: "og:image:alt", content: "The Ruins AI — Custom Apps, Websites, Ads & Automations" },
@@ -134,7 +155,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
       },
-      { name: "twitter:image", content: "https://theruins.in/og-image.svg" },
+      { name: "twitter:image", content: OG_IMAGE_URL },
+      { name: "twitter:image:alt", content: "The Ruins AI — Custom Apps, Websites, Ads & Automations" },
       { name: "revisit-after", content: "2 days" },
       { name: "rating", content: "general" },
       { name: "distribution", content: "global" },
@@ -143,7 +165,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: appCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "manifest", href: "/site.webmanifest" },
-      { rel: "canonical", href: "https://theruins.in/" },
+      {
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: "The Ruins AI — Engineering Insights",
+        href: RSS_FEED_URL,
+      },
       { rel: "service-desc", href: "/.well-known/api-catalog" },
       { rel: "alternate", type: "text/markdown", href: "/llms.txt" },
       { rel: "service-meta", href: "/.well-known/mcp/server.json" },
@@ -205,7 +232,14 @@ function RootShell({ children }: { children: ReactNode }) {
           "theruins.in"
         ],
         "url": "https://theruins.in/",
-        "logo": "https://theruins.in/favicon.ico",
+        "logo": {
+          "@type": "ImageObject",
+          "url": LOGO_URL,
+          "width": 512,
+          "height": 512,
+          "caption": "The Ruins AI (THERUINS) emblem"
+        },
+        "image": OG_IMAGE_URL,
         "email": "hello@theruins.in",
         "telephone": "+919003863723",
         "sameAs": [
@@ -253,7 +287,11 @@ function RootShell({ children }: { children: ReactNode }) {
         ],
         "description":
           "Official website of The Ruins AI (theruins.in). Full-service AI software engineering studio specializing in custom AI mobile apps, high-performance websites, automated AI ad campaigns, and enterprise workflow automations.",
+        "inLanguage": "en",
         "publisher": {
+          "@id": "https://theruins.in/#organization",
+        },
+        "copyrightHolder": {
           "@id": "https://theruins.in/#organization",
         },
         "potentialAction": {
@@ -271,9 +309,17 @@ function RootShell({ children }: { children: ReactNode }) {
         "name": "The Ruins AI — Software Engineering & AI Studio",
         "legalName": "The Ruins AI Software Studio",
         "url": "https://theruins.in/",
+        "image": OG_IMAGE_URL,
+        "logo": LOGO_URL,
         "priceRange": "$$$",
         "email": "hello@theruins.in",
         "telephone": "+919003863723",
+        "sameAs": [
+          "https://github.com/Senthil-Achievements",
+          "https://www.linkedin.com/company/theruins-ai",
+          "https://x.com/theruins"
+        ],
+        "currenciesAccepted": "USD, INR, GBP, AED, EUR",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Chennai Central",

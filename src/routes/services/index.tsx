@@ -1,12 +1,12 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, PillarsSection, Services, TechStack, FaqSection } from "@/components/Portfolio";
 import { PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
+import { buildBreadcrumbSchema, buildItemListSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 import { Smartphone, Globe, Sparkles, Workflow, ArrowRight } from "lucide-react";
 
-const PAGE_TITLE = "Services — Custom AI Websites, Apps, Ads & Automation | The Ruins AI";
+const PAGE_TITLE = "The Ruins AI Services — Websites, Apps, Ads & Automations";
 const PAGE_DESC =
-  "Explore The Ruins AI 4 core engineering pillars: custom AI mobile apps, high-performance Next.js websites, automated Meta & Google AI ads, and 24/7 enterprise automations.";
+  "Explore The Ruins AI's 4 core pillars: custom AI websites, Flutter mobile apps, automated Meta & Google AI ads, and 24/7 business automations.";
 
 export const Route = createFileRoute("/services/")({
   head: () =>
@@ -68,12 +68,24 @@ function ServicesPage() {
     title: PAGE_TITLE,
     description: PAGE_DESC,
     path: "/services",
+    type: "CollectionPage",
+  });
+  const itemListSchema = buildItemListSchema({
+    name: "The Ruins AI — 4 Core Engineering Services",
+    description: PAGE_DESC,
+    path: "/services",
+    items: DEDICATED_SERVICES.map((s) => ({
+      name: s.title,
+      url: `https://theruins.in${s.slug}`,
+      description: s.description,
+    })),
   });
 
   return (
     <SiteChrome>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <div className="pt-24 sm:pt-32">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-4 sm:pt-8 pb-8">
           <PageBreadcrumb items={[{ label: "Home", to: "/" }, { label: "Services" }]} />

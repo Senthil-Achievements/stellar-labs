@@ -3,9 +3,9 @@ import { SiteChrome, Process, TechStack } from "@/components/Portfolio";
 import { PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 
-const PAGE_TITLE = "Engineering Process — The Ruins AI Studio";
+const PAGE_TITLE = "Our Process — How The Ruins AI Ships Software in Weeks";
 const PAGE_DESC =
-  "Explore the 6-stage engineering process at The Ruins AI, from discovery and UI/UX to full-stack development and scale.";
+  "See The Ruins AI's 6-stage engineering process: discovery, design, sprint builds, AI hardening, launch, and scale — fixed scope with weekly demos.";
 
 export const Route = createFileRoute("/process")({
   head: () =>

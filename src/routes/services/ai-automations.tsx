@@ -10,11 +10,11 @@ import {
 } from "@/lib/seo";
 import { Workflow, CheckCircle2, Bot, FileText, MessageSquare, ArrowLeft } from "lucide-react";
 
-const PAGE_TITLE = "Need AI Automation or Agents? n8n, WhatsApp & Workflows — The Ruins AI";
+const PAGE_TITLE = "AI Automation & AI Agents — n8n & WhatsApp | The Ruins AI";
 const PAGE_DESC =
-  "Need AI workflow automation, 24/7 autonomous agents, ATS resume screening, or official WhatsApp Meta Cloud API bots? The Ruins AI deploys production automation sprints ($800–$3,500) in 1–3 weeks.";
+  "Need AI automation? The Ruins AI builds 24/7 AI agents, n8n workflows, ATS resume screening, and official WhatsApp Cloud API bots from $800–$3,500.";
 const PAGE_KEYWORDS =
-  "I need AI automation, AI automation agency, hire AI agent, n8n workflow automation, WhatsApp Meta Cloud API automation, ATS resume screening AI, business process automation, The Ruins AI automations";
+  "I need AI automation, how to build business automation, how to build automation, AI automation agency, hire AI agent, n8n workflow automation, WhatsApp Meta Cloud API automation, ATS resume screening AI, business process automation, The Ruins AI automations";
 
 export const Route = createFileRoute("/services/ai-automations")({
   head: () =>
@@ -208,6 +208,23 @@ function AiAutomationsPage() {
                 </div>
               ))}
             </div>
+          </div>
+
+          <div className="mt-12 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.65)] p-5 sm:p-6">
+            <div className="text-[11px] font-mono uppercase tracking-wider text-[#F5C76A]">
+              Free Step-by-Step Guide
+            </div>
+            <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[var(--text-secondary)]">
+              Want the full DIY walkthrough first? Read{" "}
+              <RouterLink
+                to="/blog/$slug"
+                params={{ slug: "how-to-build-business-automation-2026-n8n-ai-agents" }}
+                className="font-semibold text-[#F5C76A] underline underline-offset-2 hover:text-white transition-colors"
+              >
+                How to Build Business Automation in 2026: n8n, AI Agents & Workflow
+              </RouterLink>{" "}
+              — workflow mapping, tool comparison, pricing, and AI guardrails.
+            </p>
           </div>
 
           <DirectAnswersBlock

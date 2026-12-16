@@ -1,7 +1,7 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
 import { PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
+import { buildBreadcrumbSchema, buildItemListSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 import { MapPin, Globe, ArrowRight, ShieldCheck, Clock, Building2 } from "lucide-react";
 
 const PAGE_TITLE = "Service Areas & Regional Hubs — The Ruins AI";
@@ -64,12 +64,24 @@ function LocationsIndexPage() {
     title: PAGE_TITLE,
     description: PAGE_DESC,
     path: "/locations",
+    type: "CollectionPage",
+  });
+  const itemListSchema = buildItemListSchema({
+    name: "The Ruins AI — Service Areas & Regional Engineering Desks",
+    description: PAGE_DESC,
+    path: "/locations",
+    items: LOCATIONS.map((l) => ({
+      name: `${l.city} — ${l.region}`,
+      url: `https://theruins.in${l.slug}`,
+      description: l.focus,
+    })),
   });
 
   return (
     <SiteChrome>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <div className="pt-24 sm:pt-32 pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
           <PageBreadcrumb items={[{ label: "Home", to: "/" }, { label: "Service Areas" }]} />

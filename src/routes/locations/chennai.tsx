@@ -1,7 +1,7 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
 import { PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
+import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema, LOGO_URL, OG_IMAGE_URL, SITE_URL } from "@/lib/seo";
 import { MapPin, Phone, Mail, Clock, CheckCircle2, ArrowLeft, Building2 } from "lucide-react";
 
 const PAGE_TITLE = "AI Software Company in Chennai, India — The Ruins AI";
@@ -31,7 +31,19 @@ function ChennaiLocationPage() {
     telephone: "+919003863723",
     email: "hello@theruins.in",
     priceRange: "$$$",
-    image: "https://theruins.in/og-image.svg",
+    image: OG_IMAGE_URL,
+    logo: {
+      "@type": "ImageObject",
+      url: LOGO_URL,
+      width: 512,
+      height: 512,
+    },
+    parentOrganization: { "@id": `${SITE_URL}/#organization` },
+    sameAs: [
+      "https://github.com/Senthil-Achievements",
+      "https://www.linkedin.com/company/theruins-ai",
+      "https://x.com/theruins",
+    ],
     address: {
       "@type": "PostalAddress",
       addressLocality: "Chennai",

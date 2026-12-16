@@ -10,7 +10,7 @@
       "name": "Consult AI Apps",
       "description": "Review custom mobile app architectures (iOS/Android with Flutter), LLM vector integrations, and offline inference capabilities.",
       "category": "engineering",
-      "endpoint": "https://theruins.in/services",
+      "endpoint": "https://theruins.in/services/ai-mobile-apps",
       "input": {
         "platform": "ios | android | cross-platform",
         "features": "array of strings"
@@ -21,7 +21,7 @@
       "name": "Consult AI Websites",
       "description": "Audit web platforms for sub-second Core Web Vitals, conversion engineering, and Next.js / React 19 architecture.",
       "category": "engineering",
-      "endpoint": "https://theruins.in/services",
+      "endpoint": "https://theruins.in/services/ai-websites",
       "input": {
         "url": "string"
       }
@@ -31,14 +31,14 @@
       "name": "Consult AI Ads & Creative Scaling",
       "description": "Explore autonomous multi-angle ad copywriting and dynamic Meta/Google creative generation.",
       "category": "marketing",
-      "endpoint": "https://theruins.in/services"
+      "endpoint": "https://theruins.in/services/ai-ads"
     },
     {
       "id": "consult-workflow-automations",
       "name": "Consult Workflow Automations & AI Agents",
       "description": "Design 24/7 autonomous agents, ATS candidate screening pipelines, and WhatsApp Meta Cloud API integrations.",
       "category": "automation",
-      "endpoint": "https://theruins.in/services"
+      "endpoint": "https://theruins.in/services/ai-automations"
     },
     {
       "id": "book-discovery-call",

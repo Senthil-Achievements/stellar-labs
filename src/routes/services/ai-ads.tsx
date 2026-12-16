@@ -10,11 +10,11 @@ import {
 } from "@/lib/seo";
 import { Sparkles, CheckCircle2, TrendingUp, Target, ArrowLeft, Megaphone } from "lucide-react";
 
-const PAGE_TITLE = "Need AI Ads & Automated Funnels? Meta & Google Ads Studio — The Ruins AI";
+const PAGE_TITLE = "AI Ads & Automated Funnels — Meta & Google | The Ruins AI";
 const PAGE_DESC =
-  "Need automated AI ads for Meta, Instagram, or Google? The Ruins AI builds dynamic ad creative engines, copywriting systems, and high-converting lead & recruitment funnels in 7–10 days ($1,200–$3,000).";
+  "Need AI ads that convert? The Ruins AI builds automated Meta & Google ad systems with 50+ AI copy/creative angles from $1,200–$3,000 in 7–10 days.";
 const PAGE_KEYWORDS =
-  "I need AI ads, AI ads agency, Meta ads automation, Google ads creative automation, automated ad copywriting, Meta recruitment ads, lower CPA with AI ads, The Ruins AI ads";
+  "I need AI ads, how to build ads, how to build an ad campaign, AI ads agency, Meta ads automation, Google ads creative automation, automated ad copywriting, Meta recruitment ads, lower CPA with AI ads, The Ruins AI ads";
 
 export const Route = createFileRoute("/services/ai-ads")({
   head: () =>
@@ -31,7 +31,7 @@ const ADS_FAQS = [
   {
     question: "How do The Ruins AI ad systems differ from a regular marketing agency?",
     answer:
-      "Traditional agencies sell slow monthly retainers with 2–4 static ads. We engineer complete acquisition infrastructure in 7 to 10 days ($1,200–$3,000): 20–50+ multi-angle creative variants, Meta CAPI / Google tracking, fast conversion landing pages, and direct CRM webhook routing.",
+      "Traditional agencies sell slow monthly retainers with 2–4 static ads. We engineer complete acquisition infrastructure in 7 to 10 days ($1,200–$3,000): 50+ multi-angle creative variants, Meta CAPI / Google tracking, fast conversion landing pages, and direct CRM webhook routing.",
   },
   {
     question: "Can AI ads work for hiring and high-volume recruitment?",
@@ -208,6 +208,23 @@ function AiAdsPage() {
                 </div>
               ))}
             </div>
+          </div>
+
+          <div className="mt-12 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.65)] p-5 sm:p-6">
+            <div className="text-[11px] font-mono uppercase tracking-wider text-[#F5C76A]">
+              Free Step-by-Step Guide
+            </div>
+            <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[var(--text-secondary)]">
+              Want the full DIY walkthrough first? Read{" "}
+              <RouterLink
+                to="/blog/$slug"
+                params={{ slug: "how-to-build-ai-ad-campaign-2026-meta-google" }}
+                className="font-semibold text-[#F5C76A] underline underline-offset-2 hover:text-white transition-colors"
+              >
+                How to Build an AI Ad Campaign in 2026: Meta & Google Step-by-Step
+              </RouterLink>{" "}
+              — offer, audiences, AI creative angles, tracking, and scaling rules.
+            </p>
           </div>
 
           <DirectAnswersBlock

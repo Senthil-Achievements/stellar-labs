@@ -1,0 +1,82 @@
+# Stellar Labs — The Ruins AI website (`theruins.in`)
+
+Official source code for **[The Ruins AI (THERUINS)](https://theruins.in/)** — an AI software engineering studio building custom AI websites, mobile apps, AI ad systems, and business automations.
+
+- **Live site:** https://theruins.in/
+- **Contact:** hello@theruins.in · +91 90038 63723
+- **HQ:** Chennai, Tamil Nadu, India — remote-first, serving clients in the US, UK, Europe, UAE, and worldwide.
+- **Machine-readable profile:** [llms.txt](https://theruins.in/llms.txt) · [llms-full.txt](https://theruins.in/llms-full.txt)
+
+## What we build
+
+| Pillar | Description | Pricing | Timeline | Page |
+| --- | --- | --- | --- | --- |
+| **AI Websites** | Bespoke React 19 / Next.js platforms with sub-second Core Web Vitals, conversion design, and built-in SEO / AEO / GEO | $1,500 – $4,500 | 2–4 weeks | [/services/ai-websites](https://theruins.in/services/ai-websites) |
+| **AI Mobile Apps** | Cross-platform Flutter apps for iOS & Android with embedded LLM, vector search, and offline sync | $2,500 – $7,500 | 3–6 weeks | [/services/ai-mobile-apps](https://theruins.in/services/ai-mobile-apps) |
+| **AI Ads & Funnels** | Automated Meta & Google ad systems: 50+ AI copy/creative angles, tracking, and ROAS rules | $1,200 – $3,000 | 7–10 days | [/services/ai-ads](https://theruins.in/services/ai-ads) |
+| **AI Automations** | 24/7 autonomous AI agents, n8n / Make / Python workflows, ATS screening, WhatsApp Cloud API | $800 – $3,500 | 1–3 weeks | [/services/ai-automations](https://theruins.in/services/ai-automations) |
+
+Every engagement includes fixed scope, fixed pricing, and **100% source code ownership**.
+
+## How-to guides
+
+Step-by-step, answer-first guides for the exact questions buyers ask before hiring:
+
+- [How to Build a Website in 2026](https://theruins.in/blog/how-to-build-a-website-2026-step-by-step-guide)
+- [How to Build Business Automation in 2026 (n8n & AI Agents)](https://theruins.in/blog/how-to-build-business-automation-2026-n8n-ai-agents)
+- [How to Build an AI Ad Campaign in 2026 (Meta & Google)](https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google)
+- [How to Build an AI Mobile App in 2026 (Flutter)](https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step)
+- [All engineering insights](https://theruins.in/blog) · [RSS feed](https://theruins.in/feed.xml)
+
+## Tech stack
+
+- **Framework:** [TanStack Start](https://tanstack.com/start) (React 19, file-based routing, SSR) on Vite
+- **Styling:** Tailwind CSS v4, custom design tokens, Framer Motion, GSAP, Three.js / WebGL accents
+- **Deployment:** Vercel (Nitro Vercel preset, edge-cached static assets + server function)
+- **Content:** TypeScript data layer (`src/data/blog-posts.ts`) with 26 engineering guides and structured AEO FAQ blocks
+
+## SEO / AEO / GEO / SXO architecture
+
+This repository is engineered to be found — and cited — by Google, Bing, AI Overviews, ChatGPT, Claude, Perplexity, and Gemini:
+
+- **Per-route metadata:** concise titles (≤ 60 chars), meta descriptions (≤ 160 chars), canonical URLs, Open Graph + Twitter cards with a 1200×630 PNG share image (`public/og-image.png`), and RSS discovery.
+- **Structured data (JSON-LD):** `Organization`, `WebSite` + `SearchAction`, `ProfessionalService` with `hasOfferCatalog`, `Service` + `Offer` pricing, `FAQPage`, `HowTo`, `BlogPosting`, `Blog`, `ItemList`, `BreadcrumbList`, `LocalBusiness` (Chennai), and `SpeakableSpecification`.
+- **Answer-first content:** quick-answer boxes, question-based headings, visible step-by-step playbooks matching `HowTo` schema, comparison tables, and 7–8 FAQ answers per pillar guide.
+- **AI / agent discovery:** `llms.txt`, `llms-full.txt`, `robots.txt` with explicit AI crawler allowances and content signals, RFC 8288 `Link` headers, Markdown content negotiation (`Accept: text/markdown`), MCP server card, agent skills index, and OAuth discovery metadata under `/.well-known/`.
+- **Search experience (SXO):** mobile-first responsive layout, skip link, semantic landmarks, breadcrumbs, table of contents, related guides, contextual service CTAs, accessible 404 with recovery links, RSS feed, sitemap (`public/sitemap.xml`), and fast sub-second SSR.
+
+## Local development
+
+```bash
+npm install
+npm run dev      # start Vite dev server
+npm run build    # production build (.vercel/output)
+npm run lint     # eslint
+npm run format   # prettier
+```
+
+## Project structure
+
+```text
+src/
+  routes/                # /, /services/*, /blog/*, /locations/*, /about, /work, /process, /contact
+  components/            # Portfolio (home stack), GrowthBlocks, BrandMark, Intro, UI chrome
+  data/blog-posts.ts     # 26 blog posts: content, FAQs, HowTo steps, meta fields
+  lib/seo.ts             # SITE_URL, buildPageHead, JSON-LD builders
+  lib/agent-endpoints.ts # llms.txt / markdown negotiation / MCP / OAuth endpoints
+public/
+  llms.txt, llms-full.txt, feed.xml, sitemap.xml, robots.txt
+  og-image.png, brand/*, fonts/*
+  .well-known/*          # api-catalog, MCP, OAuth, agent-skills, jwks
+```
+
+## Contact
+
+- **Website:** https://theruins.in/contact
+- **Email:** hello@theruins.in
+- **Phone / WhatsApp:** +91 90038 63723
+- **GitHub:** https://github.com/Senthil-Achievements
+
+---
+
+© The Ruins AI (THERUINS) — Apps, Websites, Ads & Automations, engineered end-to-end.

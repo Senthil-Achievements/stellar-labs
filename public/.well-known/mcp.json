@@ -37,7 +37,7 @@
     },
     {
       "name": "get_case_studies",
-      "description": "Retrieves verified case studies including BloodLink, MeetingStack, ResumeScan, Faculty Mark Register, and Vastra & Co.",
+      "description": "Retrieves verified case studies including Faculty Mark Register, ResumeScan, and Vastra & Co.",
       "inputSchema": {
         "type": "object",
         "properties": {}

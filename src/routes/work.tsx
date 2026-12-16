@@ -28,6 +28,7 @@ function WorkPage() {
     title: PAGE_TITLE,
     description: PAGE_DESC,
     path: "/work",
+    type: "CollectionPage",
   });
 
   return (

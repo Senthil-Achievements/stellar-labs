@@ -1,18 +1,20 @@
 import { createFileRoute } from "@tanstack/react-router";
 import Portfolio, { FAQ } from "@/components/Portfolio";
+import { HOW_TO_GUIDE_SLUGS } from "@/components/GrowthBlocks";
+import { BLOG_POSTS } from "@/data/blog-posts";
 import {
   buildBreadcrumbSchema,
   buildFaqSchema,
+  buildItemListSchema,
   buildPageHead,
   buildWebPageSchema,
 } from "@/lib/seo";
 
-const HOME_TITLE =
-  "The Ruins AI — Custom AI Websites, Mobile Apps, AI Ads & Automation Studio";
+const HOME_TITLE = "The Ruins AI | Custom AI Websites, Apps, Ads & Automation";
 const HOME_DESCRIPTION =
-  "Need an AI website, custom iOS/Android mobile app, automated Meta & Google AI ads, or 24/7 business workflow automation? The Ruins AI engineers production-grade digital systems with 100% code ownership.";
+  "Need a custom AI website, mobile app, AI ads, or business automation? The Ruins AI engineers production-grade systems with 100% code ownership.";
 const HOME_KEYWORDS =
-  "The Ruins AI, THERUINS, theruins.in, I need a website, build AI website, custom AI mobile app, AI ads agency, AI automation agency, n8n workflow automation, WhatsApp Cloud API automation, Flutter app development, Next.js web agency, autonomous AI agents";
+  "The Ruins AI, THERUINS, theruins.in, I need a website, how to build a website, how to build business automation, how to build AI ads, how to build an app, custom AI website, AI mobile app, AI ads agency, AI automation agency, n8n workflow automation, WhatsApp Cloud API automation, Flutter app development, Next.js web agency, autonomous AI agents";
 
 export const Route = createFileRoute("/")({
   head: () =>
@@ -45,6 +47,21 @@ function HomePage() {
     { name: "Engineering Insights Blog", path: "/blog" },
   ]);
 
+  const guidesSchema = buildItemListSchema({
+    name: "How to Build Websites, Automation, AI Ads & Apps — 2026 Guides",
+    description:
+      "Step-by-step guides for building a website, business automation, AI ad campaigns, and AI mobile apps in 2026.",
+    path: "/",
+    items: HOW_TO_GUIDE_SLUGS.map((slug) => {
+      const post = BLOG_POSTS.find((p) => p.slug === slug);
+      return {
+        name: post?.title ?? slug,
+        url: `https://theruins.in/blog/${slug}`,
+        description: post?.excerpt,
+      };
+    }),
+  });
+
   return (
     <>
       <script
@@ -58,6 +75,10 @@ function HomePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(guidesSchema) }}
       />
       <Portfolio />
     </>

@@ -1,16 +1,110 @@
 import { createFileRoute, Link as RouterLink, useParams } from "@tanstack/react-router";
 import { SiteChrome } from "@/components/Portfolio";
 import { PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildPageHead } from "@/lib/seo";
+import {
+  buildBreadcrumbSchema,
+  buildFaqSchema,
+  buildHowToSchema,
+  buildPageHead,
+  LOGO_URL,
+  OG_IMAGE_URL,
+  SITE_URL,
+} from "@/lib/seo";
 import { getBlogPostBySlug, BLOG_POSTS } from "@/data/blog-posts";
-import { ArrowLeft, ArrowUpRight, Clock, Calendar, User, CheckCircle2, HelpCircle, List } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowUpRight,
+  Clock,
+  Calendar,
+  User,
+  CheckCircle2,
+  HelpCircle,
+  List,
+  Sparkles,
+  Zap,
+  RefreshCw,
+} from "lucide-react";
+
+const SERVICE_CTA: Record<
+  string,
+  { label: string; price: string; timeline: string; blurb: string }
+> = {
+  "/services": {
+    label: "The 4 Core Engineering Pillars",
+    price: "$800 – $7,500",
+    timeline: "1–6 weeks",
+    blurb:
+      "Compare custom AI websites, mobile apps, AI ad systems, and automations from The Ruins AI.",
+  },
+  "/services/ai-websites": {
+    label: "Custom AI Website Sprint",
+    price: "$1,500 – $4,500",
+    timeline: "2–4 weeks",
+    blurb:
+      "Bespoke React 19 / Next.js build with sub-second speed, SEO/AEO/GEO schema, and 100% code ownership.",
+  },
+  "/services/ai-automations": {
+    label: "AI Automation & Agent Sprint",
+    price: "$800 – $3,500",
+    timeline: "1–3 weeks",
+    blurb:
+      "n8n / Python workflows, 24/7 autonomous agents, WhatsApp Meta Cloud API, and ATS screening.",
+  },
+  "/services/ai-ads": {
+    label: "AI Ads & Growth Funnel Sprint",
+    price: "$1,200 – $3,000",
+    timeline: "7–10 days",
+    blurb:
+      "50+ AI copy and creative angles, Meta & Google campaign architecture, tracking, and ROAS rules.",
+  },
+  "/services/ai-mobile-apps": {
+    label: "AI Mobile App Sprint",
+    price: "$2,500 – $7,500",
+    timeline: "3–6 weeks",
+    blurb:
+      "Flutter iOS & Android app from one codebase with embedded LLM, vector search, and store launch.",
+  },
+};
+
+function countWords(text?: string): number {
+  if (!text) return 0;
+  return text.trim().split(/\s+/).filter(Boolean).length;
+}
+
+function articleWordCount(post: NonNullable<ReturnType<typeof getBlogPostBySlug>>): number {
+  let words = countWords(post.excerpt) + countWords(post.content.intro);
+  if (post.content.quickAnswer) words += countWords(post.content.quickAnswer);
+  for (const s of post.content.sections) {
+    words += countWords(s.heading) + countWords(s.body);
+    if (s.bullets) words += s.bullets.reduce((acc, b) => acc + countWords(b), 0);
+    if (s.table) {
+      words += s.table.headers.reduce((acc, h) => acc + countWords(h), 0);
+      words += s.table.rows.reduce(
+        (acc, row) => acc + row.reduce((r, c) => r + countWords(c), 0),
+        0,
+      );
+    }
+  }
+  if (post.howTo) {
+    words += countWords(post.howTo.name) + countWords(post.howTo.description);
+    words += post.howTo.steps.reduce((acc, st) => acc + countWords(st.name) + countWords(st.text), 0);
+  }
+  words += post.content.aeoFaq.reduce(
+    (acc, f) => acc + countWords(f.question) + countWords(f.answer),
+    0,
+  );
+  words += countWords(post.content.conclusion);
+  return words;
+}
 
 export const Route = createFileRoute("/blog/$slug")({
   head: ({ params }) => {
     const post = getBlogPostBySlug(params.slug);
-    const title = post ? `${post.title} — The Ruins AI (THERUINS)` : "Article — The Ruins AI";
+    const title = post
+      ? (post.metaTitle ?? post.title)
+      : "Engineering Insights — The Ruins AI (THERUINS)";
     const description = post
-      ? post.excerpt
+      ? (post.metaDescription ?? post.excerpt)
       : "Read engineering insights, mobile app guides, website speed architectures, and automation blueprints from The Ruins AI (theruins.in).";
     const keywords = post
       ? `${post.keywords.join(", ")}, The Ruins AI, The Ruins, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, intelligent automations`
@@ -22,6 +116,9 @@ export const Route = createFileRoute("/blog/$slug")({
       keywords,
       path: `/blog/${params.slug}`,
       type: "article",
+      imageAlt: post ? `${post.title} — The Ruins AI` : undefined,
+      publishedTime: post?.date,
+      modifiedTime: post?.updated ?? post?.date,
     });
 
     return {
@@ -49,13 +146,19 @@ function BlogPostDetailPage() {
             <p className="mt-2 text-xs sm:text-sm text-[var(--text-secondary)]">
               The article you're looking for doesn't exist or has been moved.
             </p>
-            <div className="mt-6">
+            <div className="mt-6 flex flex-wrap justify-center gap-3">
               <RouterLink
                 to="/blog"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#F5C76A] px-4 py-2.5 text-xs font-semibold text-black"
               >
                 <ArrowLeft className="h-4 w-4" />
                 Back to Insights
+              </RouterLink>
+              <RouterLink
+                to="/services"
+                className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] px-4 py-2.5 text-xs font-semibold text-white"
+              >
+                Explore Services
               </RouterLink>
             </div>
           </div>
@@ -64,80 +167,96 @@ function BlogPostDetailPage() {
     );
   }
 
-  // Article JSON-LD Schema for AEO & GEO
+  const articleUrl = `${SITE_URL}/blog/${post.slug}`;
+  const modifiedDate = post.updated ?? post.date;
+  const serviceCta = post.servicePath ? SERVICE_CTA[post.servicePath] : undefined;
+
+  // Article JSON-LD Schema for SEO, AEO & GEO
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
+    "@id": `${articleUrl}#article`,
     "headline": post.title,
-    "description": post.excerpt,
-    "image": "https://theruins.in/og-image.svg",
+    "description": post.metaDescription ?? post.excerpt,
+    "image": [OG_IMAGE_URL],
     "author": {
       "@type": "Organization",
       "name": post.author,
-      "url": "https://theruins.in/",
+      "url": `${SITE_URL}/`,
+      "logo": {
+        "@type": "ImageObject",
+        "url": LOGO_URL,
+        "width": 512,
+        "height": 512,
+      },
     },
     "publisher": {
       "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
       "name": "The Ruins AI",
       "legalName": "The Ruins AI Software Studio",
-      "url": "https://theruins.in/",
+      "url": `${SITE_URL}/`,
       "logo": {
         "@type": "ImageObject",
-        "url": "https://theruins.in/favicon.ico",
+        "url": LOGO_URL,
+        "width": 512,
+        "height": 512,
       },
     },
     "datePublished": post.date,
-    "dateModified": "2026-12-07",
+    "dateModified": modifiedDate,
+    "inLanguage": "en",
+    "articleSection": post.category,
+    "wordCount": articleWordCount(post),
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://theruins.in/blog/${post.slug}`,
+      "@id": articleUrl,
     },
+    "isPartOf": {
+      "@type": "Blog",
+      "@id": `${SITE_URL}/blog#blog`,
+      "name": "The Ruins AI — Engineering Insights",
+      "url": `${SITE_URL}/blog`,
+    },
+    "about": { "@id": `${SITE_URL}/#organization` },
     "keywords": post.keywords.join(", "),
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["h1", ".aeo-direct-answer", ".aeo-quick-answer"],
+    },
   };
+
+  const breadcrumbJsonLd = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Insights & Blog", path: "/blog" },
+    { name: post.title, path: `/blog/${post.slug}` },
+  ]);
+
+  const faqJsonLd = buildFaqSchema(post.content.aeoFaq, `/blog/${post.slug}`);
+
+  const howToJsonLd = post.howTo
+    ? buildHowToSchema({
+        name: post.howTo.name,
+        description: post.howTo.description,
+        path: `/blog/${post.slug}`,
+        totalTime: post.howTo.totalTime,
+        steps: post.howTo.steps,
+        estimatedCost: post.howTo.estimatedCost,
+        datePublished: post.date,
+        dateModified: modifiedDate,
+      })
+    : null;
 
   const relatedPosts = BLOG_POSTS.filter((p) => p.slug !== post.slug)
-    .sort((a, b) => (a.category === post.category ? -1 : b.category === post.category ? 1 : 0))
-    .slice(0, 3);
-
-  // Breadcrumb Schema
-  const breadcrumbJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://theruins.in/",
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Insights & Blog",
-        "item": "https://theruins.in/blog",
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": post.title,
-        "item": `https://theruins.in/blog/${post.slug}`,
-      },
-    ],
-  };
-
-  // FAQPage Schema for Answer Engine Optimization (AEO)
-  const faqJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": post.content.aeoFaq.map((faq) => ({
-      "@type": "Question",
-      "name": faq.question,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": faq.answer,
-      },
-    })),
-  };
+    .map((p) => ({
+      post: p,
+      score:
+        (p.category === post.category ? 3 : 0) +
+        p.keywords.filter((k) => post.keywords.includes(k)).length,
+    }))
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 3)
+    .map((r) => r.post);
 
   return (
     <SiteChrome>
@@ -154,6 +273,12 @@ function BlogPostDetailPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
+      {howToJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }}
+        />
+      )}
 
       <article className="relative pt-32 pb-24">
         <div className="mx-auto max-w-4xl px-5 sm:px-6">
@@ -195,8 +320,19 @@ function BlogPostDetailPage() {
               <span>•</span>
               <span className="flex items-center gap-1.5">
                 <Calendar className="h-3.5 w-3.5 text-[#F5C76A]" />
-                {post.date}
+                <time dateTime={post.date}>{post.date}</time>
               </span>
+              {post.updated && post.updated !== post.date && (
+                <>
+                  <span>•</span>
+                  <span className="flex items-center gap-1.5">
+                    <RefreshCw className="h-3.5 w-3.5 text-[#F5C76A]" />
+                    <span>
+                      Updated <time dateTime={post.updated}>{post.updated}</time>
+                    </span>
+                  </span>
+                </>
+              )}
               <span>•</span>
               <span className="flex items-center gap-1.5">
                 <Clock className="h-3.5 w-3.5 text-[#F5C76A]" />
@@ -207,7 +343,20 @@ function BlogPostDetailPage() {
 
           {/* Article Main Body */}
           <div className="mt-8 space-y-8 text-xs sm:text-base leading-relaxed text-[var(--text-primary)]">
-            <p className="aeo-direct-answer text-sm sm:text-lg leading-relaxed text-white font-medium">
+            {/* Direct Answer — optimized for AI Overviews, answer engines & voice */}
+            {post.content.quickAnswer && (
+              <div className="aeo-quick-answer rounded-2xl border border-[rgba(245,199,106,0.35)] bg-[radial-gradient(ellipse_at_top_left,rgba(245,199,106,0.12),rgba(15,18,24,0.9))] p-5 sm:p-6">
+                <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-wider text-[#F5C76A]">
+                  <Zap className="h-3.5 w-3.5" />
+                  <span>Quick Answer</span>
+                </div>
+                <p className="aeo-direct-answer mt-2 text-sm sm:text-base leading-relaxed text-white font-medium">
+                  {post.content.quickAnswer}
+                </p>
+              </div>
+            )}
+
+            <p className="text-sm sm:text-lg leading-relaxed text-white font-medium">
               {post.content.intro}
             </p>
 
@@ -221,6 +370,16 @@ function BlogPostDetailPage() {
                 <span>In This Engineering Guide</span>
               </div>
               <ul className="mt-3 grid grid-cols-1 gap-1.5 sm:grid-cols-2 text-xs">
+                {post.howTo && (
+                  <li>
+                    <a
+                      href="#how-to-steps"
+                      className="text-[#F5C76A] font-medium hover:underline transition-colors"
+                    >
+                      Step-by-step playbook ({post.howTo.steps.length} steps)
+                    </a>
+                  </li>
+                )}
                 {post.content.sections.map((s, idx) => (
                   <li key={idx}>
                     <a
@@ -242,6 +401,46 @@ function BlogPostDetailPage() {
               </ul>
             </nav>
 
+            {/* Step-by-step playbook (visible counterpart to HowTo schema) */}
+            {post.howTo && (
+              <section
+                id="how-to-steps"
+                className="scroll-mt-28 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.65)] p-5 sm:p-8"
+              >
+                <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-wider text-[#F5C76A]">
+                  <Sparkles className="h-3.5 w-3.5" />
+                  <span>Step-by-Step Playbook</span>
+                </div>
+                <h2 className="mt-2 font-display text-xl sm:text-2xl font-semibold text-white">
+                  {post.howTo.name}
+                </h2>
+                <p className="mt-2 text-xs sm:text-sm text-[var(--text-secondary)]">
+                  {post.howTo.description}
+                </p>
+                <ol className="mt-6 space-y-5">
+                  {post.howTo.steps.map((step, idx) => (
+                    <li
+                      key={idx}
+                      id={`step-${idx + 1}`}
+                      className="scroll-mt-28 flex gap-4"
+                    >
+                      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[rgba(245,199,106,0.35)] bg-[rgba(245,199,106,0.1)] font-mono text-xs font-bold text-[#F5C76A]">
+                        {idx + 1}
+                      </span>
+                      <div>
+                        <h3 className="font-display text-sm sm:text-base font-semibold text-white">
+                          {step.name}
+                        </h3>
+                        <p className="mt-1 text-xs sm:text-sm leading-relaxed text-[var(--text-secondary)]">
+                          {step.text}
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
+
             {post.content.sections.map((section, i) => (
               <section
                 id={`section-${i + 1}`}
@@ -251,9 +450,51 @@ function BlogPostDetailPage() {
                 <h2 className="font-display text-xl sm:text-2xl font-semibold text-white">
                   {section.heading}
                 </h2>
-                <p className="text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
-                  {section.body}
-                </p>
+                {section.body && (
+                  <p className="text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
+                    {section.body}
+                  </p>
+                )}
+                {section.table && (
+                  <div className="overflow-x-auto rounded-xl border border-[var(--border-subtle)]">
+                    <table className="w-full min-w-[560px] border-collapse text-left text-xs sm:text-sm">
+                      <thead className="bg-[rgba(245,199,106,0.08)]">
+                        <tr>
+                          {section.table.headers.map((header) => (
+                            <th
+                              key={header}
+                              scope="col"
+                              className="px-3.5 py-3 font-mono text-[11px] uppercase tracking-wider text-[#F5C76A]"
+                            >
+                              {header}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row, rIdx) => (
+                          <tr
+                            key={rIdx}
+                            className="border-t border-[var(--border-subtle)] align-top"
+                          >
+                            {row.map((cell, cIdx) => (
+                              <td
+                                key={cIdx}
+                                className={`px-3.5 py-3 text-xs sm:text-sm leading-relaxed ${
+                                  cIdx === 0
+                                    ? "font-medium text-white"
+                                    : "text-[var(--text-secondary)]"
+                                }`}
+                              >
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
                 {section.bullets && (
                   <ul className="mt-3 space-y-2 pl-2">
                     {section.bullets.map((b, idx) => (
@@ -300,6 +541,40 @@ function BlogPostDetailPage() {
               </p>
             </div>
           </div>
+
+          {/* Pillar service callout — contextual internal link + conversion path */}
+          {post.servicePath && serviceCta && (
+            <div className="mt-12 rounded-2xl border border-[rgba(245,199,106,0.3)] bg-[rgba(15,18,24,0.85)] p-6 sm:p-8">
+              <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+                <div className="max-w-xl">
+                  <div className="text-[11px] font-mono uppercase tracking-wider text-[#F5C76A]">
+                    Want this done for you?
+                  </div>
+                  <h3 className="mt-2 font-display text-xl sm:text-2xl font-semibold text-white">
+                    {serviceCta.label}
+                  </h3>
+                  <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[var(--text-secondary)]">
+                    {serviceCta.blurb}
+                  </p>
+                </div>
+                <div className="shrink-0 sm:text-right">
+                  <div className="font-mono text-lg font-bold text-[#F5C76A]">
+                    {serviceCta.price}
+                  </div>
+                  <div className="mt-0.5 text-xs text-[var(--text-muted)]">
+                    {serviceCta.timeline} delivery
+                  </div>
+                  <RouterLink
+                    to={post.servicePath}
+                    className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[#F5C76A] px-4 py-2.5 text-xs font-semibold text-black transition-all hover:bg-[#e0b255]"
+                  >
+                    View Service & Pricing
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </RouterLink>
+                </div>
+              </div>
+            </div>
+          )}
 
           {/* Related Guides */}
           <div className="mt-12">

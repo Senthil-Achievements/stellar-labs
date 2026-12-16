@@ -3,9 +3,9 @@ import { SiteChrome, FaqSection } from "@/components/Portfolio";
 import { PageBreadcrumb, ProjectBriefForm, type PillarKey } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 
-const PAGE_TITLE = "Contact The Ruins AI — Start Your Website, App, Ads or Automation";
+const PAGE_TITLE = "Contact The Ruins AI — Websites, Apps, Ads & Automation";
 const PAGE_DESC =
-  "Contact The Ruins AI at hello@theruins.in or scope your project instantly to build custom AI websites, mobile apps, Meta/Google AI ads, or 24/7 workflow automations.";
+  "Tell The Ruins AI what you need built. Get a fixed-scope plan for a custom website, mobile app, AI ad system, or automation within 24 hours.";
 
 const VALID_PILLARS: PillarKey[] = ["websites", "apps", "ads", "automations"];
 
@@ -37,6 +37,7 @@ function ContactPage() {
     title: PAGE_TITLE,
     description: PAGE_DESC,
     path: "/contact",
+    type: "ContactPage",
   });
 
   return (

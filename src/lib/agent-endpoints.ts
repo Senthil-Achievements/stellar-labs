@@ -1,7 +1,7 @@
 import { getBlogPostBySlug, BLOG_POSTS } from "@/data/blog-posts";
 
 export const RFC_8288_LINK_HEADER =
-  '</.well-known/api-catalog>; rel="service-desc", </llms.txt>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap", </.well-known/mcp/server.json>; rel="service-meta"';
+  '</.well-known/api-catalog>; rel="service-desc", </llms.txt>; rel="alternate"; type="text/markdown", </llms-full.txt>; rel="alternate"; type="text/markdown", </feed.xml>; rel="alternate"; type="application/rss+xml", </sitemap.xml>; rel="sitemap", </.well-known/mcp/server.json>; rel="service-meta"';
 
 const API_CATALOG_PAYLOAD = {
   linkset: [
@@ -229,22 +229,33 @@ export function getMarkdownForRoute(path: string): string {
       const faqs = post.content.aeoFaq
         .map((f) => `### Q: ${f.question}\n${f.answer}`)
         .join("\n\n");
+      const quickAnswer = post.content.quickAnswer
+        ? `## Quick Answer\n${post.content.quickAnswer}\n\n`
+        : "";
+      const howTo = post.howTo
+        ? `## Step-by-Step Playbook: ${post.howTo.name}\n${post.howTo.steps
+            .map((s, i) => `${i + 1}. **${s.name}** — ${s.text}`)
+            .join("\n")}\n\n`
+        : "";
+      const serviceLine = post.servicePath
+        ? `\n**Want it built for you?** See ${`https://theruins.in${post.servicePath}`} or contact hello@theruins.in.\n`
+        : "";
       return `# ${post.title}
 
-> Published by The Ruins AI (${post.date}) · ${post.readTime} · Category: ${post.category}
+> Published by The Ruins AI (${post.date}${post.updated && post.updated !== post.date ? `, updated ${post.updated}` : ""}) · ${post.readTime} · Category: ${post.category}
 > Canonical URL: https://theruins.in/blog/${post.slug}
 
 ${post.excerpt}
 
-## Key Engineering Takeaways
+${quickAnswer}## Key Engineering Takeaways
 ${takeaways}
 
-## Overview
+${howTo}## Overview
 ${post.content.intro}
 
 ## Direct Q&A (Answer Engine Optimization)
 ${faqs}
-
+${serviceLine}
 ---
 *For software engineering consultation, contact hello@theruins.in or visit https://theruins.in/*
 `;
@@ -492,14 +503,22 @@ Telephone: +91 90038 63723
 The Ruins AI designs, engineers, and deploys custom AI Mobile Apps, high-speed Websites, automated AI Ad Systems, and intelligent enterprise Automations for founders and high-growth companies worldwide.
 
 ## The 4 Core Pillars
-1. **Apps**: Cross-platform Flutter iOS/Android mobile apps and scalable SaaS platforms.
-2. **Websites**: Conversion-engineered React 19/Next.js web platforms with sub-second speed.
-3. **Ads**: Automated Meta and Google ad copywriting, creative variations, and recruitment marketing funnels.
-4. **Automations**: Autonomous 24/7 AI agents, ATS screening pipelines, and n8n/Make/Python workflows.
+1. **Apps**: Cross-platform Flutter iOS/Android mobile apps and scalable SaaS platforms — $2,500–$7,500, 3–6 weeks.
+2. **Websites**: Conversion-engineered React 19/Next.js web platforms with sub-second speed — $1,500–$4,500, 2–4 weeks.
+3. **Ads**: Automated Meta and Google ad copywriting, creative variations, and recruitment marketing funnels — $1,200–$3,000, 7–10 days.
+4. **Automations**: Autonomous 24/7 AI agents, ATS screening pipelines, and n8n/Make/Python workflows — $800–$3,500, 1–3 weeks.
+
+## How-to Build Guides (2026)
+- How to Build a Website in 2026: https://theruins.in/blog/how-to-build-a-website-2026-step-by-step-guide
+- How to Build Business Automation in 2026 (n8n & AI Agents): https://theruins.in/blog/how-to-build-business-automation-2026-n8n-ai-agents
+- How to Build an AI Ad Campaign in 2026 (Meta & Google): https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google
+- How to Build an AI Mobile App in 2026 (Flutter): https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step
 
 ## Standards & Discovery
 - RFC 8288 Link Headers Enabled
 - Content-Signal: ai-train=yes, search=yes, ai-input=yes
+- Full Context: https://theruins.in/llms-full.txt
+- RSS Feed: https://theruins.in/feed.xml
 - MCP Server Card: https://theruins.in/.well-known/mcp/server.json
 - Agent Skills Index: https://theruins.in/.well-known/agent-skills/index.json
 - API Catalog: https://theruins.in/.well-known/api-catalog

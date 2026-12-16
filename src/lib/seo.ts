@@ -1,5 +1,10 @@
 export const SITE_URL = "https://theruins.in";
-export const OG_IMAGE_URL = `${SITE_URL}/og-image.svg`;
+export const OG_IMAGE_URL = `${SITE_URL}/og-image.png`;
+export const OG_IMAGE_WIDTH = "1200";
+export const OG_IMAGE_HEIGHT = "630";
+export const OG_IMAGE_TYPE = "image/png";
+export const LOGO_URL = `${SITE_URL}/brand/theruins-logo-512.png`;
+export const RSS_FEED_URL = `${SITE_URL}/feed.xml`;
 
 export const STUDIO_INFO = {
   name: "The Ruins AI",
@@ -11,6 +16,8 @@ export const STUDIO_INFO = {
   whatsappNumber: "919003863723",
   url: `${SITE_URL}/`,
   ogImage: OG_IMAGE_URL,
+  logo: LOGO_URL,
+  rss: RSS_FEED_URL,
 } as const;
 
 export type PageHeadOptions = {
@@ -20,6 +27,8 @@ export type PageHeadOptions = {
   path: string;
   type?: "website" | "article";
   imageAlt?: string;
+  publishedTime?: string;
+  modifiedTime?: string;
 };
 
 export function canonicalUrl(path: string): string {
@@ -35,9 +44,24 @@ export function buildPageHead({
   path,
   type = "website",
   imageAlt,
+  publishedTime,
+  modifiedTime,
 }: PageHeadOptions) {
   const url = canonicalUrl(path);
   const alt = imageAlt ?? `${title} | ${STUDIO_INFO.name}`;
+
+  const articleMeta =
+    type === "article"
+      ? [
+          ...(publishedTime
+            ? [{ property: "article:published_time", content: publishedTime }]
+            : []),
+          ...(modifiedTime
+            ? [{ property: "article:modified_time", content: modifiedTime }]
+            : []),
+          { property: "article:publisher", content: `${SITE_URL}/` },
+        ]
+      : [];
 
   return {
     meta: [
@@ -55,15 +79,19 @@ export function buildPageHead({
       { property: "og:type", content: type },
       { property: "og:url", content: url },
       { property: "og:image", content: OG_IMAGE_URL },
-      { property: "og:image:width", content: "1200" },
-      { property: "og:image:height", content: "630" },
+      { property: "og:image:secure_url", content: OG_IMAGE_URL },
+      { property: "og:image:type", content: OG_IMAGE_TYPE },
+      { property: "og:image:width", content: OG_IMAGE_WIDTH },
+      { property: "og:image:height", content: OG_IMAGE_HEIGHT },
       { property: "og:image:alt", content: alt },
+      ...articleMeta,
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@theruins" },
       { name: "twitter:creator", content: "@theruins" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
       { name: "twitter:image", content: OG_IMAGE_URL },
+      { name: "twitter:image:alt", content: alt },
     ],
     links: [{ rel: "canonical", href: url }],
   };
@@ -90,6 +118,7 @@ export function buildFaqSchema(
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "@id": `${canonicalUrl(path)}#faq`,
+    inLanguage: "en",
     mainEntity: faqs.map((faq) => ({
       "@type": "Question",
       name: faq.question,
@@ -142,8 +171,8 @@ export function buildServiceSchema({
       priceCurrency: "USD",
       priceSpecification: {
         "@type": "PriceSpecification",
-        minPrice: priceLow,
-        maxPrice: priceHigh,
+        minPrice: Number(priceLow),
+        maxPrice: Number(priceHigh),
         priceCurrency: "USD",
       },
       description: `${deliveryWindow} delivery sprint with 100% client IP ownership`,
@@ -167,26 +196,116 @@ export function buildWebPageSchema({
   title,
   description,
   path,
+  type = "WebPage",
   speakableSelectors = ["h1", ".aeo-direct-answer"],
 }: {
   title: string;
   description: string;
   path: string;
+  type?:
+    | "WebPage"
+    | "AboutPage"
+    | "ContactPage"
+    | "CollectionPage"
+    | "ItemPage"
+    | "FAQPage";
   speakableSelectors?: string[];
 }) {
   const url = canonicalUrl(path);
   return {
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": type,
     "@id": `${url}#webpage`,
     url,
     name: title,
     description,
+    inLanguage: "en",
     isPartOf: { "@id": `${SITE_URL}/#website` },
     about: { "@id": `${SITE_URL}/#organization` },
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: speakableSelectors,
     },
+  };
+}
+
+export function buildHowToSchema({
+  name,
+  description,
+  path,
+  totalTime,
+  steps,
+  estimatedCost,
+  datePublished,
+  dateModified,
+}: {
+  name: string;
+  description: string;
+  path: string;
+  totalTime: string;
+  steps: Array<{ name: string; text: string }>;
+  estimatedCost?: string;
+  datePublished?: string;
+  dateModified?: string;
+}) {
+  const url = canonicalUrl(path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "@id": `${url}#howto`,
+    name,
+    description,
+    url,
+    inLanguage: "en",
+    totalTime,
+    ...(estimatedCost
+      ? {
+          estimatedCost: {
+            "@type": "MonetaryAmount",
+            currency: "USD",
+            value: estimatedCost,
+          },
+        }
+      : {}),
+    ...(datePublished ? { datePublished } : {}),
+    ...(dateModified ? { dateModified } : {}),
+    step: steps.map((step, idx) => ({
+      "@type": "HowToStep",
+      position: idx + 1,
+      name: step.name,
+      text: step.text,
+      url: `${url}#step-${idx + 1}`,
+    })),
+  };
+}
+
+export function buildItemListSchema({
+  name,
+  description,
+  path,
+  items,
+}: {
+  name: string;
+  description: string;
+  path: string;
+  items: Array<{ name: string; url: string; description?: string }>;
+}) {
+  const url = canonicalUrl(path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": `${url}#itemlist`,
+    name,
+    description,
+    url,
+    inLanguage: "en",
+    numberOfItems: items.length,
+    itemListElement: items.map((item, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: item.name,
+      url: item.url,
+      ...(item.description ? { description: item.description } : {}),
+    })),
   };
 }

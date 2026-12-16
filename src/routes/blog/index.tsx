@@ -1,13 +1,13 @@
 import { createFileRoute, Link as RouterLink, useNavigate } from "@tanstack/react-router";
 import { SiteChrome, SectionLabel, FadeUp, MagneticButton } from "@/components/Portfolio";
 import { PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead } from "@/lib/seo";
+import { buildBreadcrumbSchema, buildFaqSchema, buildItemListSchema, buildPageHead } from "@/lib/seo";
 import { BLOG_POSTS } from "@/data/blog-posts";
 import { ArrowUpRight, BookOpen, Clock, Calendar, Search, Sparkles } from "lucide-react";
 
-const BLOG_HUB_TITLE = "The Ruins AI Insights — Guides on AI Websites, Apps, Ads & Automations";
+const BLOG_HUB_TITLE = "The Ruins AI Blog — Build Websites, Apps, Ads & Automations";
 const BLOG_HUB_DESC =
-  "Authoritative engineering guides and real-world analysis by The Ruins AI (theruins.in) on custom AI mobile apps, high-converting websites, automated AI ads, and enterprise workflow automations.";
+  "Step-by-step guides from The Ruins AI on how to build websites, apps, AI ads, and business automations — with pricing, tools, and architecture.";
 
 const BLOG_CATEGORIES = [
   "All",
@@ -51,6 +51,21 @@ const BLOG_HUB_FAQS = [
     answer:
       "Never use unauthorized browser scrapers. The Ruins AI configures official Meta Cloud API pipelines with n8n and CRM integrations, enabling 24/7 customer support, bookings, and alerts with 100% compliance.",
   },
+  {
+    question: "How do I build a website, automation, or ad campaign in 2026?",
+    answer:
+      "Start with our step-by-step guides: How to Build a Website in 2026, How to Build Business Automation with n8n and AI agents, How to Build an AI Ad Campaign on Meta and Google, and How to Build an AI Mobile App. Each guide includes costs, tools, and a launch checklist.",
+  },
+  {
+    question: "How much does business automation cost in 2026?",
+    answer:
+      "DIY no-code tools cost $20–$100 per month. Freelancers charge $500–$2,000 per workflow. The Ruins AI builds production automation sprints — n8n workflows, AI agents, WhatsApp Cloud API, and ATS screening — from $800 to $3,500 in 1–3 weeks.",
+  },
+  {
+    question: "How much do AI ads cost to set up and run in 2026?",
+    answer:
+      "Plan on $500–$2,000 per month in ad spend for a focused campaign. Setup is DIY, freelancer ($500–$1,500), or a complete AI ad system from The Ruins AI for $1,200–$3,000 one-time, delivered in 7–10 days with 50+ copy and creative angles.",
+  },
 ];
 
 export const Route = createFileRoute("/blog/")({
@@ -66,7 +81,7 @@ export const Route = createFileRoute("/blog/")({
       title: BLOG_HUB_TITLE,
       description: BLOG_HUB_DESC,
       keywords:
-        "The Ruins AI blog, AI apps development guides, custom AI websites, AI ads automation, enterprise automations, Flutter engineering, Meta recruitment ads, ATS screening AI, theruins.in insights",
+        "The Ruins AI blog, how to build a website, how to build business automation, how to build ads, how to build an app, AI apps development guides, custom AI websites, AI ads automation, enterprise automations, Flutter engineering, Meta recruitment ads, ATS screening AI, theruins.in insights",
       path: "/blog",
     }),
   component: BlogHubPage,
@@ -100,17 +115,37 @@ function BlogHubPage() {
       post.excerpt.toLowerCase().includes(lowerQ) ||
       post.keywords.some((k) => k.toLowerCase().includes(lowerQ));
     return matchesCategory && matchesQuery;
-  });
+  }).sort((a, b) => b.date.localeCompare(a.date));
 
   const collectionSchema = {
     "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "@id": "https://theruins.in/blog#collection",
+    "@type": "Blog",
+    "@id": "https://theruins.in/blog#blog",
     name: BLOG_HUB_TITLE,
     description: BLOG_HUB_DESC,
     url: "https://theruins.in/blog",
+    inLanguage: "en",
     publisher: { "@id": "https://theruins.in/#organization" },
+    blogPost: BLOG_POSTS.map((p) => ({
+      "@type": "BlogPosting",
+      headline: p.metaTitle ?? p.title,
+      url: `https://theruins.in/blog/${p.slug}`,
+      datePublished: p.date,
+      dateModified: p.updated ?? p.date,
+      articleSection: p.category,
+      description: p.metaDescription ?? p.excerpt,
+    })),
   };
+  const itemListSchema = buildItemListSchema({
+    name: "The Ruins AI — Engineering Guides & How-to Articles",
+    description: BLOG_HUB_DESC,
+    path: "/blog",
+    items: BLOG_POSTS.map((p) => ({
+      name: p.title,
+      url: `https://theruins.in/blog/${p.slug}`,
+      description: p.metaDescription ?? p.excerpt,
+    })),
+  });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "Insights & Blog", path: "/blog" },
@@ -120,6 +155,7 @@ function BlogHubPage() {
   return (
     <SiteChrome>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <div className="relative pt-32 pb-24">

@@ -12,8 +12,11 @@ import {
   Smartphone,
   Sparkles,
   Workflow,
+  ArrowUpRight,
+  BookOpen,
 } from "lucide-react";
 import { STUDIO_INFO } from "@/lib/seo";
+import { BLOG_POSTS } from "@/data/blog-posts";
 
 export type PillarKey = "websites" | "apps" | "ads" | "automations";
 
@@ -140,6 +143,74 @@ export function DirectAnswersBlock({
             </p>
           </div>
         ))}
+      </div>
+    </section>
+  );
+}
+
+export const HOW_TO_GUIDE_SLUGS = [
+  "how-to-build-a-website-2026-step-by-step-guide",
+  "how-to-build-business-automation-2026-n8n-ai-agents",
+  "how-to-build-ai-ad-campaign-2026-meta-google",
+  "how-to-build-an-ai-mobile-app-2026-step-by-step",
+] as const;
+
+export function GuidesSection() {
+  const guides = HOW_TO_GUIDE_SLUGS.map((slug) =>
+    BLOG_POSTS.find((post) => post.slug === slug),
+  ).filter((post): post is NonNullable<typeof post> => Boolean(post));
+
+  return (
+    <section id="guides" className="relative py-12 sm:py-16 md:py-24">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6">
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+          <div className="max-w-2xl">
+            <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
+              <BookOpen className="h-3.5 w-3.5" />
+              <span>How-to Guides · 2026</span>
+            </div>
+            <h2 className="mt-4 font-display text-2xl sm:text-4xl md:text-5xl font-semibold leading-[1.08] tracking-tight">
+              Learn <span className="text-gradient-accent">how to build</span> it yourself — or hire us to ship it.
+            </h2>
+            <p className="mt-4 text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
+              Free, step-by-step playbooks for building a website, automating your business, running AI ads, and launching an AI app in 2026 — with real pricing, tools, and launch checklists.
+            </p>
+          </div>
+          <RouterLink
+            to="/blog"
+            className="inline-flex shrink-0 items-center gap-1.5 text-xs font-semibold text-[#F5C76A] hover:underline"
+          >
+            <span>All guides & insights</span>
+            <ArrowUpRight className="h-3.5 w-3.5" />
+          </RouterLink>
+        </div>
+
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {guides.map((guide) => (
+            <RouterLink
+              key={guide.slug}
+              to="/blog/$slug"
+              params={{ slug: guide.slug }}
+              className="group flex flex-col justify-between rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.7)] p-5 transition-all duration-300 hover:border-[#F5C76A]/50 hover:bg-[rgba(20,24,32,0.9)]"
+            >
+              <div>
+                <span className="text-[10px] font-mono uppercase tracking-wider text-[#F5C76A]">
+                  {guide.category}
+                </span>
+                <h3 className="mt-2 font-display text-base sm:text-lg font-semibold leading-snug text-white transition-colors group-hover:text-[#F5C76A]">
+                  {guide.metaTitle ?? guide.title}
+                </h3>
+                <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)] line-clamp-3">
+                  {guide.excerpt}
+                </p>
+              </div>
+              <div className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#F5C76A]">
+                <span>Read the guide</span>
+                <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+              </div>
+            </RouterLink>
+          ))}
+        </div>
       </div>
     </section>
   );

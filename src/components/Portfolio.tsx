@@ -70,7 +70,7 @@ import SmoothScroll from "./SmoothScroll";
 import IntroSheet from "./Intro/IntroSheet";
 import ThemeToggle from "./ThemeToggle";
 import CoverflowCarousel from "./CoverflowCarousel";
-import { ProjectBriefForm } from "./GrowthBlocks";
+import { GuidesSection, ProjectBriefForm } from "./GrowthBlocks";
 import { useIsMobile } from "@/hooks/use-mobile";
 
 /* ============================================================
@@ -401,7 +401,7 @@ export const FAQ = [
   },
   {
     q: "Can you actually hire an autonomous AI agent to do work for your business?",
-    a: "Yes. The Ruins AI builds autonomous 24/7 AI agents that qualify incoming leads, book appointments into your calendar, resolve 80%+ of customer support inquiries, and parse candidate resumes. Deployments range from $500 to $3,500 setup with low token costs, replacing tedious manual tasks with 99.9% uptime.",
+    a: "Yes. The Ruins AI builds autonomous 24/7 AI agents that qualify incoming leads, book appointments into your calendar, resolve 80%+ of customer support inquiries, and parse candidate resumes. Deployments range from $800 to $3,500 setup with low token costs, replacing tedious manual tasks with 99.9% uptime.",
   },
   {
     q: "How can we automate WhatsApp customer support and booking without getting banned?",
@@ -2091,10 +2091,15 @@ export function Footer() {
           </div>
         </FadeUp>
 
-        <div className="footer-grid mt-8 grid grid-cols-2 gap-6 sm:gap-8 sm:grid-cols-4">
+        <div className="footer-grid mt-8 grid grid-cols-2 gap-6 sm:gap-8 sm:grid-cols-3 lg:grid-cols-5">
           <div>
             <div className="footer-section-label">Company</div>
             <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
+              <li>
+                <RouterLink to="/about" className="footer-link">
+                  About
+                </RouterLink>
+              </li>
               <li>
                 <RouterLink to="/services" className="footer-link">
                   Services
@@ -2113,6 +2118,11 @@ export function Footer() {
               <li>
                 <RouterLink to="/blog" className="footer-link">
                   Insights / Blog
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/contact" className="footer-link">
+                  Contact
                 </RouterLink>
               </li>
             </ul>
@@ -2168,6 +2178,52 @@ export function Footer() {
               <li>
                 <RouterLink to="/locations" className="footer-link text-[#F5C76A]">
                   All Service Areas →
+                </RouterLink>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <div className="footer-section-label">How-to Guides</div>
+            <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
+              <li>
+                <RouterLink
+                  to="/blog/$slug"
+                  params={{ slug: "how-to-build-a-website-2026-step-by-step-guide" }}
+                  className="footer-link"
+                >
+                  How to Build a Website
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink
+                  to="/blog/$slug"
+                  params={{ slug: "how-to-build-business-automation-2026-n8n-ai-agents" }}
+                  className="footer-link"
+                >
+                  How to Build Automation
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink
+                  to="/blog/$slug"
+                  params={{ slug: "how-to-build-ai-ad-campaign-2026-meta-google" }}
+                  className="footer-link"
+                >
+                  How to Build AI Ads
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink
+                  to="/blog/$slug"
+                  params={{ slug: "how-to-build-an-ai-mobile-app-2026-step-by-step" }}
+                  className="footer-link"
+                >
+                  How to Build an AI App
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/blog" className="footer-link text-[#F5C76A]">
+                  All Guides →
                 </RouterLink>
               </li>
             </ul>
@@ -2313,6 +2369,7 @@ export function HomeStack() {
     { key: "factsheet", node: <EntityFactsheet /> },
     { key: "wefixthat", node: <WeFixThat /> },
     { key: "services", node: <Services /> },
+    { key: "guides", node: <GuidesSection /> },
     { key: "work", node: <Work /> },
     { key: "process", node: <Process /> },
     { key: "whyus", node: <WhyUs /> },
