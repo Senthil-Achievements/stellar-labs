@@ -267,6 +267,59 @@ export function InternationalLocationPage({
             </div>
           </section>
 
+          <section aria-label="Verified client case studies" className="mt-16 sm:mt-20">
+            <FadeUp>
+              <SectionLabel>Verified Client Work</SectionLabel>
+              <h2 className="mt-3 font-display text-2xl sm:text-4xl font-semibold text-white">
+                Live projects with public URLs you can check
+              </h2>
+              <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[var(--text-secondary)]">
+                Before you hire a remote team, verify the work. These case studies document live
+                products built by THERUINS for US-based clients, with only publicly verifiable
+                details.
+              </p>
+            </FadeUp>
+            <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <RouterLink
+                to="/case-studies/sweet-golden-giving"
+                className="glass-card group flex h-full flex-col rounded-2xl border border-[var(--border-subtle)] p-6 transition-colors hover:border-[#F5C76A]/50"
+              >
+                <span className="text-[10px] font-mono uppercase tracking-wider text-[#F5C76A]">
+                  Nonprofit · United States
+                </span>
+                <span className="mt-2 font-display text-xl font-semibold text-white group-hover:text-[#F5C76A] transition-colors">
+                  Sweet Golden Giving
+                </span>
+                <span className="mt-2 flex-1 text-sm leading-relaxed text-[var(--text-secondary)]">
+                  Live donation website for a Wake County, North Carolina nonprofit, with tiered
+                  giving options, Givebutter checkout and volunteer role listings.
+                </span>
+                <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#F5C76A]">
+                  Read the case study <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </span>
+              </RouterLink>
+              <RouterLink
+                to="/case-studies/citizenshift"
+                className="glass-card group flex h-full flex-col rounded-2xl border border-[var(--border-subtle)] p-6 transition-colors hover:border-[#F5C76A]/50"
+              >
+                <span className="text-[10px] font-mono uppercase tracking-wider text-[#F5C76A]">
+                  Civic Tech · United States
+                </span>
+                <span className="mt-2 font-display text-xl font-semibold text-white group-hover:text-[#F5C76A] transition-colors">
+                  CitizenShift
+                </span>
+                <span className="mt-2 flex-1 text-sm leading-relaxed text-[var(--text-secondary)]">
+                  Live civic platform that turns US federal and state legislation into
+                  plain-language summaries with topic filters, legislator lookup and one-tap
+                  advocacy.
+                </span>
+                <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#F5C76A]">
+                  Read the case study <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </span>
+              </RouterLink>
+            </div>
+          </section>
+
           <DirectAnswersBlock
             eyebrow={`${config.breadcrumbLabel} Client FAQ · AEO`}
             title={`Working with THERUINS in ${config.breadcrumbLabel} — Direct Answers`}

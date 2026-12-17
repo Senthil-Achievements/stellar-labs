@@ -91,6 +91,30 @@ export const SERVICE_CATALOG = [
       "Business process automation, official WhatsApp Cloud API workflows, n8n pipelines, CRM synchronization, and lead management for international teams.",
   },
   {
+    name: "Nonprofit Website Development",
+    url: `${SITE_URL}/nonprofit-website-development`,
+    description:
+      "Donation-focused websites for nonprofits with mission storytelling, tiered giving options, Givebutter or payment checkout, volunteer forms and mobile-first performance.",
+  },
+  {
+    name: "WhatsApp Automation for UAE Real Estate",
+    url: `${SITE_URL}/whatsapp-automation-for-real-estate-uae`,
+    description:
+      "Official WhatsApp Cloud API automation for Dubai and UAE real estate teams: lead qualification, viewing bookings, reminders, agent routing and CRM sync.",
+  },
+  {
+    name: "Next.js Website Rebuilds & Migrations",
+    url: `${SITE_URL}/nextjs-website-rebuild-agency`,
+    description:
+      "Next.js rebuilds and migrations from slow WordPress, Wix or legacy websites, including content migration, 301 redirects, performance and technical SEO.",
+  },
+  {
+    name: "n8n Workflow Automation",
+    url: `${SITE_URL}/n8n-workflow-automation-agency`,
+    description:
+      "Self-hosted n8n workflow automation for lead routing, CRM sync, WhatsApp alerts, back-office tasks, monitoring and documentation.",
+  },
+  {
     name: "Custom Websites & High-Speed Web Design",
     url: `${SITE_URL}/website-development-coimbatore`,
     description:

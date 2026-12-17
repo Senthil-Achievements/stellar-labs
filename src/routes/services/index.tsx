@@ -60,6 +60,12 @@ const DEDICATED_SERVICES = [
 ];
 
 const LOCAL_AND_SPECIALIST_PAGES = [
+  { label: "Nonprofit Website Development", to: "/nonprofit-website-development" },
+  { label: "WhatsApp Automation for UAE Real Estate", to: "/whatsapp-automation-for-real-estate-uae" },
+  { label: "Next.js Website Rebuilds & Migrations", to: "/nextjs-website-rebuild-agency" },
+  { label: "n8n Workflow Automation", to: "/n8n-workflow-automation-agency" },
+  { label: "Case Study: Sweet Golden Giving", to: "/case-studies/sweet-golden-giving" },
+  { label: "Case Study: CitizenShift", to: "/case-studies/citizenshift" },
   { label: "Website Development in Coimbatore", to: "/website-development-coimbatore" },
   { label: "App Development in Coimbatore", to: "/app-development-coimbatore" },
   { label: "WhatsApp Business Automation", to: "/whatsapp-business-automation" },

@@ -121,6 +121,18 @@ const CONFIG: PillarConfig = {
       description:
         "A practical guide to choosing processes, tools and architecture for business automation.",
     },
+    {
+      label: "n8n Workflow Automation",
+      to: "/n8n-workflow-automation-agency",
+      description:
+        "Self-hosted n8n workflows for lead routing, CRM sync, alerts and back-office operations.",
+    },
+    {
+      label: "WhatsApp Automation for UAE Real Estate",
+      to: "/whatsapp-automation-for-real-estate-uae",
+      description:
+        "Lead qualification, viewing bookings and CRM sync on the official WhatsApp Cloud API for Dubai and UAE real estate teams.",
+    },
   ],
   defaultPillar: "automations",
   serviceName: "Business Process & WhatsApp Automation",

@@ -121,6 +121,18 @@ const CONFIG: PillarConfig = {
       description:
         "A practical step-by-step guide to planning, building and launching a business website.",
     },
+    {
+      label: "Nonprofit Website Development",
+      to: "/nonprofit-website-development",
+      description:
+        "Donation-focused websites for nonprofits in the US, UK, Canada, Australia, Singapore and beyond.",
+    },
+    {
+      label: "Next.js Website Rebuilds & Migrations",
+      to: "/nextjs-website-rebuild-agency",
+      description:
+        "Rebuild slow WordPress or Wix sites as fast, conversion-focused Next.js websites with a careful SEO migration.",
+    },
   ],
   defaultPillar: "websites",
   serviceName: "Custom Website Development",
