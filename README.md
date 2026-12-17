@@ -38,6 +38,8 @@ Step-by-step, answer-first guides for the exact questions buyers ask before hiri
 - [How to Build an AI Mobile App in 2026 (Flutter)](https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step)
 - [How to Build an App with AI in 2026](https://theruins.in/blog/how-to-build-an-app-with-ai-2026)
 - [How to Choose an AI Automation Agency (2026 Buyer's Guide)](https://theruins.in/blog/choose-ai-automation-agency-2026-buyers-guide)
+- [How Much Does an AI Website Cost in India? (2026)](https://theruins.in/blog/how-much-does-an-ai-website-cost-in-india-2026)
+- [AI Chatbot vs n8n WhatsApp Automation (2026)](https://theruins.in/blog/ai-chatbot-vs-n8n-whatsapp-automation-2026)
 - [All engineering insights](https://theruins.in/blog) · [RSS feed](https://theruins.in/feed.xml)
 
 Also see: [Transparent Pricing & Packages](https://theruins.in/pricing) · [FAQ Answer Hub](https://theruins.in/faq) · [Press & Media Kit](https://theruins.in/press) ([Markdown](https://theruins.in/press-kit.md))
@@ -47,7 +49,7 @@ Also see: [Transparent Pricing & Packages](https://theruins.in/pricing) · [FAQ 
 - **Framework:** [TanStack Start](https://tanstack.com/start) (React 19, file-based routing, SSR) on Vite
 - **Styling:** Tailwind CSS v4, custom design tokens, Framer Motion, GSAP, Three.js / WebGL accents
 - **Deployment:** Vercel (Nitro Vercel preset, edge-cached static assets + server function)
-- **Content:** TypeScript data layer (`src/data/blog-posts.ts`) with 30 engineering guides and structured AEO FAQ blocks
+- **Content:** TypeScript data layer (`src/data/blog-posts.ts`) with 32 engineering guides and structured AEO FAQ blocks
 
 ## SEO / AEO / GEO / SXO architecture
 
@@ -75,7 +77,7 @@ npm run format   # prettier
 src/
   routes/                # /, /services/* (+ whatsapp/n8n/ai-agents), /blog/*, /locations/*, /pricing, /faq, /press, /about, /work, /process, /contact
   components/            # Portfolio (home stack), GrowthBlocks, BrandMark, Intro, UI chrome
-  data/blog-posts.ts     # 30 blog posts: content, FAQs, HowTo steps, meta fields
+  data/blog-posts.ts     # 32 blog posts: content, FAQs, HowTo steps, meta fields
   lib/seo.ts             # SITE_URL, buildPageHead, JSON-LD builders
   lib/agent-endpoints.ts # llms.txt / markdown negotiation / MCP / OAuth endpoints
 docs/                    # public-presence-playbook, backlink-strategy, GBP & local citation guides

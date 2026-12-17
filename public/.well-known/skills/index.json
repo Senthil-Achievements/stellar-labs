@@ -46,6 +46,39 @@
       "description": "Schedule a direct consultation with The Ruins AI engineering team for project estimation and execution roadmaps.",
       "category": "scheduling",
       "endpoint": "https://theruins.in/contact"
+    },
+    {
+      "id": "consult-whatsapp-automation",
+      "name": "Consult WhatsApp Business Automation",
+      "description": "Plan official Meta Cloud API WhatsApp automation: AI replies, appointment booking, order updates, lead qualification, and CRM sync with zero ban risk.",
+      "category": "automation",
+      "endpoint": "https://theruins.in/services/whatsapp-automation",
+      "input": {
+        "use_case": "support | booking | notifications | lead qualification",
+        "volume": "estimated monthly conversations"
+      }
+    },
+    {
+      "id": "consult-n8n-automation",
+      "name": "Consult n8n Workflow Development",
+      "description": "Design self-hosted n8n workflows with AI agent nodes, CRM and API integrations, monitoring, error handling, and full workflow ownership.",
+      "category": "automation",
+      "endpoint": "https://theruins.in/services/n8n-automation",
+      "input": {
+        "workflow": "string",
+        "systems": "array of apps or APIs"
+      }
+    },
+    {
+      "id": "hire-ai-agents",
+      "name": "Hire Custom AI Agents",
+      "description": "Deploy RAG-grounded AI agents for customer support, sales qualification, ATS screening, and back-office operations with guardrails and human escalation.",
+      "category": "automation",
+      "endpoint": "https://theruins.in/services/ai-agents",
+      "input": {
+        "role": "support | sales | ops | recruiting",
+        "channels": "array of strings"
+      }
     }
   ]
 }

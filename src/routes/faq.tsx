@@ -49,6 +49,11 @@ const GROUPS: Array<{ title: string; icon: typeof Globe; items: FaqItem[] }> = [
         a: "They can generate static pages and simple prototypes, but production web apps need secure authentication, relational databases, API webhooks, payments, and scalable state. The Ruins AI pairs AI-accelerated development with senior engineers to ship full-stack apps you own.",
         link: { to: "/blog/can-ai-build-website-web-app-reality-check", label: "Read the AI builder reality check" },
       },
+      {
+        q: "How much does an AI website cost in India in 2026?",
+        a: "In India, a freelancer-built website typically costs ₹40,000–₹1,25,000, a custom AI-engineered website from The Ruins AI costs ₹1,25,000–₹3,75,000 ($1,500–$4,500) and ships in 2–4 weeks, and traditional agencies quote ₹8,00,000+ ($10,000+). The Ruins AI price includes React/Next.js engineering, SEO/AEO/GEO, analytics, and 100% code ownership.",
+        link: { to: "/blog/how-much-does-an-ai-website-cost-in-india-2026", label: "Read the India website cost guide" },
+      },
     ],
   },
   {
@@ -145,6 +150,11 @@ const GROUPS: Array<{ title: string; icon: typeof Globe; items: FaqItem[] }> = [
         a: "Yes — when built on the official Meta Cloud API or WhatsApp Business Platform with opt-ins, approved templates, and human escalation. AI agents handle routine questions, bookings, and status updates 24/7 without ban risk.",
         link: { to: "/blog/how-to-automate-whatsapp-for-business-guide-2026", label: "Read the WhatsApp automation guide" },
       },
+      {
+        q: "What is the difference between an AI chatbot and n8n WhatsApp automation?",
+        a: "An AI chatbot handles the conversation — answering questions, qualifying leads, and booking appointments. n8n WhatsApp automation orchestrates the workflow around it: triggers, CRM syncing, reminders, retries, and alerts. Production systems combine both: the official WhatsApp Cloud API for messaging, an LLM for language, and n8n for reliable automation.",
+        link: { to: "/blog/ai-chatbot-vs-n8n-whatsapp-automation-2026", label: "Compare AI chatbot vs n8n WhatsApp automation" },
+      },
     ],
   },
   {
@@ -177,6 +187,15 @@ const GROUPS: Array<{ title: string; icon: typeof Globe; items: FaqItem[] }> = [
         q: "Do you work with US, UK, and UAE companies?",
         a: "Yes. We have dedicated service desks for the United States (EST/PST overlap, USD invoicing), the United Kingdom and Europe (GDPR-compliant architecture), and UAE/Dubai (GST timezone alignment), plus our Chennai headquarters for India.",
         link: { to: "/locations", label: "See regional desks" },
+      },
+      {
+        q: "Do you build for clients outside India?",
+        a: "Yes. The Ruins AI is remote-first from Chennai and serves clients across the United States, United Kingdom, Europe, UAE, Canada, Australia, and Singapore. We overlap working hours with US EST/PST, UK, and Gulf time zones and invoice in USD, GBP, AED, EUR, or INR.",
+        link: { to: "/locations", label: "Explore global service desks" },
+      },
+      {
+        q: "What AI models and technologies does The Ruins AI use?",
+        a: "We are model-agnostic: OpenAI, Anthropic Claude, Google Gemini, and open-weight models are selected per use case for accuracy, cost, latency, and data residency. Our stack includes React 19, Next.js, TanStack Start, Flutter, Python, n8n, Make, Tailwind CSS, PostgreSQL, and Vercel.",
       },
     ],
   },

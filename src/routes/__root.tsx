@@ -256,6 +256,7 @@ function RootShell({ children }: { children: ReactNode }) {
         ],
         "description":
           "The Ruins AI (THERUINS) is the official AI software engineering studio and digital product group that builds custom AI mobile apps, high-performance websites, automated AI ad systems, and intelligent business automations.",
+        "slogan": "Apps, Websites, Ads & Automations — engineered end-to-end.",
         "disambiguatingDescription":
           "The Ruins AI (theruins.in) is the official AI software engineering studio and digital production house specializing in custom AI mobile apps, websites, marketing/recruitment AI ads, and workflow automations. It is NOT an image generator of archaeological or fantasy ruins.",
         "knowsAbout": [
@@ -268,7 +269,15 @@ function RootShell({ children }: { children: ReactNode }) {
           "Autonomous 24/7 AI Agents",
           "ATS Resume Screening Software",
           "Software Engineering",
-          "Next.js & React Full-Stack Architecture"
+          "Next.js & React Full-Stack Architecture",
+          "n8n Workflow Automation",
+          "WhatsApp Business API & Meta Cloud API Automation",
+          "Custom AI Agent Development",
+          "Generative Engine Optimization (GEO)",
+          "Answer Engine Optimization (AEO)",
+          "AI Search Optimization (AIO)",
+          "Search Engine Optimization (SEO)",
+          "Search Experience Optimization (SXO)"
         ],
       },
       {
@@ -350,7 +359,7 @@ function RootShell({ children }: { children: ReactNode }) {
         ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "The Ruins AI 4 Core Pillars (Apps, Websites, Ads, Automations)",
+          "name": "The Ruins AI Services (Apps, Websites, Ads, Automations & AI Agents)",
           "itemListElement": [
             {
               "@type": "Offer",
@@ -394,6 +403,57 @@ function RootShell({ children }: { children: ReactNode }) {
                 "url": "https://theruins.in/services/ai-automations",
                 "description":
                   "Autonomous 24/7 AI agents and robust n8n/Make/Python pipelines that automate candidate screening, customer triage, WhatsApp Cloud API, and multi-system CRM operations.",
+              },
+            },
+            {
+              "@type": "Offer",
+              "url": "https://theruins.in/services/whatsapp-automation",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "USD",
+                "minPrice": 800,
+                "maxPrice": 3500
+              },
+              "itemOffered": {
+                "@type": "Service",
+                "name": "WhatsApp Business Automation (Official Meta Cloud API)",
+                "url": "https://theruins.in/services/whatsapp-automation",
+                "description":
+                  "Official Meta Cloud API WhatsApp automation for AI replies, appointment booking, order updates, lead qualification, and CRM sync — zero ban risk, delivered in 1–3 weeks.",
+              },
+            },
+            {
+              "@type": "Offer",
+              "url": "https://theruins.in/services/n8n-automation",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "USD",
+                "minPrice": 800,
+                "maxPrice": 3500
+              },
+              "itemOffered": {
+                "@type": "Service",
+                "name": "n8n Automation Services",
+                "url": "https://theruins.in/services/n8n-automation",
+                "description":
+                  "Self-hosted n8n workflow development with AI agent nodes, 400+ integrations, error handling, monitoring, and full workflow ownership — delivered in 1–3 weeks.",
+              },
+            },
+            {
+              "@type": "Offer",
+              "url": "https://theruins.in/services/ai-agents",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "USD",
+                "minPrice": 800,
+                "maxPrice": 3500
+              },
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Custom AI Agent Development (Hire AI Agents)",
+                "url": "https://theruins.in/services/ai-agents",
+                "description":
+                  "Custom RAG-grounded AI agents for customer support, sales qualification, ATS screening, and back-office operations with guardrails and human escalation.",
               },
             },
           ],

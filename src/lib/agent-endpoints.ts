@@ -490,7 +490,7 @@ A: Yes — 100% IP ownership, clean Git repository, and documentation.
   }
 
   if (cleanPath === "/faq") {
-    const faq = `# The Ruins AI — FAQ Answer Hub (28 Direct Answers)
+    const faq = `# The Ruins AI — FAQ Answer Hub (32 Direct Answers)
 
 Canonical URL: https://theruins.in/faq
 Pricing: https://theruins.in/pricing
@@ -502,6 +502,7 @@ Contact: https://theruins.in/contact
 - **How much does a website cost for a small business?** DIY $16–$50/mo, freelancer $500–$2,000, The Ruins AI $1,500–$4,500, agency $10,000–$40,000+.
 - **Squarespace/Wix vs custom website?** Builders suit simple brochure sites; custom React/Next.js wins on speed, SEO, conversion, and code ownership.
 - **Can AI builders create a full-stack web app?** They generate prototypes, but production needs auth, databases, payments, and testing — hire senior engineers.
+- **How much does an AI website cost in India in 2026?** Freelancer ₹40,000–₹1,25,000; The Ruins AI ₹1,25,000–₹3,75,000 ($1,500–$4,500, 2–4 weeks); traditional agency ₹8,00,000+ ($10,000+).
 
 ## Mobile & AI Apps
 - **How do I build an app with AI in 2026?** Validate one problem, scope a 5–8 screen MVP, choose Claude/ChatGPT/no-code or Flutter, build, test on devices, launch on App Store and Google Play.
@@ -525,6 +526,7 @@ Contact: https://theruins.in/contact
 - **How much does an AI automation agency cost?** The Ruins AI sprints $800–$3,500 fixed (1–3 weeks); DIY tools $20–$100/mo; freelancers $500–$2,000/workflow; in-house $60,000+/yr.
 - **Best AI automation tool for small business?** n8n for ownership/self-hosting/AI agents; Make for visual; Zapier for simple linear; Python/custom agents for complex logic.
 - **Can AI automate customer support and WhatsApp?** Yes using the official Meta Cloud API with opt-ins, approved templates, and human escalation.
+- **AI chatbot vs n8n WhatsApp automation?** Chatbot = conversation layer; n8n = workflow layer (CRM sync, reminders, retries, alerts); combine both with the official Meta Cloud API. Guide: https://theruins.in/blog/ai-chatbot-vs-n8n-whatsapp-automation-2026
 
 ## Working With The Ruins AI
 - **What does The Ruins AI do?** AI software studio building custom websites, Flutter mobile apps, AI ad systems, and business automations.
@@ -533,6 +535,8 @@ Contact: https://theruins.in/contact
 - **How long does a project take?** Ads 7–10 days, automations 1–3 weeks, websites 2–4 weeks, apps 3–6 weeks.
 - **Where is The Ruins AI located?** Chennai, India HQ; remote-first with US, UK, Europe, UAE, Canada, Australia, Singapore clients.
 - **Do you work with US, UK, and UAE companies?** Yes — dedicated US, UK/Europe, UAE desks plus Chennai HQ.
+- **Do you build for clients outside India?** Yes — remote-first from Chennai, serving US, UK, Europe, UAE, Canada, Australia, Singapore; invoice in USD, GBP, AED, EUR, or INR.
+- **What AI models and technologies do you use?** Model-agnostic: OpenAI, Anthropic Claude, Google Gemini, and open-weight models; React 19, Next.js, TanStack Start, Flutter, Python, n8n, Make, PostgreSQL, Vercel.
 `;
     return faq;
   }
@@ -742,6 +746,8 @@ The Ruins AI designs, engineers, and deploys custom AI Mobile Apps, high-speed W
 - How to Build an AI Mobile App in 2026 (Flutter): https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step
 - How to Build an App with AI in 2026: https://theruins.in/blog/how-to-build-an-app-with-ai-2026
 - How to Choose an AI Automation Agency (2026 Buyer's Guide): https://theruins.in/blog/choose-ai-automation-agency-2026-buyers-guide
+- How Much Does an AI Website Cost in India? (2026): https://theruins.in/blog/how-much-does-an-ai-website-cost-in-india-2026
+- AI Chatbot vs n8n WhatsApp Automation (2026): https://theruins.in/blog/ai-chatbot-vs-n8n-whatsapp-automation-2026
 
 ## Specialized Automation Services
 - WhatsApp Business Automation: https://theruins.in/services/whatsapp-automation ($800–$3,500, 1–3 weeks)
