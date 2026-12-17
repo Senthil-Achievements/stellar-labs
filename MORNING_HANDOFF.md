@@ -1,0 +1,185 @@
+# THERUINS — Morning Handoff
+
+**Mission:** SEO / AEO / GEO / AIO / SXO upgrade for `https://theruins.in` and its external entity footprint  
+**Date:** 2026-12-17  
+**Status:** Code shipped, merged to `main`, and live on `https://theruins.in`. Search Console sitemap submission confirmed. Remaining blockers are authenticated dashboard actions, CAPTCHAs, and paid directory tiers — listed below under **Human Action Needed**.
+
+---
+
+## 1. Codebase Summary
+
+### Git and deployment
+
+| Item | Value |
+| --- | --- |
+| Repository | `Senthil-Achievements/stellar-labs` |
+| Feature branch | `feat/seo-aeo-geo-aio-sxo` at `14bd09f` (pushed) |
+| Merge commit | `93a6400` on `main` — `Merge feat/seo-aeo-geo-aio-sxo: THERUINS pillar pages, schema, llms.txt and GEO outreach` (pushed) |
+| Vercel deployment | Both `Vercel – portfolio` and `Vercel – stellar-labs` reported **success** for `93a6400` |
+| Production check | `200 OK` on `/`, all 4 new pillar URLs, `/sitemap.xml`, `/llms.txt`, and `/robots.txt` (checked live 2026-12-17) |
+| Production build | `npm run build` — **PASS**, zero errors |
+| Placeholder check | **PASS** — no placeholder markers in rendered routes |
+
+### What shipped
+
+- **Brand truth normalized to THERUINS:** THERUINS / `https://theruins.in` / founder & director Senthil / Coimbatore, Erode, Gobichettipalayam + remote global clients / `+91 9003863723` / `senthiln386@gmail.com`. Removed "AI agency" positioning from public copy, metadata, schema, press kit, `llms.txt`, docs, and profile README. Public copy now describes **websites, apps, performance ads & landing pages, and business/WhatsApp automation + lead management systems**.
+- **Central JSON-LD** in `src/lib/schema.ts`: `Organization`, `Person` (Senthil), `WebSite`, and `ProfessionalService` with exact NAP, Coimbatore geo coordinates, areaServed, opening hours, priceRange, service catalog, verified clients, and `sameAs`.
+- **Four deep AEO service pillar pages** at the exact requested routes, each with one H1, a 40–55 word direct-answer paragraph immediately below the H1, deliverables, Starter/Growth/Custom comparison table with turnaround and full source-code/domain ownership guarantee, 4-step process, 5 FAQs matched 1:1 to `FAQPage` schema, visible WhatsApp + Book-a-Call CTAs, Service/FAQPage/BreadcrumbList/WebPage JSON-LD, canonical, Open Graph/Twitter tags, and internal links:
+  - `/website-development-coimbatore`
+  - `/app-development-coimbatore`
+  - `/whatsapp-business-automation`
+  - `/performance-ads-landing-pages`
+- **Verified client work added** to portfolio, schema, `llms.txt`, and profile README: `https://sweetgoldengiving.org/` and `https://citizenshift-rebuild.vercel.app/`.
+- **Discovery and AI-answer surfaces refreshed:** `public/llms.txt`, `public/llms-full.txt`, `public/press-kit.md`, `public/sitemap.xml` (58 URLs, updated `lastmod`), `public/robots.txt` (explicit allow rules for Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Applebot and others), `public/feed.xml`, `public/site.webmanifest`, `public/og-image.svg` / `.png` (1200×630), and markdown endpoints in `src/lib/agent-endpoints.ts`.
+- **Existing site upgraded:** homepage, services, pricing, FAQ, about, contact, work, process, locations (including Chennai rewritten as a remote-served city), blog metadata/copy, press page, footer, service-scope blocks, and public docs/playbooks.
+- **GEO research deliverable:** `scripts/geo-research.mjs`, browser-captured Google result snapshot, contact enrichment cache, and `OUTREACH_LISTICLES.csv` (89 rows across the 10 required queries; THERUINS appears in **0** rows).
+
+### Files added
+
+| File | Purpose |
+| --- | --- |
+| `src/lib/schema.ts` | Central JSON-LD graph, NAP, areaServed, service catalog, `PROFILE_SAME_AS`, verified clients |
+| `src/components/ServicePillarPage.tsx` | Shared SSR template for the four conversion/AEO pillar pages |
+| `src/routes/website-development-coimbatore.tsx` | Pillar 1: website development in Coimbatore |
+| `src/routes/app-development-coimbatore.tsx` | Pillar 2: custom app development in Coimbatore |
+| `src/routes/whatsapp-business-automation.tsx` | Pillar 3: WhatsApp business automation |
+| `src/routes/performance-ads-landing-pages.tsx` | Pillar 4: performance ads & landing pages |
+| `scripts/geo-research.mjs` | Query runner/CSV generator with live Google/Bing fetch and validated browser-snapshot fallback |
+| `scripts/geo-research-raw.json` | Captured google.co.in organic results for the 10 queries |
+| `scripts/geo-contact-info.json` | Public contact URL/email enrichment for ranking domains |
+| `OUTREACH_LISTICLES.csv` | 10-query outreach/listicle research sheet |
+| `MORNING_HANDOFF.md` | This handoff |
+
+### Files modified (62 files changed in `14bd09f`, +4,224 / −1,361)
+
+- **Core:** `src/routes/__root.tsx`, `src/lib/seo.ts`, `src/lib/agent-endpoints.ts`, `src/styles.css`, `src/routeTree.gen.ts`
+- **UI/content:** `src/components/Portfolio.tsx`, `src/components/GrowthBlocks.tsx`, `src/components/Intro/LogoReconstruct.tsx`, `src/data/blog-posts.ts`
+- **Routes:** `src/routes/index.tsx`, `about.tsx`, `contact.tsx`, `faq.tsx`, `press.tsx`, `pricing.tsx`, `process.tsx`, `work.tsx`, `blog/index.tsx`, `blog/$slug.tsx`, `services/index.tsx`, `services/ai-ads.tsx`, `services/ai-agents.tsx`, `services/ai-automations.tsx`, `services/ai-mobile-apps.tsx`, `services/ai-websites.tsx`, `services/n8n-automation.tsx`, `services/whatsapp-automation.tsx`, `locations/index.tsx`, `locations/chennai.tsx`, `locations/united-states.tsx`, `locations/united-kingdom.tsx`, `locations/uae-dubai.tsx`
+- **Public files:** `public/llms.txt`, `llms-full.txt`, `press-kit.md`, `sitemap.xml`, `robots.txt`, `feed.xml`, `site.webmanifest`, `og-image.svg`, `og-image.png`, `auth.md`, `.well-known/auth.md`, `.well-known/mcp.json`, `.well-known/mcp/server.json`, `mcp.json`
+- **Docs:** `README.md`, `docs/backlink-strategy.md`, `docs/dns-aid-setup.md`, `docs/google-business-profile-optimization.md`, `docs/local-citations-and-backlinks.md`, `docs/public-presence-playbook.md`
+
+### Verification results
+
+- All 4 pillar routes render `200`; each has:
+  - Exactly **1 H1**
+  - Direct answer paragraph of **45–49 words** immediately after the H1
+  - Title **50–60 characters**, meta description **140–155 characters**
+  - Self-referencing canonical, OG/Twitter tags, valid JSON-LD
+  - 5 FAQ questions visible and matched 1:1 to `FAQPage` schema
+  - WhatsApp `wa.me/919003863723` link and `Book a Call` CTA
+- Internal link crawl across core routes and all 4 pillars: **no broken internal links**; all static discovery endpoints (`robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `press-kit.md`, `feed.xml`, `site.webmanifest`, OG images) return `200`.
+- Live crawler user-agent check on `https://theruins.in/website-development-coimbatore` returned `200` for Googlebot, bingbot, OAI-SearchBot, ClaudeBot, and PerplexityBot.
+- Lighthouse note: the first website-pillar run scored Performance 89 because `.page-enter` faded opacity from 0, delaying LCP. The opacity animation was removed (translation-only, shortened to 0.38s) and the rerun scored 90.
+
+### Lighthouse — before vs after
+
+Mobile Lighthouse in a local production build preview; "Before" is the pre-change live production homepage. Raw JSON reports were kept in the session temp directory, not committed.
+
+| Page | State | Performance | Accessibility | Best Practices | SEO | LCP | TBT | CLS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Homepage | Before (live prod, old) | 71 | 100 | 100 | 100 | 3.9s | 310ms | 0 |
+| Homepage | After | 74 | 100 | 100 | 100 | 3.8s | 240ms | 0 |
+| `/website-development-coimbatore` | After | 90 | 96 | 100 | 100 | 3.5s | 0ms | 0 |
+| `/app-development-coimbatore` | After | 92 | 96 | 100 | 100 | 3.2s | 0ms | 0 |
+| `/whatsapp-business-automation` | After | 92 | 96 | 100 | 100 | 3.2s | 0ms | 0 |
+| `/performance-ads-landing-pages` | After | 92 | 96 | 100 | 100 | 3.2s | 10ms | 0 |
+
+**Target check:** All four new pillar pages meet Performance **90+**, Best Practices **95+**, and SEO **95+**. The homepage improved (71 → 74, TBT 310ms → 240ms) but remains below the 90 Performance target because of the existing heavy hero animation/Three.js layer; see optional human follow-up.
+
+---
+
+## 2. Search & Index Status
+
+| Surface | Status | Details / exact URL | Remaining action |
+| --- | --- | --- | --- |
+| `robots.txt` | **Done** | Verified live; explicit blocks allow Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Applebot, Applebot-Extended, and others; points to `https://theruins.in/sitemap.xml` | None |
+| `sitemap.xml` | **Done** | 58 canonical URLs, `lastmod` updated to 2026-12-17 for current pages; all 4 pillar URLs included | None |
+| Google Search Console — property access | **Confirmed** | Property `https://theruins.in/` accessible in Chrome profile `summapa605@gmail.com` | None |
+| GSC — sitemap submission | **Confirmed** | `https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Ftheruins.in%2F` → toast: "Sitemap submitted successfully" | None |
+| GSC — Request Indexing | **Blocked in automation** | URL Inspection URL was tested (`/search-console/inspect?resource_id=...&id=...` returned Google 404); the inspection panel did not open via AX/coordinate click | **Human:** open URL Inspection in GSC and click **Request Indexing** for `/`, `/website-development-coimbatore`, `/app-development-coimbatore`, `/whatsapp-business-automation`, `/performance-ads-landing-pages` |
+| Bing Webmaster Tools | **Partially complete / unverified** | Signed in with `summapa605@gmail.com` via Google; GSC import OAuth completed and the Import button was clicked. Afterward, Bing pages only rendered "No pages found"/promo/extension text, so site ownership and import could not be confirmed | **Human:** open `https://www.bing.com/webmasters/home`, confirm `theruins.in` is listed/verified, submit `https://theruins.in/sitemap.xml`, and use URL Submission for the homepage + 4 pillars |
+| Google Business Profile | **Not updated — audit needed** | Opening `https://business.google.com/` redirected to Google Search for "THERUINS"; results surfaced a **"Your business on Google"** panel with a link named **"THE RUINS"** and "See Business Profile settings and support". This suggests an existing profile may exist under the account, but it was **not opened, edited, or confirmed**. No address was invented | **Human:** sign in at `https://business.google.com/` with `summapa605@gmail.com`; audit whether "THE RUINS" is the live profile; update name to **THERUINS**, primary category **Website Designer**, secondary categories **Software Company / Internet Marketing Service / Computer Consultant**, website `https://theruins.in`, phone `+91 9003863723`, service areas Coimbatore/Erode/Gobichettipalayam, services and description per `docs/google-business-profile-optimization.md` |
+| Bing Places | **Not synced** | Import via Google login was not completed | **Human:** after GBP is correct, open `https://www.bingplaces.com/`, choose import from Google Business Profile, verify NAP and submit |
+| Cloudflare bot/WAF access | **Read-only check available from public edge; dashboard not inspected** | Direct requests to the live site returned `200` with Googlebot, bingbot, OAI-SearchBot, ClaudeBot, and PerplexityBot user agents. `https://dash.cloudflare.com/` opened at a login screen offering a saved `senthiln386@gmail.com` (GitHub) profile — **not** `summapa605@gmail.com` — so sign-in was not attempted with a different identity | **Human read-only check:** sign in to the Cloudflare account that owns `theruins.in`; review **Security → Bots / WAF / Super Bot Fight Mode** so verified search and AI crawlers are not challenged; do **not** delete DNS records or disable SSL |
+
+---
+
+## 3. Created Directory Profiles
+
+| Platform | Live URL / pending status | Added to Organization JSON-LD `sameAs`? |
+| --- | --- | --- |
+| GitHub profile (`Senthil-Achievements`) | **Live/updated.** `https://github.com/Senthil-Achievements` — profile README rewritten with THERUINS brand truth, 4 pillar links, pricing, verified clients, guides, and contact. Commit: `https://github.com/Senthil-Achievements/Senthil-Achievements/commit/5b228c85e6d27878a6df9eff944f8c8ec4ba0e11` (verified live via raw README) | **Yes** (already in `PROFILE_SAME_AS` as `https://github.com/Senthil-Achievements`) |
+| Clutch.co | **Pending — paid/advertiser gate.** `https://clutch.co/get-listed` showed paid listing tiers ($499/year and up) and "Sign in to become an advertiser" / verification prompts | No — no live profile created |
+| GoodFirms.co | **Pending — CAPTCHA.** Registration page `https://myaccount.goodfirms.co/users/register` shows required fields plus "Quote" challenge buttons (Quote 1–4). Form was **not submitted** | No — no live profile created |
+| TechBehemoths.com | **Pending.** Automated fetch returned HTTP `403`; profile creation not attempted in Chrome | No — no live profile created |
+| DesignRush.com | **Pending.** Automated fetch returned HTTP `403`; profile creation not attempted in Chrome | No — no live profile created |
+| Contra.com | **Pending.** Only sign-up screen observed; profile creation not completed | No — no live profile created |
+
+**Current `sameAs` list** in `src/lib/schema.ts`: `["https://github.com/Senthil-Achievements", "https://theruins.in/"]`.  
+When any directory profile goes live, append its public URL to `PROFILE_SAME_AS`, rebuild, and push; do not add pending/unverified URLs.
+
+---
+
+## 4. Human Action Needed
+
+Priority order:
+
+1. **Google Search Console — request indexing (5 minutes).** Open `https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Ftheruins.in%2F`, inspect and click **Request Indexing** for:
+   - `https://theruins.in/`
+   - `https://theruins.in/website-development-coimbatore`
+   - `https://theruins.in/app-development-coimbatore`
+   - `https://theruins.in/whatsapp-business-automation`
+   - `https://theruins.in/performance-ads-landing-pages`
+2. **Bing Webmaster Tools — confirm/import and submit (10 minutes).** Sign in at `https://www.bing.com/webmasters/home` with Google `summapa605@gmail.com`; confirm `theruins.in` is present, import from GSC if needed, submit `https://theruins.in/sitemap.xml`, and submit the 5 URLs above.
+3. **Google Business Profile — audit and update (15 minutes).** Sign in at `https://business.google.com/`; check whether the existing **"THE RUINS"** business profile is yours. If yes, rename to **THERUINS** and update category, NAP, website, services, description, and service areas. If no profile exists, use the setup sheet in `docs/google-business-profile-optimization.md`; do **not** invent an address. If Google requires postcard/video verification, complete it manually.
+4. **Bing Places — sync from Google (5 minutes).** At `https://www.bingplaces.com/`, import from the verified Google Business Profile and confirm NAP/website.
+5. **Cloudflare — read-only bot access check (5 minutes).** In the correct Cloudflare account, verify Bot Fight Mode/WAF rules allow verified search and AI crawlers. Do not modify DNS or SSL.
+6. **Directory profiles — human decision required.** Clutch is paid/advertiser-gated; GoodFirms registration requires a manual CAPTCHA challenge; TechBehemoths and DesignRush blocked automated access with `403`; Contra requires sign-up. If you want these listed, complete manually in Chrome using `summapa605@gmail.com` and the company details from `https://theruins.in/press-kit.md`. Do not bypass CAPTCHAs, OTPs, or paid tiers. Add each live URL to `PROFILE_SAME_AS` afterward.
+7. **GitHub profile metadata (5 minutes).** The README is live, but `PATCH /user` failed with 404 because the current `gh` token lacks the `user` scope. Run:
+   ```bash
+   gh auth refresh -h github.com -s user
+   gh api -X PATCH user \
+     -f blog="https://theruins.in" \
+     -f location="Coimbatore, Tamil Nadu, India" \
+     -f company="THERUINS" \
+     -f bio="Founder & Director, THERUINS — websites, apps, performance ads and automation. Coimbatore, India. https://theruins.in"
+   ```
+   Then pin the `Senthil-Achievements/Senthil-Achievements` repo if desired.
+8. **Outreach execution.** Send factual inclusion/partnership pitches to the Top 10 targets below, using `https://theruins.in/press-kit.md` and the four pillar URLs as source material. No outreach emails were sent in this mission.
+9. **Optional performance follow-up.** Homepage mobile Lighthouse Performance is 74 vs the 90 target, driven by the existing hero animation/Three.js layer. The four pillar pages pass. If homepage 90+ is required, reduce or lazy-load the hero animation, or serve a static poster first and hydrate motion after interaction.
+10. **Future GEO re-runs.** `scripts/geo-research.mjs` is committed; direct Google/Bing HTTP fetches often return consent/JS or degraded bot pages, so the script validates responses and falls back to the committed browser snapshot. For fresh live rankings, capture new browser results or run with `--live-only` when the fetch is usable.
+
+---
+
+## 5. Top 10 Outreach Targets from `OUTREACH_LISTICLES.csv`
+
+**Research baseline:** 10 required queries, **89 ranked results**, **0 appearances by THERUINS**. Google organic results were captured from a real `google.co.in` (en-IN) Chrome session and stored in `scripts/geo-research-raw.json`; one query included a live Bing result. No paid placement or outreach was sent. These targets are listicles, directories, or agency comparison pages where a factual inclusion or partnership pitch is appropriate; verify current contact details and editorial rules before sending.
+
+| # | Target | Query it ranks for | Page / contact from CSV | Why prioritize |
+| --- | --- | --- | --- | --- |
+| 1 | **GoodFirms** — `goodfirms.co` | app development company in Coimbatore; affordable custom website agency Coimbatore | `https://www.goodfirms.co/contact-us/` · `info@goodfirms.co` · listing flow: `https://myaccount.goodfirms.co/users/register` | High-authority directory ranking for both app and digital-design queries; listing also creates a durable citation. Registration needs human CAPTCHA. |
+| 2 | **Sortlist** — `sortlist.com` | affordable custom website agency Coimbatore | `https://www.sortlist.com/contact` | Ranks #4 for "10 Best Web Design Agencies in Coimbatore"; agency marketplace/listing opportunity. |
+| 3 | **TechBehemoths** — `techbehemoths.com` | best website development agency in Coimbatore | `https://techbehemoths.com/top-companies/coimbatore` (contact page not auto-resolved; use site contact/listing flow) | Ranks for "Top 10 Web Design Companies in Coimbatore"; direct competitor-list placement. |
+| 4 | **Rindiar** — `rindiar.in` | best web design company in Coimbatore | `https://rindiar.in/contact` · `contact@rindiar.in` | Ranks #3 with "Discover the Top 10 Web Design Companies in Coimbatore"; editorial listicle. |
+| 5 | **Itboomi** — `itboomi.com` | app development company in Coimbatore | `https://itboomi.com/contact` · `team@itboomi.com` | Ranks #4 with "Top 10 Mobile App Development Companies in Coimbatore"; editorial listicle. |
+| 6 | **UpBusiness** — `upbusinessco.com` | WhatsApp automation agency India | `https://upbusinessco.com/about-us/` · `support@upbusinessco.com` | Ranks #3 with "Top WhatsApp Automation Agencies in India - 2026"; supports the new WhatsApp automation pillar. |
+| 7 | **Moris Media** — `morismedia.in` | website and lead automation agency Coimbatore | `https://www.morismedia.in/` · `hello@morismedia.in` | Ranks for "Top 10 Marketing Automation Agencies in Coimbatore | 2026"; relevant to automation + lead-management positioning. |
+| 8 | **FeelPixel** — `feelpixel.in` | best website agency for interior designers India | `https://www.feelpixel.in/contact/` · `info@feelpixel.in` | Ranks #7 with "Top 10 Website Design Agencies in India"; relevant to niche/industry landing-page positioning. |
+| 9 | **ViWork Digital** — `viworkdigital.com` | best website agency for interior designers India | `https://viworkdigital.com/contact/` · `info@viworkdigital.com` | Ranks #3 with "Top 10 Best SEO Companies for Interior Designers India"; editorial listicle. |
+| 10 | **Superb Companies** — `superbcompanies.com` | best web design company in Coimbatore | `https://superbcompanies.com/about-us/` (use on-site contact/listing link) | Ranks #7 with "Top 10 Web Design Companies in Coimbatore - Oct 2026"; directory/listicle hybrid. |
+
+### Suggested pitch outline (factual, no invented claims)
+
+- **Who:** THERUINS, a software studio in Coimbatore led by founder and director Senthil.
+- **What:** custom websites, web & mobile apps, performance ads & landing pages, and WhatsApp/business automation with lead management systems.
+- **Proof:** live client work at `https://sweetgoldengiving.org/` and `https://citizenshift-rebuild.vercel.app/`; transparent pricing and full code/domain ownership; 4 pillar pages at `theruins.in`.
+- **Ask:** include THERUINS in the relevant Coimbatore/Tamil Nadu/India listicle or directory with a link to the most relevant pillar URL; offer to supply a short factual profile, logo, and screenshots.
+- **Reference:** `https://theruins.in/press-kit.md` and `https://theruins.in/llms.txt`.
+
+**Quick-win competitor watchlist (not in the Top 10 above):** `webnox.in` ranked #1 for "best website development agency in Coimbatore", "website developers in Coimbatore", and "app development company in Coimbatore"; `noukha.in` ranked #2 and #5; `virtualsoftech.in` ranked #3. Track these domains in the CSV for future comparison-content and partnership opportunities.
+
+---
+
+### Closing status
+
+The on-site SEO/AEO/GEO/AIO/SXO foundation is live and verified. The largest remaining upside is human-completed indexing requests, Google Business Profile cleanup, Bing Places sync, and factual directory/list coverage. No fake addresses, reviews, client names, credentials, or rankings were invented.

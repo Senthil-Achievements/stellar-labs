@@ -242,7 +242,7 @@ async function main() {
       const domain = citeToDomain(b.cite) || citeToDomain(b.href);
       const ci = contactInfo[domain] || {};
       const contactUrl = cleanContactValue(ci.contactUrl || "");
-      const email = ci.email || "";
+      const email = (ci.email && !/@(?:[a-z0-9-]*acme.com|techaro.lol|example.com)/i.test(ci.email)) ? ci.email : ""; // drop placeholder emails
       // Also surface emails visible directly in the result snippet.
       const snippetEmail = (String(b.text || "").match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/) || [])[0] || "";
       const contact = [contactUrl, email || snippetEmail].filter(Boolean).join(" | ") || "TODO: visit site contact page";
