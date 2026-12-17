@@ -279,6 +279,14 @@ function AiAutomationsPage() {
               >
                 AI automation agency buyer's guide
               </RouterLink>
+              {" "}or compare{" "}
+              <RouterLink
+                to="/blog/$slug"
+                params={{ slug: "ai-chatbot-vs-n8n-whatsapp-automation-2026" }}
+                className="font-semibold text-[#F5C76A] underline underline-offset-2 hover:text-white transition-colors"
+              >
+                AI chatbot vs n8n WhatsApp automation
+              </RouterLink>
               .
             </p>
           </div>

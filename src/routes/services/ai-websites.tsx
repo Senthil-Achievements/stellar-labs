@@ -224,6 +224,15 @@ function AiWebsitesPage() {
                 How to Build a Website in 2026: Step-by-Step Guide
               </RouterLink>{" "}
               — costs, tools, comparison tables, and a launch checklist.
+              {" "}Pricing in India? Read our{" "}
+              <RouterLink
+                to="/blog/$slug"
+                params={{ slug: "how-much-does-an-ai-website-cost-in-india-2026" }}
+                className="font-semibold text-[#F5C76A] underline underline-offset-2 hover:text-white transition-colors"
+              >
+                2026 AI website cost guide for India
+              </RouterLink>
+              .
             </p>
           </div>
 

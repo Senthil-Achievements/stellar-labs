@@ -153,6 +153,10 @@ export const HOW_TO_GUIDE_SLUGS = [
   "how-to-build-business-automation-2026-n8n-ai-agents",
   "how-to-build-ai-ad-campaign-2026-meta-google",
   "how-to-build-an-ai-mobile-app-2026-step-by-step",
+  "how-to-build-a-website-with-ai-2026",
+  "best-ai-automation-tools-small-business-2026",
+  "how-much-does-an-ai-website-cost-in-india-2026",
+  "ai-chatbot-vs-n8n-whatsapp-automation-2026",
 ] as const;
 
 export function GuidesSection() {
@@ -173,7 +177,7 @@ export function GuidesSection() {
               Learn <span className="text-gradient-accent">how to build</span> it yourself — or hire us to ship it.
             </h2>
             <p className="mt-4 text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
-              Free, step-by-step playbooks for building a website, automating your business, running AI ads, and launching an AI app in 2026 — with real pricing, tools, and launch checklists.
+              Free, step-by-step playbooks for building a website, automating your business, running AI ads, and launching an AI app in 2026 — with real pricing, tools, and launch checklists. Includes India website costs and AI chatbot vs n8n WhatsApp automation.
             </p>
           </div>
           <RouterLink

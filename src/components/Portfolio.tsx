@@ -389,7 +389,7 @@ export const FAQ = [
   },
   {
     q: "How long does a project take to ship with The Ruins AI?",
-    a: "Focused mobile app MVPs and custom websites typically ship in 4–8 weeks. Enterprise platforms and multi-surface applications take 8–16 weeks. Automation pipelines and AI ad systems frequently launch within 3–7 business days.",
+    a: "AI ad systems ship in 7–10 days, business automations and AI agents in 1–3 weeks, custom websites in 2–4 weeks, and Flutter mobile apps in 3–6 weeks. Larger multi-surface platforms take 6–12 weeks depending on scope.",
   },
   {
     q: "How much does it cost to build a website with The Ruins AI? Can I get a site for under $500?",
@@ -430,6 +430,18 @@ export const FAQ = [
   {
     q: "What is the best AI automation tool for a small business?",
     a: "n8n is the strongest for ownership, self-hosting, and AI-agent workflows; Make is easier for visual builders; Zapier suits simple linear automations; Python or custom AI agents handle complex logic. See our AI automation tools comparison on the blog.",
+  },
+  {
+    q: "How much does an AI website cost in India in 2026?",
+    a: "Freelancer websites in India typically cost ₹40,000–₹1,25,000, The Ruins AI custom AI websites cost ₹1,25,000–₹3,75,000 ($1,500–$4,500) and ship in 2–4 weeks, and traditional agencies charge ₹8,00,000+ ($10,000+). Every The Ruins AI build includes SEO/AEO/GEO, analytics, and 100% code ownership.",
+  },
+  {
+    q: "Should I use an AI chatbot or n8n WhatsApp automation?",
+    a: "An AI chatbot handles conversation — understanding questions, qualifying leads, and booking appointments. n8n WhatsApp automation handles the workflow around it — CRM sync, reminders, retries, and alerts. Production systems combine both with the official Meta Cloud API, built by The Ruins AI from $800–$3,500 in 1–3 weeks.",
+  },
+  {
+    q: "How do I choose an AI automation agency?",
+    a: "Ask for a fixed-scope proposal for one workflow, ten vetting questions on architecture, error handling, AI guardrails, security, code ownership, and support, plus references and a fair contract. The Ruins AI publishes a free AI automation agency buyer's guide and delivers fixed sprints from $800–$3,500.",
   },
 ];
 
@@ -2240,6 +2252,24 @@ export function Footer() {
                   className="footer-link"
                 >
                   How to Build an AI App
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink
+                  to="/blog/$slug"
+                  params={{ slug: "how-much-does-an-ai-website-cost-in-india-2026" }}
+                  className="footer-link"
+                >
+                  AI Website Cost (India)
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink
+                  to="/blog/$slug"
+                  params={{ slug: "ai-chatbot-vs-n8n-whatsapp-automation-2026" }}
+                  className="footer-link"
+                >
+                  Chatbot vs n8n WhatsApp
                 </RouterLink>
               </li>
               <li>
