@@ -10,9 +10,9 @@ import {
 } from "@/lib/seo";
 import { Globe, CheckCircle2, Zap, Gauge, Search, ArrowLeft, Code2 } from "lucide-react";
 
-const PAGE_TITLE = "Custom AI Websites — Next.js & React Studio | The Ruins AI";
+const PAGE_TITLE = "Custom Websites & Web Platforms — React & Next.js | THERUINS";
 const PAGE_DESC =
-  "Need a custom AI website? The Ruins AI builds sub-second Next.js & React platforms from $1,500–$4,500 in 2–4 weeks with SEO/AEO and full code ownership.";
+  "THERUINS builds fast, custom React and Next.js websites from $1,500–$4,500 in 2–4 weeks, with SEO, analytics and 100% source-code ownership.";
 const PAGE_KEYWORDS =
   "I need a website, how to build a website, build AI website, custom website development agency, Next.js web development, React 19 engineering studio, high speed web platforms, SEO AEO GEO website, The Ruins AI websites";
 

@@ -10,11 +10,11 @@ import {
 } from "@/lib/seo";
 import { Workflow, CheckCircle2, Bot, FileText, MessageSquare, ArrowLeft } from "lucide-react";
 
-const PAGE_TITLE = "AI Automation & AI Agents — n8n & WhatsApp | The Ruins AI";
+const PAGE_TITLE = "Business Automation & AI Agents — n8n & WhatsApp | THERUINS";
 const PAGE_DESC =
-  "Need AI automation? The Ruins AI builds 24/7 AI agents, n8n workflows, ATS resume screening, and official WhatsApp Cloud API bots from $800–$3,500.";
+  "THERUINS builds fixed-scope business automation: n8n workflows, AI agents, ATS resume screening and official WhatsApp Cloud API bots from $800–$3,500.";
 const PAGE_KEYWORDS =
-  "I need AI automation, how to build business automation, how to build automation, AI automation agency, hire AI agent, n8n workflow automation, WhatsApp Meta Cloud API automation, ATS resume screening AI, business process automation, The Ruins AI automations";
+  "I need AI automation, how to build business automation, how to build automation, automation agency, hire AI agent, n8n workflow automation, WhatsApp Meta Cloud API automation, ATS resume screening AI, business process automation, The Ruins AI automations";
 
 export const Route = createFileRoute("/services/ai-automations")({
   head: () =>
@@ -277,7 +277,7 @@ function AiAutomationsPage() {
                 params={{ slug: "choose-ai-automation-agency-2026-buyers-guide" }}
                 className="font-semibold text-[#F5C76A] underline underline-offset-2 hover:text-white transition-colors"
               >
-                AI automation agency buyer's guide
+                automation agency buyer's guide
               </RouterLink>
               {" "}or compare{" "}
               <RouterLink

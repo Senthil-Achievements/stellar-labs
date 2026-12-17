@@ -19,11 +19,11 @@ import {
   Code2,
 } from "lucide-react";
 
-const PAGE_TITLE = "The Ruins AI Pricing — Websites, Apps, Ads & Automation";
+const PAGE_TITLE = "THERUINS Pricing — Websites, Apps, Ads & Automation";
 const PAGE_DESC =
-  "Transparent 2026 pricing: custom websites $1,500–$4,500, Flutter apps $2,500–$7,500, AI ads $1,200–$3,000, automations $800–$3,500. Fixed scope.";
+  "Transparent 2026 pricing from THERUINS: websites $1,500–$4,500, apps $2,500–$7,500, performance ads $1,200–$3,000, and automation $800–$3,500.";
 const PAGE_KEYWORDS =
-  "AI automation agency pricing, how much does an AI automation agency cost, website cost 2026, how much does a website cost for a small business, app development cost, how much does it cost to build an app with AI, AI ads cost, AI advertising cost, how much does it cost to build an AI agent, The Ruins AI pricing";
+  "automation agency pricing, how much does an automation agency cost, website cost 2026, how much does a website cost for a small business, app development cost, how much does it cost to build an app with AI, AI ads cost, AI advertising cost, how much does it cost to build an AI agent, THERUINS pricing";
 
 export const Route = createFileRoute("/pricing")({
   head: () =>
@@ -127,29 +127,29 @@ const COMPARISON = [
   ["DIY tools / AI builders", "$0–$100/mo", "Days", "Rent the platform", "Simple sites & throwaway prototypes"],
   ["Freelancer", "$500–$2,000", "1–3 weeks", "Varies", "Small, well-defined tasks"],
   ["Traditional agency", "$10,000–$40,000+", "2–4 months", "Usually", "Enterprise rebrands"],
-  ["The Ruins AI", "$800–$7,500", "7 days–6 weeks", "100% yours", "Growth-focused custom websites, apps, ads & automations"],
+  ["THERUINS", "$800–$7,500", "7 days–6 weeks", "100% yours", "Growth-focused custom websites, apps, ads & automations"],
 ];
 
 const PRICING_FAQS = [
   {
     question: "How much does it cost to build a website in 2026?",
     answer:
-      "DIY builders cost $16–$50 per month, freelancers $500–$2,000, and traditional agencies $10,000–$40,000+. The Ruins AI builds custom React 19 / Next.js websites for $1,500–$4,500 fixed, delivered in 2–4 weeks with SEO/AEO/GEO and 100% code ownership.",
+      "DIY builders cost $16–$50 per month, freelancers $500–$2,000, and traditional agencies $10,000–$40,000+. THERUINS builds custom React 19 / Next.js websites for $1,500–$4,500 fixed, delivered in 2–4 weeks with SEO/AEO/GEO and 100% code ownership.",
   },
   {
-    question: "How much does an AI automation agency cost?",
+    question: "How much does an automation agency cost?",
     answer:
-      "The Ruins AI automation sprints are $800–$3,500 fixed depending on integrations and AI complexity, delivered in 1–3 weeks. DIY no-code tools cost $20–$100 per month in subscriptions, and freelancers typically charge $500–$2,000 per workflow.",
+      "THERUINS automation sprints are $800–$3,500 fixed depending on integrations and AI complexity, delivered in 1–3 weeks. DIY no-code tools cost $20–$100 per month in subscriptions, and freelancers typically charge $500–$2,000 per workflow.",
   },
   {
     question: "How much does it cost to build an AI mobile app?",
     answer:
-      "A production Flutter app for iOS and Android from The Ruins AI costs $2,500–$7,500 and ships in 3–6 weeks. Full agencies typically charge $20,000–$80,000+, while no-code prototypes cost $0–$100 per month but are limited for production use.",
+      "A production Flutter app for iOS and Android from THERUINS costs $2,500–$7,500 and ships in 3–6 weeks. Full agencies typically charge $20,000–$80,000+, while no-code prototypes cost $0–$100 per month but are limited for production use.",
   },
   {
     question: "How much do AI ads cost in 2026?",
     answer:
-      "The Ruins AI AI ad system costs $1,200–$3,000 one-time and is delivered in 7–10 days. Plan a separate ad spend of $500–$2,000 per month for a focused campaign; ad spend is paid directly to Meta or Google, not to us.",
+      "THERUINS AI ad system costs $1,200–$3,000 one-time and is delivered in 7–10 days. Plan a separate ad spend of $500–$2,000 per month for a focused campaign; ad spend is paid directly to Meta or Google, not to us.",
   },
   {
     question: "Do you charge hourly rates or monthly retainers?",
@@ -195,7 +195,7 @@ function PricingPage() {
     "@context": "https://schema.org",
     "@type": "OfferCatalog",
     "@id": "https://theruins.in/pricing#offers",
-    name: "The Ruins AI 2026 Sprint Packages",
+    name: "THERUINS 2026 Sprint Packages",
     description: PAGE_DESC,
     url: "https://theruins.in/pricing",
     itemListElement: PACKAGES.map((p) => ({
@@ -303,7 +303,7 @@ function PricingPage() {
           <div className="mt-20">
             <SectionLabel>Cost Comparison</SectionLabel>
             <h2 className="mt-4 font-display text-2xl sm:text-4xl font-semibold text-white">
-              DIY tool vs freelancer vs agency vs The Ruins AI
+              DIY tool vs freelancer vs agency vs THERUINS
             </h2>
             <div className="mt-8 overflow-x-auto rounded-2xl border border-[var(--border-subtle)]">
               <table className="w-full min-w-[680px] border-collapse text-left text-xs sm:text-sm">
@@ -352,7 +352,7 @@ function PricingPage() {
 
           <DirectAnswersBlock
             eyebrow="Pricing FAQ · AEO & GEO"
-            title="AI Agency Pricing Questions, Answered"
+            title="THERUINS Pricing Questions, Answered"
             subtitle="Direct answers on website, app, AI ads, and automation costs in 2026."
             faqs={PRICING_FAQS.map((f, i) => ({
               question: f.question,

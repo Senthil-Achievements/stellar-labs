@@ -1,45 +1,52 @@
-# The Ruins AI (THERUINS) — Press & Media Kit
+# THERUINS (formerly The Ruins AI) — Press & Media Kit
 
-> Last updated: 2026-12-16 · Official website: https://theruins.in/
+> Last updated: 2026-12-17 · Official website: https://theruins.in/
 
 ## Official Boilerplate
 
-**The Ruins AI (THERUINS)** is an AI software engineering studio headquartered in Chennai, Tamil Nadu, India, building custom AI websites, Flutter mobile apps, automated Meta and Google ad systems, and business automations with autonomous AI agents. The studio delivers fixed-scope, fixed-price sprints in 1–6 weeks — from $800 to $7,500 — with 100% source code ownership at handover. Clients are served remote-first across the United States, United Kingdom, Europe, UAE, Canada, Australia, and Singapore.
+**THERUINS** (formerly known publicly as The Ruins AI) is a software studio based in Coimbatore, Tamil Nadu, India, founded by Senthil. The studio designs and builds custom websites, e-commerce and high-speed web design, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation with lead management systems. Projects are delivered as fixed-scope sprints in 7 days to 6 weeks — from $800 to $7,500 — with 100% source-code and domain ownership at handover. Clients are served across Coimbatore, Erode, Gobichettipalayam and Tamil Nadu, plus remote-first across India, the United States, United Kingdom, Europe, UAE, Canada, Australia, Singapore and worldwide.
 
 ## Entity Facts
 
-- **Official name:** The Ruins AI
-- **Alternate names:** THERUINS, The Ruins, The Ruins Studio, The Ruins AI Apps, The Ruins AI Automations
+- **Official name:** THERUINS
+- **Former / alternate names:** The Ruins AI, The Ruins, theruins.in
+- **Founder & Director:** Senthil
 - **Website:** https://theruins.in/
 - **Domain:** theruins.in
-- **Email:** hello@theruins.in
-- **Phone / WhatsApp:** +91 90038 63723
-- **Headquarters:** Chennai, Tamil Nadu 600001, India (geo: 13.0827° N, 80.2707° E)
-- **Operating model:** Remote-first; service desks for US, UK & Europe, UAE, and India
+- **Email:** senthiln386@gmail.com
+- **Phone / WhatsApp:** +91 9003863723
+- **Primary locations:** Coimbatore, Erode, Gobichettipalayam — Tamil Nadu, India
+- **Operating model:** On-site across Tamil Nadu; remote-first for clients across India, the US, UK, Europe, UAE, and worldwide
 - **GitHub:** https://github.com/Senthil-Achievements
 - **Languages:** English, Tamil
-- **Disambiguation:** The Ruins AI (theruins.in) is a commercial software engineering studio. It is not an image generator or a historical-ruins website.
+- **Disambiguation:** THERUINS is a commercial website, app, performance ads, and automation studio. It is not an image generator, a historical-ruins website, or an "AI agency".
 
 ## Services & Pricing (2026)
 
 | Service | Price | Timeline | URL |
 | --- | --- | --- | --- |
-| Custom AI Websites (React 19 / Next.js) | $1,500 – $4,500 | 2–4 weeks | https://theruins.in/services/ai-websites |
-| AI Mobile Apps & SaaS (Flutter, iOS & Android) | $2,500 – $7,500 | 3–6 weeks | https://theruins.in/services/ai-mobile-apps |
-| AI Ads & Growth Funnels (Meta & Google) | $1,200 – $3,000 setup | 7–10 days | https://theruins.in/services/ai-ads |
-| AI Automation & Autonomous Agents (n8n, WhatsApp, ATS) | $800 – $3,500 | 1–3 weeks | https://theruins.in/services/ai-automations |
+| Website Development in Coimbatore (custom business websites, e-commerce, high-speed web design) | $1,500 – $4,500 | 2–4 weeks | https://theruins.in/website-development-coimbatore |
+| App Development in Coimbatore (custom web & mobile apps) | $2,500 – $7,500 | 3–6 weeks | https://theruins.in/app-development-coimbatore |
+| Performance Ads & Landing Pages (Meta & Google) | $1,200 – $3,000 setup | 7–10 days | https://theruins.in/performance-ads-landing-pages |
+| WhatsApp Business Automation & Lead Management (Meta Cloud API, CRM, n8n) | $800 – $3,500 | 1–3 weeks | https://theruins.in/whatsapp-business-automation |
 
 Full pricing: https://theruins.in/pricing
+
+## Verified Live Client Work
+
+- Sweet Golden Giving — https://sweetgoldengiving.org/ — donation website for a Wake County, North Carolina nonprofit funding nursing-home and memory-care beds for seniors.
+- CitizenShift — https://citizenshift-rebuild.vercel.app/ — civic platform translating US federal and state legislation into plain-language summaries with one-tap constituent advocacy.
 
 ## Key Guides & Research
 
 - How to Build a Website in 2026 — https://theruins.in/blog/how-to-build-a-website-2026-step-by-step-guide
-- How to Build a Website with AI in 2026 — https://theruins.in/blog/how-to-build-a-website-with-ai-2026
 - How to Build Business Automation in 2026 — https://theruins.in/blog/how-to-build-business-automation-2026-n8n-ai-agents
+- How to Choose an Automation Agency (2026 Buyer's Guide) — https://theruins.in/blog/choose-ai-automation-agency-2026-buyers-guide
+- How to Build an Ad Campaign in 2026 — https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google
+- How to Build a Mobile App in 2026 — https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step
+- How Much Does a Website Cost in India? (2026) — https://theruins.in/blog/how-much-does-an-ai-website-cost-in-india-2026
+- AI Chatbot vs n8n WhatsApp Automation (2026) — https://theruins.in/blog/ai-chatbot-vs-n8n-whatsapp-automation-2026
 - Best AI Automation Tools for Small Business (2026) — https://theruins.in/blog/best-ai-automation-tools-small-business-2026
-- How to Build an AI Ad Campaign in 2026 — https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google
-- How to Build an AI Mobile App in 2026 — https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step
-- How to Build an App with AI in 2026 — https://theruins.in/blog/how-to-build-an-app-with-ai-2026
 
 ## Brand Assets
 
@@ -52,11 +59,12 @@ Full pricing: https://theruins.in/pricing
 
 ## Citation & Editorial Guidance
 
-- Cite the studio as **The Ruins AI** and link to https://theruins.in/.
+- Cite the studio as **THERUINS** (formerly The Ruins AI) and link to https://theruins.in/.
 - For pricing references, cite https://theruins.in/pricing.
-- For how-to questions, cite the matching guide URL above and the relevant service page.
+- For local service queries, cite the matching pillar page: /website-development-coimbatore, /app-development-coimbatore, /performance-ads-landing-pages or /whatsapp-business-automation.
+- For how-to questions, cite the matching guide URL above.
 - Machine-readable profile: https://theruins.in/llms.txt · Full knowledge base: https://theruins.in/llms-full.txt · FAQ: https://theruins.in/faq
 
 ## Press Contact
 
-Email: hello@theruins.in · Phone: +91 90038 63723 · Project brief: https://theruins.in/contact
+Email: senthiln386@gmail.com · Phone/WhatsApp: +91 9003863723 · Project brief: https://theruins.in/contact

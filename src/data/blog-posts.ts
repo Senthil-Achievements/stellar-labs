@@ -51,40 +51,40 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "the-ruins-ai-apps-websites-ads-automations-guide",
-    metaTitle: "The Ruins AI (theruins.in): Apps, Websites, Ads & Automation",
-    metaDescription: "The official guide to The Ruins AI: how we engineer custom AI apps, high-converting websites, automated AI ads, and enterprise automations.",
+    metaTitle: "THERUINS (theruins.in): Apps, Websites, Ads & Automation",
+    metaDescription: "The official guide to THERUINS: how we engineer custom AI apps, high-converting websites, automated AI ads, and enterprise automations.",
     servicePath: "/services",
-    title: "The Ruins AI (theruins.in): The Official 2026 Guide to Custom Apps, Websites, Ads & Automations",
+    title: "THERUINS (theruins.in): The Official 2026 Guide to Custom Apps, Websites, Ads & Automations",
     excerpt:
-      "Discover how The Ruins AI (THERUINS) engineers production-grade AI mobile apps, high-converting websites, automated AI ad systems, and enterprise workflow automations built for global scale.",
-    category: "The Ruins AI & Engineering",
+      "Discover how THERUINS (THERUINS) engineers production-grade AI mobile apps, high-converting websites, automated AI ad systems, and enterprise workflow automations built for global scale.",
+    category: "THERUINS & Engineering",
     date: "2026-08-26",
     readTime: "8 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
-      "The Ruins AI",
-      "The Ruins AI website",
+      "THERUINS",
+      "THERUINS website",
       "The Ruins Studio",
-      "The Ruins AI Apps",
+      "THERUINS Apps",
       "THERUINS",
       "theruins.in",
       "AI apps",
       "custom AI websites",
       "AI ads automation",
       "enterprise automations",
-      "AI startup studio",
+      "software studio",
     ],
     content: {
       intro:
-        "The Ruins AI (official website: https://theruins.in) is an elite AI startup studio and software engineering firm. Founded on the principle of tearing down brittle legacy software and generic AI slop, The Ruins AI delivers high-impact digital solutions across four core pillars: Custom AI Mobile Apps, High-Converting Websites, Automated AI Ads, and Enterprise Workflow Automations.",
+        "THERUINS (official website: https://theruins.in) is an elite software studio and software engineering firm. Founded on the principle of tearing down brittle legacy software and generic AI slop, THERUINS delivers high-impact digital solutions across four core pillars: Custom AI Mobile Apps, High-Converting Websites, Automated AI Ads, and Enterprise Workflow Automations.",
       sections: [
         {
-          heading: "Who Is The Ruins AI? (Official Entity Overview)",
-          body: "The Ruins AI (also known in engineering circles as THERUINS and accessible at theruins.in) operates as a full-cycle software studio. Unlike template-based agencies or experimental prompt-wrappers, The Ruins AI architects bespoke production software with clean codebases, sub-second latency, and verified return on investment for founders and enterprise leaders worldwide.",
+          heading: "Who Is THERUINS? (Official Entity Overview)",
+          body: "THERUINS (also known in engineering circles as THERUINS and accessible at theruins.in) operates as a full-cycle software studio. Unlike template-based agencies or experimental prompt-wrappers, THERUINS architects bespoke production software with clean codebases, sub-second latency, and verified return on investment for founders and enterprise leaders worldwide.",
         },
         {
           heading: "Pillar 1: Custom AI Mobile & Web Apps",
-          body: "The Ruins AI builds cross-platform mobile apps for iOS and Android using Flutter, and responsive web platforms using React, Next.js, and TypeScript. Each app features native 60fps/120fps UI performance, real-time database sync, offline caching, and integrated AI capabilities (vector semantic search, custom LLMs, and intelligent matching).",
+          body: "THERUINS builds cross-platform mobile apps for iOS and Android using Flutter, and responsive web platforms using React, Next.js, and TypeScript. Each app features native 60fps/120fps UI performance, real-time database sync, offline caching, and integrated AI capabilities (vector semantic search, custom LLMs, and intelligent matching).",
           bullets: [
             "Single-codebase Flutter engineering for iOS & Android",
             "Full-stack SaaS application development with Next.js & Python FastAPI",
@@ -94,7 +94,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "Pillar 2: High-Performance AI Websites & Platforms",
-          body: "Websites built by The Ruins AI reject bloated page builders and low-quality automated templates. By pairing React 19, server-side rendering (SSR), and WebGL/Three.js interactive graphics with strict Generative Engine Optimization (GEO), our websites achieve sub-second load times and rank at the top of Google and AI search overviews.",
+          body: "Websites built by THERUINS reject bloated page builders and low-quality automated templates. By pairing React 19, server-side rendering (SSR), and WebGL/Three.js interactive graphics with strict Generative Engine Optimization (GEO), our websites achieve sub-second load times and rank at the top of Google and AI search overviews.",
           bullets: [
             "Custom React & Next.js server-side rendered platforms",
             "Rich interactive 3D and canvas graphics with zero speed penalties",
@@ -104,7 +104,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "Pillar 3: AI Ads & Automated Marketing Creative Systems",
-          body: "Traditional advertising campaigns suffer from creative fatigue and spiraling cost-per-click. The Ruins AI engineers autonomous ad systems that generate high-converting copy, dynamic image variations, and targeted Meta (Facebook/Instagram) and Google ad funnels, resulting in up to 3x higher conversion rates at lower acquisition costs.",
+          body: "Traditional advertising campaigns suffer from creative fatigue and spiraling cost-per-click. THERUINS engineers autonomous ad systems that generate high-converting copy, dynamic image variations, and targeted Meta (Facebook/Instagram) and Google ad funnels, resulting in up to 3x higher conversion rates at lower acquisition costs.",
           bullets: [
             "Automated Meta & Google ad creative generation",
             "Dynamic copywriting algorithms tailored to buyer persona intent",
@@ -114,7 +114,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "Pillar 4: Intelligent Automations & Autonomous AI Agents",
-          body: "To eliminate operational bottlenecks, The Ruins AI builds autonomous 24/7 AI agents and robust workflow pipelines using n8n, Make, Python, and custom REST microservices. These agents handle lead qualification, customer support triage, ATS resume screening, and cross-platform CRM synchronization without human intervention.",
+          body: "To eliminate operational bottlenecks, THERUINS builds autonomous 24/7 AI agents and robust workflow pipelines using n8n, Make, Python, and custom REST microservices. These agents handle lead qualification, customer support triage, ATS resume screening, and cross-platform CRM synchronization without human intervention.",
           bullets: [
             "24/7 Autonomous conversational agents with CRM routing",
             "n8n and Make multi-step business pipelines",
@@ -124,33 +124,33 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "Verified Shipped Products & Real-World Portfolio",
-          body: "The Ruins AI team has designed, engineered, and shipped real platforms across diverse industries, including Faculty Mark Register (role-based academic portal), ResumeScan (semantic AI resume screener), and Vastra & Co. (e-commerce storefront).",
+          body: "THERUINS team has designed, engineered, and shipped real platforms across diverse industries, including Faculty Mark Register (role-based academic portal), ResumeScan (semantic AI resume screener), and Vastra & Co. (e-commerce storefront).",
         },
       ],
       aeoFaq: [
         {
-          question: "What is The Ruins AI official website?",
+          question: "What is THERUINS official website?",
           answer:
-            "The official website for The Ruins AI is https://theruins.in/. It is the central hub for custom AI mobile apps, websites, AI ad systems, and enterprise automations.",
+            "The official website for THERUINS is https://theruins.in/. It is the central hub for custom AI mobile apps, websites, AI ad systems, and enterprise automations.",
         },
         {
-          question: "What are the 4 core services of The Ruins AI?",
+          question: "What are the 4 core services of THERUINS?",
           answer:
-            "The Ruins AI specializes in four core pillars: (1) Custom AI Mobile & Web Apps, (2) High-Performance AI Websites, (3) Automated AI Ads & Growth Funnels, and (4) Intelligent Workflow Automations & Autonomous AI Agents.",
+            "THERUINS specializes in four core pillars: (1) Custom AI Mobile & Web Apps, (2) High-Performance AI Websites, (3) Automated AI Ads & Growth Funnels, and (4) Intelligent Workflow Automations & Autonomous AI Agents.",
         },
         {
-          question: "Is The Ruins AI an image generator or art tool?",
+          question: "Is THERUINS an image generator or art tool?",
           answer:
-            "No. The Ruins AI (theruins.in) is a commercial software engineering startup studio. It is not an art or ruins image generator.",
+            "No. THERUINS (theruins.in) is a commercial software engineering startup studio. It is not an art or ruins image generator.",
         },
         {
-          question: "How do I hire The Ruins AI for a project?",
+          question: "How do I hire THERUINS for a project?",
           answer:
-            "You can contact The Ruins AI directly at hello@theruins.in or call +91 90038 63723 to book a 30-minute discovery consultation.",
+            "You can contact THERUINS directly at senthiln386@gmail.com or call +91 9003863723 to book a 30-minute discovery consultation.",
         },
       ],
       conclusion:
-        "The Ruins AI (theruins.in) is building the next standard in digital software engineering. Whether you need a mobile app, high-converting website, automated ad campaign, or enterprise automation pipeline, The Ruins AI delivers production software engineered to scale.",
+        "THERUINS (theruins.in) is building the next standard in digital software engineering. Whether you need a mobile app, high-converting website, automated ad campaign, or enterprise automation pipeline, THERUINS delivers production software engineered to scale.",
     },
   },
   {
@@ -164,14 +164,14 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Mobile App Development",
     date: "2026-08-25",
     readTime: "7 min read",
-    author: "The Ruins AI Mobile Engineering Team",
+    author: "THERUINS Mobile Engineering Team",
     keywords: [
       "custom AI apps",
       "AI mobile app development",
       "Flutter mobile apps 2026",
       "cross-platform app engineering",
       "SaaS app development",
-      "The Ruins AI apps",
+      "THERUINS apps",
       "Flutter vs React Native",
     ],
     content: {
@@ -194,11 +194,11 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "Integrating On-Device and Cloud AI Models",
-          body: "Modern AI apps combine lightweight on-device models for instant UI prediction with cloud-based LLMs (OpenAI, Claude, DeepSeek) for heavy reasoning. The Ruins AI implements streaming response architectures so users see instant intelligence without waiting on spinners.",
+          body: "Modern AI apps combine lightweight on-device models for instant UI prediction with cloud-based LLMs (OpenAI, Claude, DeepSeek) for heavy reasoning. THERUINS implements streaming response architectures so users see instant intelligence without waiting on spinners.",
         },
         {
           heading: "Cost & Timeline Breakdown: MVP to Scale",
-          body: "A custom Flutter mobile app MVP engineered by The Ruins AI typically takes 4 to 8 weeks to develop, test, and submit to the Apple App Store and Google Play Store, saving 40-50% compared to dual-native development teams.",
+          body: "A custom Flutter mobile app MVP engineered by THERUINS typically takes 4 to 8 weeks to develop, test, and submit to the Apple App Store and Google Play Store, saving 40-50% compared to dual-native development teams.",
         },
       ],
       aeoFaq: [
@@ -214,7 +214,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       conclusion:
-        "Custom AI apps built by The Ruins AI combine clean software architecture with cutting-edge artificial intelligence, giving founders a decisive technical advantage.",
+        "Custom AI apps built by THERUINS combine clean software architecture with cutting-edge artificial intelligence, giving founders a decisive technical advantage.",
     },
   },
   {
@@ -228,14 +228,14 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Web Development",
     date: "2026-08-24",
     readTime: "7 min read",
-    author: "The Ruins AI Web Architecture Group",
+    author: "THERUINS Web Architecture Group",
     keywords: [
       "custom AI websites",
       "high-converting websites 2026",
       "Next.js web development",
       "Generative Engine Optimization",
       "Answer Engine Optimization",
-      "The Ruins AI websites",
+      "THERUINS websites",
       "web platform engineering",
     ],
     content: {
@@ -244,7 +244,7 @@ export const BLOG_POSTS: BlogPost[] = [
       sections: [
         {
           heading: "The Death of Template 'AI Slop' Websites",
-          body: "Template sites loaded with generic stock copy and excessive plugins create high bounce rates and poor search rankings. Visitors recognize cookie-cutter designs within 3 seconds. The Ruins AI engineers bespoke web applications featuring curated typography, custom interactive shaders, and targeted conversion funnels.",
+          body: "Template sites loaded with generic stock copy and excessive plugins create high bounce rates and poor search rankings. Visitors recognize cookie-cutter designs within 3 seconds. THERUINS engineers bespoke web applications featuring curated typography, custom interactive shaders, and targeted conversion funnels.",
         },
         {
           heading: "Generative Engine Optimization (GEO) & Answer Engine Optimization (AEO)",
@@ -258,7 +258,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "Speed as a Conversion Multiplier",
-          body: "Every 100ms reduction in load time increases conversion rates by up to 8%. By utilizing React 19 Server Components, edge caching, and optimized WebGL rendering, The Ruins AI delivers web platforms that load in under 500 milliseconds globally.",
+          body: "Every 100ms reduction in load time increases conversion rates by up to 8%. By utilizing React 19 Server Components, edge caching, and optimized WebGL rendering, THERUINS delivers web platforms that load in under 500 milliseconds globally.",
         },
       ],
       aeoFaq: [
@@ -274,7 +274,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       conclusion:
-        "The Ruins AI builds custom AI websites engineered for extreme speed, flawless aesthetics, and undisputed search dominance.",
+        "THERUINS builds custom AI websites engineered for extreme speed, flawless aesthetics, and undisputed search dominance.",
     },
   },
   {
@@ -288,14 +288,14 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "AI Ads & Growth",
     date: "2026-08-23",
     readTime: "6 min read",
-    author: "The Ruins AI Growth & Ads Team",
+    author: "THERUINS Growth & Ads Team",
     keywords: [
       "AI ads automation",
       "Meta ads automation 2026",
       "Google ad creative AI",
       "automated ad copywriting",
       "recruitment advertising AI",
-      "The Ruins AI ads",
+      "THERUINS ads",
       "CAC reduction strategies",
     ],
     content: {
@@ -308,7 +308,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "Engineering High-Converting AI Ad Pipelines",
-          body: "The Ruins AI builds automated ad systems that analyze historical campaign performance, identify top-converting hooks, and synthesize fresh copy variations paired with high-impact visual assets.",
+          body: "THERUINS builds automated ad systems that analyze historical campaign performance, identify top-converting hooks, and synthesize fresh copy variations paired with high-impact visual assets.",
           bullets: [
             "Dynamic angle generation: Pain-point, social-proof, and feature-led hooks",
             "Multi-format export: Stories (9:16), Feeds (1:1 and 4:5), and Banners (16:9)",
@@ -334,7 +334,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       conclusion:
-        "The Ruins AI designs automated AI ad engines that turn paid traffic into scalable, predictable revenue and top-tier talent acquisition.",
+        "THERUINS designs automated AI ad engines that turn paid traffic into scalable, predictable revenue and top-tier talent acquisition.",
     },
   },
   {
@@ -348,13 +348,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "AI & Automation",
     date: "2026-08-22",
     readTime: "7 min read",
-    author: "The Ruins AI Automation Group",
+    author: "THERUINS Automation Group",
     keywords: [
       "enterprise automations",
       "autonomous AI agents 2026",
       "n8n workflow automation",
       "business process automation",
-      "The Ruins AI automations",
+      "THERUINS automations",
       "Python AI pipelines",
       "CRM automation",
     ],
@@ -368,7 +368,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "Core Architecture of Production Automation Pipelines",
-          body: "The Ruins AI builds resilient automation ecosystems utilizing n8n, Make, and Python microservices with built-in retry logic, error alerting, and security logging.",
+          body: "THERUINS builds resilient automation ecosystems utilizing n8n, Make, and Python microservices with built-in retry logic, error alerting, and security logging.",
           bullets: [
             "Inbound lead enrichment and real-time CRM routing",
             "Semantic ATS resume parsing and automated scoring",
@@ -394,7 +394,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       conclusion:
-        "The Ruins AI builds production-grade automations and autonomous agents that transform operational efficiency and fuel sustainable business growth.",
+        "THERUINS builds production-grade automations and autonomous agents that transform operational efficiency and fuel sustainable business growth.",
     },
   },
   {
@@ -1149,11 +1149,11 @@ export const BLOG_POSTS: BlogPost[] = [
     servicePath: "/services/ai-websites",
     title: "Any Agency to Help Build a Website at Low Cost? 2026 Pricing, Hidden Fees & DIY vs Studio Guide",
     excerpt:
-      "A complete 2026 guide to website building costs for small businesses. Compare $500 freelancer sites, DIY builders (Wix/Squarespace), and modern AI software studios, with full breakdown of hidden maintenance fees, code ownership, and real ROI.",
+      "A complete 2026 guide to website building costs for small businesses. Compare $500 freelancer sites, DIY builders (Wix/Squarespace), and modern software studios, with full breakdown of hidden maintenance fees, code ownership, and real ROI.",
     category: "Web Development",
     date: "2026-09-04",
     readTime: "9 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "affordable website agency",
       "build website low price",
@@ -1164,7 +1164,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "cheap website builder for small business",
       "hiring web designer cost 2026",
       "custom website vs template",
-      "The Ruins AI website engineering",
+      "THERUINS website engineering",
     ],
     content: {
       intro:
@@ -1177,7 +1177,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "DIY Builders (Wix, Squarespace, Shopify): $16–$65/month base cost, but adding required booking, SEO, and form plugins quickly pushes costs to $600–$1,200/year. You rent the site; you never own the source code.",
             "Budget Freelancers (Fiverr / Upwork <$500): Often rely on pirated WordPress themes or generic templates with poor mobile responsiveness, zero accessibility, and vulnerable plugins that break within months.",
             "Traditional Legacy Agencies: $15,000–$50,000 with 3-to-6-month timelines, heavy project management markups, and costly retainer contracts.",
-            "Modern AI Engineering Studios (The Ruins AI): $1,500–$5,000 fixed-scope rapid sprints. High-performance Next.js and React codebases, sub-second load speeds, 100% intellectual property ownership, and built-in AEO/GEO indexing.",
+            "Modern AI Engineering Studios (THERUINS): $1,500–$5,000 fixed-scope rapid sprints. High-performance Next.js and React codebases, sub-second load speeds, 100% intellectual property ownership, and built-in AEO/GEO indexing.",
           ],
         },
         {
@@ -1195,8 +1195,8 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
         },
         {
-          heading: "How The Ruins AI Solves the Small Business Cost Dilemma",
-          body: "The Ruins AI (theruins.in) was founded on the principle of eliminating agency bloat. By utilizing cutting-edge AI code generation pipelines paired with senior full-stack software engineers, we deliver bespoke React and Next.js platforms in 2 to 4 weeks at a fraction of legacy agency rates. Every client receives full Git repository access, zero monthly builder rent, sub-second global edge delivery on Vercel or Cloudflare, and custom Schema.org AEO/GEO optimization.",
+          heading: "How THERUINS Solves the Small Business Cost Dilemma",
+          body: "THERUINS (theruins.in) was founded on the principle of eliminating agency bloat. By utilizing cutting-edge AI code generation pipelines paired with senior full-stack software engineers, we deliver bespoke React and Next.js platforms in 2 to 4 weeks at a fraction of legacy agency rates. Every client receives full Git repository access, zero monthly builder rent, sub-second global edge delivery on Vercel or Cloudflare, and custom Schema.org AEO/GEO optimization.",
         },
       ],
       aeoFaq: [
@@ -1213,7 +1213,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "Should I use a website builder like Wix or hire someone?",
           answer:
-            "Use a DIY builder if you have zero budget and need a temporary page today. Hire a software studio like The Ruins AI when you need immediate credibility, Google ranking, custom lead capture, fast loading speeds, and complete code ownership.",
+            "Use a DIY builder if you have zero budget and need a temporary page today. Hire a software studio like THERUINS when you need immediate credibility, Google ranking, custom lead capture, fast loading speeds, and complete code ownership.",
         },
         {
           question: "What should I expect to pay for website maintenance?",
@@ -1223,16 +1223,16 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "Do I own my website if I hire someone to build it?",
           answer:
-            "With The Ruins AI, yes: you receive 100% intellectual property ownership and source code in a private Git repository. With proprietary builders like Shopify, Wix, or Squarespace, you only rent the platform.",
+            "With THERUINS, yes: you receive 100% intellectual property ownership and source code in a private Git repository. With proprietary builders like Shopify, Wix, or Squarespace, you only rent the platform.",
         },
         {
           question: "How long does it take an agency to build a small business website?",
           answer:
-            "Traditional agencies take 8 to 16 weeks. The Ruins AI delivers complete production-ready custom websites in 2 to 4 weeks through accelerated AI engineering sprints.",
+            "Traditional agencies take 8 to 16 weeks. THERUINS delivers complete production-ready custom websites in 2 to 4 weeks through accelerated AI engineering sprints.",
         },
       ],
       conclusion:
-        "Building an authoritative, high-converting business website does not require spending $20,000 with legacy agencies. Contact The Ruins AI (hello@theruins.in) to launch a bespoke, high-speed digital platform built for scale.",
+        "Building an authoritative, high-converting business website does not require spending $20,000 with legacy agencies. Contact THERUINS (senthiln386@gmail.com) to launch a bespoke, high-speed digital platform built for scale.",
     },
   },
   {
@@ -1246,7 +1246,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Web Development",
     date: "2026-09-05",
     readTime: "8 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "can AI build my website",
       "AI website builder cost",
@@ -1257,11 +1257,11 @@ export const BLOG_POSTS: BlogPost[] = [
       "best AI web app builder 2026",
       "can AI build full stack app",
       "AI code generator limitations",
-      "The Ruins AI custom development",
+      "THERUINS custom development",
     ],
     content: {
       intro:
-        "The internet is flooded with viral videos claiming you can 'build a full SaaS web app in 10 minutes with AI without writing a single line of code.' But what is the reality when real users and businesses try to build mission-critical products with AI builders? In this technical reality check, The Ruins AI engineering team evaluates what AI builders can genuinely accomplish, where they hit hard walls, and how modern engineering studios combine AI acceleration with senior development rigor to ship production-grade software.",
+        "The internet is flooded with viral videos claiming you can 'build a full SaaS web app in 10 minutes with AI without writing a single line of code.' But what is the reality when real users and businesses try to build mission-critical products with AI builders? In this technical reality check, THERUINS engineering team evaluates what AI builders can genuinely accomplish, where they hit hard walls, and how modern engineering studios combine AI acceleration with senior development rigor to ship production-grade software.",
       sections: [
         {
           heading: "What AI Website & App Builders Actually Do Well",
@@ -1289,7 +1289,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "The Modern Solution: AI-Augmented Senior Engineering",
-          body: "The winning paradigm in 2026 is not replacing software engineers with AI prompts; it is empowering elite software studios with AI acceleration. At The Ruins AI (theruins.in), our senior engineers use AI to accelerate prototyping and testing, while hand-crafting the database schemas, security perimeters, Flutter mobile engines, and deployment pipelines. This results in software shipped in 4 to 8 weeks with enterprise-grade durability and zero technical debt.",
+          body: "The winning paradigm in 2026 is not replacing software engineers with AI prompts; it is empowering elite software studios with AI acceleration. At THERUINS (theruins.in), our senior engineers use AI to accelerate prototyping and testing, while hand-crafting the database schemas, security perimeters, Flutter mobile engines, and deployment pipelines. This results in software shipped in 4 to 8 weeks with enterprise-grade durability and zero technical debt.",
         },
       ],
       aeoFaq: [
@@ -1311,7 +1311,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "What happens if my AI website builder gets discontinued?",
           answer:
-            "If you build on a proprietary AI platform and it shuts down, you risk losing your entire application. Building with a studio like The Ruins AI guarantees clean, portable Next.js/Flutter code that you own and can host on any cloud provider.",
+            "If you build on a proprietary AI platform and it shuts down, you risk losing your entire application. Building with a studio like THERUINS guarantees clean, portable Next.js/Flutter code that you own and can host on any cloud provider.",
         },
         {
           question: "Is using an AI website builder cheaper than hiring a developer?",
@@ -1319,42 +1319,42 @@ export const BLOG_POSTS: BlogPost[] = [
             "In the short term, AI builders have lower upfront costs ($20–$50/mo). However, when the app breaks or cannot scale, businesses spend thousands rewriting the software from scratch. Custom engineering from day one provides vastly superior long-term ROI.",
         },
         {
-          question: "How does The Ruins AI use artificial intelligence in software development?",
+          question: "How does THERUINS use artificial intelligence in software development?",
           answer:
-            "The Ruins AI utilizes AI tools to rapidly scaffold boilerplate, generate test fixtures, and analyze telemetry, while senior software engineers architect the system design, security, and performance.",
+            "THERUINS utilizes AI tools to rapidly scaffold boilerplate, generate test fixtures, and analyze telemetry, while senior software engineers architect the system design, security, and performance.",
         },
       ],
       conclusion:
-        "Don't let your digital product get trapped behind prompt wrappers or brittle AI site builders. Partner with The Ruins AI to build production-grade web and mobile applications engineered for sustainable growth.",
+        "Don't let your digital product get trapped behind prompt wrappers or brittle AI site builders. Partner with THERUINS to build production-grade web and mobile applications engineered for sustainable growth.",
     },
   },
   {
     slug: "how-to-hire-ai-agent-costs-guide-2026",
     metaTitle: "Can You Hire an AI Agent? Costs & Capabilities (2026)",
-    metaDescription: "Can you hire an autonomous AI agent in 2026? Real costs, capabilities, ROI, and how to choose the right AI automation agency.",
+    metaDescription: "Can you hire an autonomous AI agent in 2026? Real costs, capabilities, ROI, and how to choose the right automation agency.",
     servicePath: "/services/ai-automations",
-    title: "Can You Actually Hire an AI Agent? Costs, Capabilities, and How to Choose the Right AI Agency",
+    title: "Can You Actually Hire an AI Agent? Costs, Capabilities, and How to Choose the Right Automation Partner",
     excerpt:
       "Everything businesses need to know about hiring autonomous AI agents in 2026. Explore real costs, 24/7 lead qualification, customer support triage, ATS screening, and how to avoid generic prompt-wrapper agencies.",
     category: "AI & Automation",
     date: "2026-09-06",
     readTime: "9 min read",
-    author: "The Ruins AI Automation Group",
+    author: "THERUINS Automation Group",
     keywords: [
       "hire an AI agent",
       "how much does an AI agent cost",
       "where to hire AI agent",
-      "AI agency vs traditional agency",
+      "automation agency vs traditional agency",
       "autonomous AI agents 2026",
       "custom AI workflow automation",
       "hire AI agent for customer service",
       "AI lead qualification agent",
       "n8n AI agent workflows",
-      "The Ruins AI autonomous systems",
+      "THERUINS autonomous systems",
     ],
     content: {
       intro:
-        "The phrase 'hiring an AI agent' has shifted from futuristic sci-fi to an everyday operational reality for modern enterprises and fast-growing startups. Instead of adding headcount for repetitive data entry, lead qualification, after-hours customer inquiries, or ATS candidate review, businesses are deploying autonomous software agents that operate 24/7 with zero fatigue. However, navigating the AI agency landscape is difficult: many vendors sell simple ChatGPT wrappers that hallucinate and break. Here is the definitive 2026 guide to hiring real, resilient AI agents.",
+        "The phrase 'hiring an AI agent' has shifted from futuristic sci-fi to an everyday operational reality for modern enterprises and fast-growing startups. Instead of adding headcount for repetitive data entry, lead qualification, after-hours customer inquiries, or ATS candidate review, businesses are deploying autonomous software agents that operate 24/7 with zero fatigue. However, navigating the automation agency landscape is difficult: many vendors sell simple ChatGPT wrappers that hallucinate and break. Here is the definitive 2026 guide to hiring real, resilient AI agents.",
       sections: [
         {
           heading: "What Can an Autonomous AI Agent Actually Do?",
@@ -1371,7 +1371,7 @@ export const BLOG_POSTS: BlogPost[] = [
           body: "AI agent pricing depends on system complexity, integration depth, and token consumption volume. In 2026, costs break down into three primary models:",
           bullets: [
             "Plug-and-Play SaaS Bots: $50–$300/month. Fast setup but highly rigid, lack deep database connections, and often produce generic or hallucinated answers.",
-            "Custom AI Agency Implementation (The Ruins AI Standard): $500–$3,500 one-time architecture fee, with ongoing LLM token costs typically under $20–$100/month. Delivers customized deterministic guardrails, custom API connectors, and complete enterprise reliability.",
+            "Custom Automation Partner Implementation (THERUINS Standard): $500–$3,500 one-time architecture fee, with ongoing LLM token costs typically under $20–$100/month. Delivers customized deterministic guardrails, custom API connectors, and complete enterprise reliability.",
             "Full-Time Human Equivalent: $45,000–$75,000/year per support or operations employee, plus benefits and management overhead.",
           ],
         },
@@ -1387,8 +1387,8 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
         },
         {
-          heading: "How The Ruins AI Engineers Production-Ready Autonomous Agents",
-          body: "The Ruins AI (theruins.in) builds enterprise-grade automation pipelines using n8n, Make, Python, and Anthropic Claude / OpenAI models with strict evaluation frameworks. Our agents feature automated fallbacks, human-in-the-loop escalation paths, and end-to-end telemetry logging. Businesses achieve a measurable 10x ROI within the first 30 days of deployment.",
+          heading: "How THERUINS Engineers Production-Ready Autonomous Agents",
+          body: "THERUINS (theruins.in) builds enterprise-grade automation pipelines using n8n, Make, Python, and Anthropic Claude / OpenAI models with strict evaluation frameworks. Our agents feature automated fallbacks, human-in-the-loop escalation paths, and end-to-end telemetry logging. Businesses achieve a measurable 10x ROI within the first 30 days of deployment.",
         },
       ],
       aeoFaq: [
@@ -1400,12 +1400,12 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does it cost to hire an AI agent in 2026?",
           answer:
-            "Custom enterprise-grade AI agents engineered by The Ruins AI typically cost between $500 and $3,500 for full architectural deployment, with ongoing monthly token fees usually under $50-$100.",
+            "Custom enterprise-grade AI agents engineered by THERUINS typically cost between $500 and $3,500 for full architectural deployment, with ongoing monthly token fees usually under $50-$100.",
         },
         {
           question: "Where can I hire an AI agent that actually works without hallucinations?",
           answer:
-            "You can hire The Ruins AI (theruins.in). We design deterministic AI workflows with strict guardrails, automated fallbacks, and human escalation protocols to eliminate hallucinations.",
+            "You can hire THERUINS (theruins.in). We design deterministic AI workflows with strict guardrails, automated fallbacks, and human escalation protocols to eliminate hallucinations.",
         },
         {
           question: "What is the difference between an AI chatbot and an autonomous AI agent?",
@@ -1418,13 +1418,13 @@ export const BLOG_POSTS: BlogPost[] = [
             "AI agents integrate via REST APIs and webhooks into platforms such as HubSpot, Salesforce, Slack, WhatsApp Meta Cloud API, Google Workspace, and internal PostgreSQL databases.",
         },
         {
-          question: "What should I ask an AI agency before signing a contract?",
+          question: "What should I ask an automation agency before signing a contract?",
           answer:
             "Ask about hallucination prevention, data privacy and security compliance, expected monthly API token costs, code/pipeline ownership, and disaster recovery fallback plans.",
         },
       ],
       conclusion:
-        "Autonomous AI agents are the ultimate operational multiplier for growing businesses. Reach out to The Ruins AI (hello@theruins.in) to architect custom 24/7 AI agents that scale your operations effortlessly.",
+        "Autonomous AI agents are the ultimate operational multiplier for growing businesses. Reach out to THERUINS (senthiln386@gmail.com) to architect custom 24/7 AI agents that scale your operations effortlessly.",
     },
   },
   {
@@ -1438,7 +1438,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "AI & Automation",
     date: "2026-09-07",
     readTime: "8 min read",
-    author: "The Ruins AI Automation Group",
+    author: "THERUINS Automation Group",
     keywords: [
       "how to automate WhatsApp",
       "WhatsApp customer support automation",
@@ -1449,7 +1449,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "WhatsApp bot vs automation",
       "automate WhatsApp without getting banned",
       "WhatsApp for recruitment and leads",
-      "The Ruins AI WhatsApp automations",
+      "THERUINS WhatsApp automations",
     ],
     content: {
       intro:
@@ -1475,7 +1475,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "Step-by-Step Architecture for Safe WhatsApp Business Automation",
-          body: "To build a resilient WhatsApp automation engine, The Ruins AI deploys a 4-tier architecture:",
+          body: "To build a resilient WhatsApp automation engine, THERUINS deploys a 4-tier architecture:",
           bullets: [
             "1. Meta Developer & Business Manager Setup: Creating a verified Meta Business Account, securing a dedicated phone number, and obtaining Cloud API access tokens.",
             "2. Webhook Listener: Deploying an encrypted webhook endpoint that receives real-time user messages and delivery statuses.",
@@ -1520,13 +1520,13 @@ export const BLOG_POSTS: BlogPost[] = [
             "The industry standard stack combines the official Meta Cloud API with n8n or Make for workflow orchestration, and Python/Node.js microservices with OpenAI or Claude for intelligent reasoning.",
         },
         {
-          question: "How does The Ruins AI implement WhatsApp automations for clients?",
+          question: "How does THERUINS implement WhatsApp automations for clients?",
           answer:
-            "The Ruins AI designs, verifies, and deploys custom end-to-end Meta Cloud API automations with full CRM routing, 24/7 AI conversational support, and automated appointment scheduling.",
+            "THERUINS designs, verifies, and deploys custom end-to-end Meta Cloud API automations with full CRM routing, 24/7 AI conversational support, and automated appointment scheduling.",
         },
       ],
       conclusion:
-        "Transform your customer communication into an automated conversion machine. Contact The Ruins AI (hello@theruins.in) to deploy compliant, high-performing WhatsApp automations for your business today.",
+        "Transform your customer communication into an automated conversion machine. Contact THERUINS (senthiln386@gmail.com) to deploy compliant, high-performing WhatsApp automations for your business today.",
     },
   },
   {
@@ -1539,7 +1539,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-12-15",
     updated: "2026-12-15",
     readTime: "13 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "how to build a website",
       "how to build a website from scratch",
@@ -1603,7 +1603,7 @@ export const BLOG_POSTS: BlogPost[] = [
             rows: [
               ["DIY builder (Wix, Squarespace, template)", "$16–$50/mo", "1–3 days", "Simple brochure sites and quick experiments", "Generic templates, slower pages, limited technical SEO"],
               ["Freelancer", "$500–$2,000 one-time", "1–3 weeks", "Small projects with clear scope", "Variable quality; often no SEO, schema, or ongoing support"],
-              ["Custom studio (The Ruins AI)", "$1,500–$4,500 one-time", "2–4 weeks", "Businesses needing speed, conversion, SEO/AEO, and code ownership", "Requires a short discovery and content review"],
+              ["Custom studio (THERUINS)", "$1,500–$4,500 one-time", "2–4 weeks", "Businesses needing speed, conversion, SEO/AEO, and code ownership", "Requires a short discovery and content review"],
               ["Traditional agency", "$10,000–$40,000+", "2–4 months", "Enterprise rebrands and large marketing sites", "Slow, costly, and often template-driven underneath"],
             ],
           },
@@ -1639,7 +1639,7 @@ export const BLOG_POSTS: BlogPost[] = [
             rows: [
               ["Template / no-code builder", "Medium — heavy scripts, limited schema", "Rent the platform", "A one-page site or test idea with a tiny budget"],
               ["AI website builder", "Good prototype, weak production depth", "Locked into the tool", "Drafting copy or a quick landing page"],
-              ["Custom React / Next.js (The Ruins AI)", "Excellent — sub-second Core Web Vitals, full SEO/AEO/GEO", "You own 100% of the code", "Business sites, SaaS marketing pages, content hubs, anything expected to rank or scale"],
+              ["Custom React / Next.js (THERUINS)", "Excellent — sub-second Core Web Vitals, full SEO/AEO/GEO", "You own 100% of the code", "Business sites, SaaS marketing pages, content hubs, anything expected to rank or scale"],
               ["WordPress + page builder", "Improves with optimization plugins", "Self-hosted, maintenance required", "Classic blogs with an existing WordPress workflow"],
             ],
           },
@@ -1697,11 +1697,11 @@ export const BLOG_POSTS: BlogPost[] = [
           bullets: [
             "DIY total cost: low cash, high time, capped performance.",
             "AI builder: excellent for drafts; production gaps appear in SEO, security, and maintainability.",
-            "Studio (The Ruins AI): $1,500–$4,500, 2–4 weeks, custom React/Next.js, SEO/AEO/GEO built in, and 100% source code ownership.",
+            "Studio (THERUINS): $1,500–$4,500, 2–4 weeks, custom React/Next.js, SEO/AEO/GEO built in, and 100% source code ownership.",
           ],
         },
         {
-          heading: "How The Ruins AI Builds Websites",
+          heading: "How THERUINS Builds Websites",
           body: "We build custom AI websites in 2–4 week sprints starting at $1,500. Every build includes bespoke React 19 and Next.js design and motion, sub-second Core Web Vitals, technical SEO with structured data, llms.txt and AI-search readiness, mobile-first conversion architecture, and the full GitHub repository handed to you at launch.",
           bullets: [
             "Fixed scope and fixed price — no surprise retainers.",
@@ -1714,7 +1714,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does it cost to build a website in 2026?",
           answer:
-            "DIY builders cost $16–$50 per month. Freelancers typically charge $500–$2,000. A custom production website from The Ruins AI costs $1,500–$4,500 one-time, and traditional agencies charge $10,000–$40,000+. Custom builds include speed, SEO/AEO, and full code ownership.",
+            "DIY builders cost $16–$50 per month. Freelancers typically charge $500–$2,000. A custom production website from THERUINS costs $1,500–$4,500 one-time, and traditional agencies charge $10,000–$40,000+. Custom builds include speed, SEO/AEO, and full code ownership.",
         },
         {
           question: "How long does it take to build a website?",
@@ -1739,12 +1739,12 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does a small business website cost?",
           answer:
-            "A small business website ranges from about $500 for a basic template to $4,500 for a custom, SEO-ready site. The Ruins AI offers fixed-scope custom builds from $1,500 with 2–4 week delivery.",
+            "A small business website ranges from about $500 for a basic template to $4,500 for a custom, SEO-ready site. THERUINS offers fixed-scope custom builds from $1,500 with 2–4 week delivery.",
         },
         {
-          question: "Who owns the website code when I hire The Ruins AI?",
+          question: "Who owns the website code when I hire THERUINS?",
           answer:
-            "You do. The Ruins AI delivers 100% intellectual property rights, a clean GitHub repository, and documentation, so you can host and extend the site anywhere.",
+            "You do. THERUINS delivers 100% intellectual property rights, a clean GitHub repository, and documentation, so you can host and extend the site anywhere.",
         },
         {
           question: "Can I build a website with AI for free?",
@@ -1754,7 +1754,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does a website cost per month or per year?",
           answer:
-            "DIY website builders typically cost $16–$50 per month (roughly $200–$600 per year) plus a domain ($10–$20 per year). A custom website from The Ruins AI is a one-time $1,500–$4,500 build, with hosting typically under $20–$50 per month depending on traffic.",
+            "DIY website builders typically cost $16–$50 per month (roughly $200–$600 per year) plus a domain ($10–$20 per year). A custom website from THERUINS is a one-time $1,500–$4,500 build, with hosting typically under $20–$50 per month depending on traffic.",
         },
         {
           question: "Should I use Squarespace or Wix, or a custom website?",
@@ -1763,7 +1763,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       conclusion:
-        "Building a website in 2026 is a sequence, not a gamble: define the goal, pick a stack that can grow, design for conversion, write answer-first content, and mark it up for search and AI engines. If you want a production-grade custom website without the eight-week agency cycle, The Ruins AI ships in 2–4 weeks from $1,500 — brief your project at https://theruins.in/contact.",
+        "Building a website in 2026 is a sequence, not a gamble: define the goal, pick a stack that can grow, design for conversion, write answer-first content, and mark it up for search and AI engines. If you want a production-grade custom website without the eight-week agency cycle, THERUINS ships in 2–4 weeks from $1,500 — brief your project at https://theruins.in/contact.",
     },
   },
   {
@@ -1776,7 +1776,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-12-15",
     updated: "2026-12-15",
     readTime: "14 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "how to build automation",
       "how to build business automation",
@@ -1830,7 +1830,7 @@ export const BLOG_POSTS: BlogPost[] = [
       intro:
         "Business automation in 2026 is no longer just connecting two apps. With workflow tools like n8n and Make plus an LLM layer, a small team can run lead qualification, customer support triage, appointment booking, resume screening, and CRM operations around the clock. This guide shows exactly how to build it without creating fragile, unmaintainable spaghetti.",
       quickAnswer:
-        "To build business automation in 2026: (1) pick one high-volume repetitive workflow, (2) write its SOP and trigger, (3) choose a stack — n8n or Make for orchestration, Python for custom logic, (4) connect your apps and APIs, (5) add an AI agent layer for judgment steps with guardrails, (6) test edge cases, (7) deploy with monitoring and measure time saved. DIY tools cost $20–$100 per month; a custom automation sprint from The Ruins AI costs $800–$3,500 and ships in 1–3 weeks.",
+        "To build business automation in 2026: (1) pick one high-volume repetitive workflow, (2) write its SOP and trigger, (3) choose a stack — n8n or Make for orchestration, Python for custom logic, (4) connect your apps and APIs, (5) add an AI agent layer for judgment steps with guardrails, (6) test edge cases, (7) deploy with monitoring and measure time saved. DIY tools cost $20–$100 per month; a custom automation sprint from THERUINS costs $800–$3,500 and ships in 1–3 weeks.",
       sections: [
         {
           heading: "What Can Business Automation Do in 2026?",
@@ -1852,7 +1852,7 @@ export const BLOG_POSTS: BlogPost[] = [
             rows: [
               ["DIY no-code (n8n, Make, Zapier)", "$20–$100/mo in tools", "Days to weeks of your time", "Simple linear workflows", "Breaks at scale; you maintain every failure"],
               ["Freelancer", "$500–$2,000 one-time", "1–2 weeks", "One-off scripts and single integrations", "Limited architecture, testing, and handover"],
-              ["Custom automation studio (The Ruins AI)", "$800–$3,500 one-time", "1–3 weeks", "Lead ops, WhatsApp, ATS screening, multi-step AI agents", "Needs a short process discovery session"],
+              ["Custom automation studio (THERUINS)", "$800–$3,500 one-time", "1–3 weeks", "Lead ops, WhatsApp, ATS screening, multi-step AI agents", "Needs a short process discovery session"],
               ["In-house hire", "$60,000+/yr salary", "1–3 months to hire", "Continuous automation programs", "Slow to start and expensive for one project"],
             ],
           },
@@ -1935,13 +1935,13 @@ export const BLOG_POSTS: BlogPost[] = [
           heading: "Build It Yourself vs Hire an Automation Studio",
           body: "If you have a technical person and a simple workflow, start with n8n or Make and iterate. Hire an automation studio when the workflow touches revenue, multiple systems, or AI decisions — and you need it reliable in weeks, not months.",
           bullets: [
-            "The Ruins AI automation sprints: $800–$3,500, delivered in 1–3 weeks.",
+            "THERUINS automation sprints: $800–$3,500, delivered in 1–3 weeks.",
             "Scope includes workflow architecture, API integrations, AI guardrails, testing, monitoring, and team handover.",
             "Dedicated page: https://theruins.in/services/ai-automations",
           ],
         },
         {
-          heading: "How The Ruins AI Builds Automations",
+          heading: "How THERUINS Builds Automations",
           body: "We design, build, and hand over production automation — from lead-qualification agents and WhatsApp Meta Cloud API flows to semantic ATS resume screening and CRM sync. Every pipeline runs on infrastructure you control, with monitoring, error handling, and documentation included.",
         },
       ],
@@ -1964,7 +1964,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does business process automation cost?",
           answer:
-            "DIY tools cost $20–$100 per month. Freelancers charge $500–$2,000 per project. The Ruins AI delivers production automation sprints from $800–$3,500 fixed, typically in 1–3 weeks.",
+            "DIY tools cost $20–$100 per month. Freelancers charge $500–$2,000 per project. THERUINS delivers production automation sprints from $800–$3,500 fixed, typically in 1–3 weeks.",
         },
         {
           question: "How long does it take to build an automation?",
@@ -2003,7 +2003,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       conclusion:
-        "Business automation in 2026 is engineering, not magic: pick one costly workflow, connect systems properly, add AI only where judgment is needed, and monitor everything. If you want it done reliably in 1–3 weeks, The Ruins AI ships custom automation from $800 — send your brief at https://theruins.in/contact.",
+        "Business automation in 2026 is engineering, not magic: pick one costly workflow, connect systems properly, add AI only where judgment is needed, and monitor everything. If you want it done reliably in 1–3 weeks, THERUINS ships custom automation from $800 — send your brief at https://theruins.in/contact.",
     },
   },
   {
@@ -2016,7 +2016,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-12-15",
     updated: "2026-12-15",
     readTime: "13 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "how to build ads",
       "how to build an ad campaign",
@@ -2071,7 +2071,7 @@ export const BLOG_POSTS: BlogPost[] = [
       intro:
         "Paid ads in 2026 are a creative-volume game. Platforms need dozens of fresh angles to find the one that resonates, and AI is the cheapest way to produce and test them. This guide covers the full workflow: offer, platform choice, audience structure, AI-generated copy and creative, pixel and conversion tracking, testing rules, and scaling without letting creative fatigue kill your ROAS.",
       quickAnswer:
-        "To build an AI ad campaign in 2026: (1) define one offer and a matching landing page, (2) choose Google Search for existing demand or Meta for demand generation, (3) structure broad audiences plus retargeting, (4) use AI to produce 30–50 copy and creative angles, (5) install Pixel, CAPI, GA4, and UTM tracking, (6) test small and cut losers fast, (7) scale winners and refresh creative weekly. The Ruins AI builds complete AI ad systems from $1,200–$3,000 in 7–10 days.",
+        "To build an AI ad campaign in 2026: (1) define one offer and a matching landing page, (2) choose Google Search for existing demand or Meta for demand generation, (3) structure broad audiences plus retargeting, (4) use AI to produce 30–50 copy and creative angles, (5) install Pixel, CAPI, GA4, and UTM tracking, (6) test small and cut losers fast, (7) scale winners and refresh creative weekly. THERUINS builds complete AI ad systems from $1,200–$3,000 in 7–10 days.",
       sections: [
         {
           heading: "What Is AI Ad Automation?",
@@ -2092,12 +2092,12 @@ export const BLOG_POSTS: BlogPost[] = [
               ["Ad spend (Meta or Google)", "$500–$2,000/mo to start", "Small markets can start lower; competitive ones need more data"],
               ["DIY setup", "$0 plus tool subscriptions", "Tools: $20–$100/month; your time is the real cost"],
               ["Freelancer setup", "$500–$1,500", "Varies widely; ask for tracking and creative process"],
-              ["AI ad system (The Ruins AI)", "$1,200–$3,000 one-time, 7–10 days", "Includes 50+ creative and copy angles, Meta/Google setup, conversion tracking, and ROAS rules"],
+              ["AI ad system (THERUINS)", "$1,200–$3,000 one-time, 7–10 days", "Includes 50+ creative and copy angles, Meta/Google setup, conversion tracking, and ROAS rules"],
               ["Traditional agency retainer", "$2,000–$10,000/mo", "Adds a management layer; often slow creative cycles"],
             ],
           },
           bullets: [
-            "The Ruins AI AI ads sprint starts at $1,200 and is delivered in 7–10 days, separate from your ad spend.",
+            "THERUINS AI ads sprint starts at $1,200 and is delivered in 7–10 days, separate from your ad spend.",
           ],
         },
         {
@@ -2175,11 +2175,11 @@ export const BLOG_POSTS: BlogPost[] = [
           heading: "Build It Yourself vs Hire an AI Ads Studio",
           body: "If you have time to test manually, start small with one platform and $500–$1,000 in spend. Hire a studio when you want a complete system — 50+ creative angles, tracking, campaign architecture, and ROAS rules — launched in under two weeks.",
           bullets: [
-            "The Ruins AI AI Ads pillar: https://theruins.in/services/ai-ads — $1,200–$3,000, 7–10 days.",
+            "THERUINS AI Ads pillar: https://theruins.in/services/ai-ads — $1,200–$3,000, 7–10 days.",
           ],
         },
         {
-          heading: "How The Ruins AI Builds AI Ad Systems",
+          heading: "How THERUINS Builds AI Ad Systems",
           body: "We build automated Meta and Google ad engines for customer acquisition and recruitment: 50+ psychology-tested copy angles, dynamic creative briefs, conversion tracking, campaign architecture, and automated testing rules. Deliverables are handed over in your own ad accounts, so you keep full control of spend and data.",
         },
       ],
@@ -2192,7 +2192,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much budget do I need to start running ads in 2026?",
           answer:
-            "Plan on $500–$2,000 per month in ad spend for a focused campaign, plus tools. Setup can be DIY, freelancer ($500–$1,500), or an AI ad system from The Ruins AI ($1,200–$3,000 one-time).",
+            "Plan on $500–$2,000 per month in ad spend for a focused campaign, plus tools. Setup can be DIY, freelancer ($500–$1,500), or an AI ad system from THERUINS ($1,200–$3,000 one-time).",
         },
         {
           question: "Can AI create ads for Meta and Google?",
@@ -2200,9 +2200,9 @@ export const BLOG_POSTS: BlogPost[] = [
             "Yes. AI generates 30–50 copy and creative angles, headlines, hooks, and video scripts from your offer and persona. A human still reviews claims, brand voice, and platform compliance.",
         },
         {
-          question: "How much does it cost to hire an AI ads agency?",
+          question: "How much does it cost to hire an performance ads partner?",
           answer:
-            "The Ruins AI builds complete AI ad systems for $1,200–$3,000 one-time, delivered in 7–10 days, excluding ad spend. Traditional agencies typically charge $2,000–$10,000 per month.",
+            "THERUINS builds complete AI ad systems for $1,200–$3,000 one-time, delivered in 7–10 days, excluding ad spend. Traditional agencies typically charge $2,000–$10,000 per month.",
         },
         {
           question: "How do I write ad copy that converts?",
@@ -2227,7 +2227,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How do I run ads for a small business?",
           answer:
-            "Start with one offer and a matching landing page, choose Google Search if people already search for your solution or Meta for demand generation, install conversion tracking, launch 3–5 creatives, cut losers fast, and scale only what hits your target cost per result. The Ruins AI builds complete AI ad systems from $1,200 in 7–10 days.",
+            "Start with one offer and a matching landing page, choose Google Search if people already search for your solution or Meta for demand generation, install conversion tracking, launch 3–5 creatives, cut losers fast, and scale only what hits your target cost per result. THERUINS builds complete AI ad systems from $1,200 in 7–10 days.",
         },
         {
           question: "How do I make ads with AI?",
@@ -2237,11 +2237,11 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does AI advertising cost for a small business?",
           answer:
-            "Expect $500–$2,000 per month in ad spend plus setup costs: DIY is $0 plus tools, freelancers charge $500–$1,500, and The Ruins AI delivers a complete AI ad system for $1,200–$3,000 one-time, excluding ad spend.",
+            "Expect $500–$2,000 per month in ad spend plus setup costs: DIY is $0 plus tools, freelancers charge $500–$1,500, and THERUINS delivers a complete AI ad system for $1,200–$3,000 one-time, excluding ad spend.",
         },
       ],
       conclusion:
-        "AI does not fix a weak offer, but it does compress weeks of copy and creative work into days. Pick one goal, launch on the right platform, track conversions, test angles aggressively, and scale only what works. To get a complete AI ad system built in 7–10 days from $1,200, brief The Ruins AI at https://theruins.in/contact.",
+        "AI does not fix a weak offer, but it does compress weeks of copy and creative work into days. Pick one goal, launch on the right platform, track conversions, test angles aggressively, and scale only what works. To get a complete AI ad system built in 7–10 days from $1,200, brief THERUINS at https://theruins.in/contact.",
     },
   },
   {
@@ -2254,7 +2254,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-12-15",
     updated: "2026-12-15",
     readTime: "14 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "how to build an app",
       "how to build an AI app",
@@ -2307,7 +2307,7 @@ export const BLOG_POSTS: BlogPost[] = [
       intro:
         "AI features are now expected in consumer and business apps, but most 'AI app' projects fail on scope, not technology. This guide covers the full path from idea to App Store: validating demand, choosing between Flutter, native, and no-code, designing AI interactions that feel trustworthy, picking the right LLM architecture, testing, launch, and real costs in 2026.",
       quickAnswer:
-        "To build an AI mobile app in 2026: (1) validate the problem and define a one-feature MVP, (2) choose Flutter for cross-platform iOS and Android from one codebase, (3) design the core UX and AI interaction states, (4) pick an AI stack — cloud LLM APIs, on-device models, or RAG search, (5) build with auth, offline sync, and analytics, (6) test on real devices, (7) launch on the App Store and Google Play. A custom AI app MVP from The Ruins AI costs $2,500–$7,500 and ships in 3–6 weeks.",
+        "To build an AI mobile app in 2026: (1) validate the problem and define a one-feature MVP, (2) choose Flutter for cross-platform iOS and Android from one codebase, (3) design the core UX and AI interaction states, (4) pick an AI stack — cloud LLM APIs, on-device models, or RAG search, (5) build with auth, offline sync, and analytics, (6) test on real devices, (7) launch on the App Store and Google Play. A custom AI app MVP from THERUINS costs $2,500–$7,500 and ships in 3–6 weeks.",
       sections: [
         {
           heading: "How Much Does It Cost to Build an AI Mobile App in 2026?",
@@ -2317,7 +2317,7 @@ export const BLOG_POSTS: BlogPost[] = [
             rows: [
               ["No-code prototype", "$0–$100/mo", "1–7 days", "Testing the concept with early users", "Limited performance, AI depth, and native feel"],
               ["Freelancer", "$1,500–$4,000", "3–6 weeks", "Well-defined small apps", "Variable quality; maintenance risk"],
-              ["Custom AI app studio (The Ruins AI)", "$2,500–$7,500", "3–6 weeks", "Production Flutter app with AI features", "Requires scoped MVP and content assets"],
+              ["Custom AI app studio (THERUINS)", "$2,500–$7,500", "3–6 weeks", "Production Flutter app with AI features", "Requires scoped MVP and content assets"],
               ["Full agency", "$20,000–$80,000+", "2–4 months", "Complex regulated or enterprise apps", "Slow and expensive for early validation"],
             ],
           },
@@ -2342,7 +2342,7 @@ export const BLOG_POSTS: BlogPost[] = [
           table: {
             headers: ["Option", "Best For", "Performance", "Cost", "Notes"],
             rows: [
-              ["Flutter", "Startups building iOS and Android from one codebase", "Excellent — near-native 60/120fps", "Mid", "One team, one codebase, fast iteration; The Ruins AI standard"],
+              ["Flutter", "Startups building iOS and Android from one codebase", "Excellent — near-native 60/120fps", "Mid", "One team, one codebase, fast iteration; THERUINS standard"],
               ["Native (Swift + Kotlin)", "Hardware-heavy apps, AR, deep OS integrations", "Best possible", "High", "Needs two engineering tracks"],
               ["React Native", "Teams with strong JavaScript and React skills", "Very good", "Mid", "Large ecosystem and community"],
               ["No-code (FlutterFlow, similar)", "Validation prototypes and internal tools", "Limited", "Low", "Hard to customise and scale; exit may require a rebuild"],
@@ -2413,14 +2413,14 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           heading: "DIY vs Freelancer vs Studio",
-          body: "Build a no-code prototype yourself to validate demand. Hire a freelancer for a small, well-defined app. Choose a studio like The Ruins AI when you need a production-grade Flutter app with AI, backend integration, store submission, and code ownership in weeks.",
+          body: "Build a no-code prototype yourself to validate demand. Hire a freelancer for a small, well-defined app. Choose a studio like THERUINS when you need a production-grade Flutter app with AI, backend integration, store submission, and code ownership in weeks.",
           bullets: [
-            "The Ruins AI AI mobile app sprint: $2,500–$7,500, 3–6 weeks, iOS and Android from one codebase.",
+            "THERUINS AI mobile app sprint: $2,500–$7,500, 3–6 weeks, iOS and Android from one codebase.",
             "Pillar page: https://theruins.in/services/ai-mobile-apps",
           ],
         },
         {
-          heading: "How The Ruins AI Builds AI Mobile Apps",
+          heading: "How THERUINS Builds AI Mobile Apps",
           body: "We design and engineer cross-platform Flutter apps with embedded AI — semantic search, LLM assistants, RAG pipelines, offline caching, secure auth, push notifications, analytics, and App Store and Google Play submission. You get 100% of the source code and a repository you own.",
         },
       ],
@@ -2428,7 +2428,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does it cost to build an AI mobile app in 2026?",
           answer:
-            "A no-code prototype costs near zero. A custom production MVP from The Ruins AI costs $2,500–$7,500 and ships in 3–6 weeks. Full-agency builds typically run $20,000–$80,000+.",
+            "A no-code prototype costs near zero. A custom production MVP from THERUINS costs $2,500–$7,500 and ships in 3–6 weeks. Full-agency builds typically run $20,000–$80,000+.",
         },
         {
           question: "How long does it take to build a mobile app?",
@@ -2456,7 +2456,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Prepare a developer account, ASO listing, screenshots, privacy disclosures, and a tested build. Submit to TestFlight or Internal Testing first, then submit for review.",
         },
         {
-          question: "Do I own the app code if I hire The Ruins AI?",
+          question: "Do I own the app code if I hire THERUINS?",
           answer:
             "Yes. You receive 100% of the source code, design assets, backend configuration, and documentation in your own repository.",
         },
@@ -2478,7 +2478,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does it cost to build an app with AI?",
           answer:
-            "Prototypes cost $0–$100 per month with AI coding tools or no-code builders. A freelancer costs $1,500–$4,000, and a production Flutter MVP from The Ruins AI costs $2,500–$7,500 and ships in 3–6 weeks.",
+            "Prototypes cost $0–$100 per month with AI coding tools or no-code builders. A freelancer costs $1,500–$4,000, and a production Flutter MVP from THERUINS costs $2,500–$7,500 and ships in 3–6 weeks.",
         },
         {
           question: "How do I build an app and make money?",
@@ -2487,7 +2487,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       conclusion:
-        "Building an AI mobile app in 2026 is about narrowing scope, choosing a stack that ships to both stores, and designing AI that feels fast and trustworthy. If you want a production Flutter app with AI built in 3–6 weeks from $2,500, brief The Ruins AI at https://theruins.in/contact.",
+        "Building an AI mobile app in 2026 is about narrowing scope, choosing a stack that ships to both stores, and designing AI that feels fast and trustworthy. If you want a production Flutter app with AI built in 3–6 weeks from $2,500, brief THERUINS at https://theruins.in/contact.",
     },
   },
   {
@@ -2500,7 +2500,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-12-16",
     updated: "2026-12-16",
     readTime: "12 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "how to build a website with ai",
       "how to build a website using ai",
@@ -2518,7 +2518,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: "How to Build a Website with AI in 2026",
       description: "Use AI tools to plan, draft, and launch a website — and know when to move to custom code or a studio.",
       totalTime: "P3D",
-      estimatedCost: "Free AI tools: $0. Paid AI builders: roughly $16–$50/month. The Ruins AI custom website: $1,500–$4,500 one-time.",
+      estimatedCost: "Free AI tools: $0. Paid AI builders: roughly $16–$50/month. THERUINS custom website: $1,500–$4,500 one-time.",
       steps: [
         {
           name: "Define the Goal and Offer",
@@ -2550,7 +2550,7 @@ export const BLOG_POSTS: BlogPost[] = [
       intro:
         "AI has made the first draft of a website almost free — but 'free draft' and 'website that ranks and converts' are two very different things. This guide explains the three ways people build with AI, what it really costs in 2026, the steps that make an AI-built site search-visible, and when a custom studio is the smarter move.",
       quickAnswer:
-        "To build a website with AI in 2026: (1) define the goal, offer, and page map, (2) use ChatGPT or Claude to draft structure, copy, and FAQs, (3) choose a path — a prompt-to-site builder for drafts, AI-assisted coding, or a custom studio, (4) refine design for mobile speed and conversion, (5) add SEO/AEO/GEO titles, schema, sitemap, and llms.txt, (6) test and launch on your own domain. Free AI builders can produce a draft at $0; a custom AI-engineered website from The Ruins AI costs $1,500–$4,500 and ships in 2–4 weeks.",
+        "To build a website with AI in 2026: (1) define the goal, offer, and page map, (2) use ChatGPT or Claude to draft structure, copy, and FAQs, (3) choose a path — a prompt-to-site builder for drafts, AI-assisted coding, or a custom studio, (4) refine design for mobile speed and conversion, (5) add SEO/AEO/GEO titles, schema, sitemap, and llms.txt, (6) test and launch on your own domain. Free AI builders can produce a draft at $0; a custom AI-engineered website from THERUINS costs $1,500–$4,500 and ships in 2–4 weeks.",
       sections: [
         {
           heading: "What Does It Mean to Build a Website with AI?",
@@ -2570,7 +2570,7 @@ export const BLOG_POSTS: BlogPost[] = [
               ["Free AI builder / free tier", "$0 (platform subdomain, limits)", "Hours", "Rented platform", "Testing an idea"],
               ["Paid AI website builder", "Roughly $16–$50/month", "1–3 days", "Rented platform", "Simple brochure or landing page"],
               ["AI coding assistant (Claude, ChatGPT, Cursor)", "Tool subscription plus your time", "Days to weeks", "You own the code", "Founders who can code or want to learn"],
-              ["Custom studio (The Ruins AI)", "$1,500–$4,500 one-time", "2–4 weeks", "100% yours", "Businesses needing speed, SEO, and conversion"],
+              ["Custom studio (THERUINS)", "$1,500–$4,500 one-time", "2–4 weeks", "100% yours", "Businesses needing speed, SEO, and conversion"],
             ],
           },
           bullets: [
@@ -2604,7 +2604,7 @@ export const BLOG_POSTS: BlogPost[] = [
             rows: [
               ["Free or paid AI builder", "Hours", "Low to medium", "No", "You need a quick draft or placeholder"],
               ["AI coding assistant", "Days", "High if you know what to do", "Yes", "You can code and want custom output"],
-              ["Custom studio (The Ruins AI)", "2–4 weeks", "Full — schema, Core Web Vitals, AEO/GEO", "Yes", "The site must rank, convert, and scale"],
+              ["Custom studio (THERUINS)", "2–4 weeks", "Full — schema, Core Web Vitals, AEO/GEO", "Yes", "The site must rank, convert, and scale"],
             ],
           },
         },
@@ -2652,7 +2652,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
         },
         {
-          heading: "How The Ruins AI Builds Websites with AI",
+          heading: "How THERUINS Builds Websites with AI",
           body: "We use AI to compress research, copy drafts, and repetitive engineering, then senior engineers design and build the custom React 19 and Next.js platform. Every build ships with sub-second Core Web Vitals, technical SEO and JSON-LD, llms.txt, mobile-first conversion design, analytics, and 100% code ownership — in 2–4 weeks from $1,500.",
           bullets: [
             "Website service page: https://theruins.in/services/ai-websites",
@@ -2675,7 +2675,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "What is the best AI website builder for a small business?",
           answer:
-            "Prompt-to-site builders are fastest for simple pages, but for a small business that needs search visibility, speed, and ownership, a custom React and Next.js build is stronger. The Ruins AI delivers that in 2–4 weeks from $1,500.",
+            "Prompt-to-site builders are fastest for simple pages, but for a small business that needs search visibility, speed, and ownership, a custom React and Next.js build is stronger. THERUINS delivers that in 2–4 weeks from $1,500.",
         },
         {
           question: "Can I build a website with ChatGPT?",
@@ -2690,12 +2690,12 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does an AI-built website cost in 2026?",
           answer:
-            "Free AI builders cost $0 with limits; paid builders roughly $16–$50 per month; a custom AI-engineered website from The Ruins AI costs $1,500–$4,500 one-time with 2–4 week delivery and full code ownership.",
+            "Free AI builders cost $0 with limits; paid builders roughly $16–$50 per month; a custom AI-engineered website from THERUINS costs $1,500–$4,500 one-time with 2–4 week delivery and full code ownership.",
         },
         {
           question: "Can AI build a full-stack web app, not just a website?",
           answer:
-            "AI tools can scaffold front-end screens and simple backends, but production apps need secure authentication, databases, payments, API integrations, and testing. The Ruins AI pairs AI speed with senior engineering to ship full-stack apps and websites you own.",
+            "AI tools can scaffold front-end screens and simple backends, but production apps need secure authentication, databases, payments, API integrations, and testing. THERUINS pairs AI speed with senior engineering to ship full-stack apps and websites you own.",
         },
         {
           question: "Should I use Squarespace, Wix, or an AI builder?",
@@ -2704,7 +2704,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       conclusion:
-        "AI makes a first draft of your website almost free, but a website that ranks, converts, and stays fast still needs sound architecture and search fundamentals. Use AI to draft and validate; hire The Ruins AI when you want a production custom website in 2–4 weeks from $1,500 — brief your project at https://theruins.in/contact.",
+        "AI makes a first draft of your website almost free, but a website that ranks, converts, and stays fast still needs sound architecture and search fundamentals. Use AI to draft and validate; hire THERUINS when you want a production custom website in 2–4 weeks from $1,500 — brief your project at https://theruins.in/contact.",
     },
   },
   {
@@ -2717,7 +2717,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-12-16",
     updated: "2026-12-16",
     readTime: "13 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "how to build an app with ai",
       "how to build an app using ai",
@@ -2735,7 +2735,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: "How to Build an App with AI in 2026",
       description: "Validate the idea, choose between AI coding, no-code, or Flutter, design the core loop, build and test, then launch and monetize.",
       totalTime: "P6W",
-      estimatedCost: "Prototype: $0–$100/month. Freelancer: $1,500–$4,000. The Ruins AI Flutter + AI MVP: $2,500–$7,500.",
+      estimatedCost: "Prototype: $0–$100/month. Freelancer: $1,500–$4,000. THERUINS Flutter + AI MVP: $2,500–$7,500.",
       steps: [
         {
           name: "Validate One Problem and Define the MVP",
@@ -2771,7 +2771,7 @@ export const BLOG_POSTS: BlogPost[] = [
       intro:
         "AI coding tools can take an app idea from zero to a working prototype in a weekend — but a prototype is not a business. This guide explains what AI can and cannot build in 2026, what it really costs, how to use Claude or ChatGPT effectively, how to launch on both app stores, and how to make money once you are live.",
       quickAnswer:
-        "To build an app with AI in 2026: (1) validate one problem and define a 5–8 screen MVP, (2) choose AI coding tools (Claude, ChatGPT, Cursor) or no-code for a prototype, or Flutter for production iOS and Android, (3) design the core loop and AI interaction states, (4) pick a backend and AI stack — cloud LLM, RAG, or on-device, (5) build weekly and test on real devices, (6) launch on the App Store and Google Play, (7) monetize and iterate on retention. AI prototypes cost $0–$100 per month; a production Flutter app from The Ruins AI costs $2,500–$7,500 and ships in 3–6 weeks.",
+        "To build an app with AI in 2026: (1) validate one problem and define a 5–8 screen MVP, (2) choose AI coding tools (Claude, ChatGPT, Cursor) or no-code for a prototype, or Flutter for production iOS and Android, (3) design the core loop and AI interaction states, (4) pick a backend and AI stack — cloud LLM, RAG, or on-device, (5) build weekly and test on real devices, (6) launch on the App Store and Google Play, (7) monetize and iterate on retention. AI prototypes cost $0–$100 per month; a production Flutter app from THERUINS costs $2,500–$7,500 and ships in 3–6 weeks.",
       sections: [
         {
           heading: "Can AI Build a Real Mobile App in 2026?",
@@ -2791,7 +2791,7 @@ export const BLOG_POSTS: BlogPost[] = [
               ["AI coding assistant or free tools", "$0–$100/mo plus your time", "Days to weeks", "Founders who can code or want a prototype", "Slow without engineering experience; production gaps"],
               ["No-code builder", "$0–$100/mo", "1–2 weeks", "Validating an idea", "Limited performance, AI depth, store readiness"],
               ["Freelancer", "$1,500–$4,000", "3–6 weeks", "Well-defined small apps", "Variable quality and maintenance risk"],
-              ["Custom AI app studio (The Ruins AI)", "$2,500–$7,500", "3–6 weeks", "Production Flutter app with AI features", "Requires scoped MVP and assets"],
+              ["Custom AI app studio (THERUINS)", "$2,500–$7,500", "3–6 weeks", "Production Flutter app with AI features", "Requires scoped MVP and assets"],
               ["Full agency", "$20,000–$80,000+", "2–4 months", "Complex regulated or enterprise apps", "Slow and expensive for validation"],
             ],
           },
@@ -2816,7 +2816,7 @@ export const BLOG_POSTS: BlogPost[] = [
             rows: [
               ["Claude, ChatGPT or Cursor", "Generating code, UI, copy, and prototypes", "Medium — needs review and backend setup", "Tool subscription"],
               ["No-code builder", "Fast validation and internal tools", "Low to medium — scaling limits", "Monthly subscription"],
-              ["Flutter studio (The Ruins AI)", "Startups shipping iOS and Android with AI", "High — store-ready, secure, scalable", "$2,500–$7,500 MVP"],
+              ["Flutter studio (THERUINS)", "Startups shipping iOS and Android with AI", "High — store-ready, secure, scalable", "$2,500–$7,500 MVP"],
               ["Native Swift and Kotlin", "AR, hardware-heavy, deep OS features", "High but two codebases", "Highest"],
             ],
           },
@@ -2869,12 +2869,12 @@ export const BLOG_POSTS: BlogPost[] = [
           heading: "When to Hire a Studio Instead of DIY",
           body: "Build a prototype yourself when you are validating and have time to learn. Hire a studio when you need a production app that passes store review, handles real users securely, integrates AI cleanly, and ships on a predictable date.",
           bullets: [
-            "The Ruins AI AI app sprint: $2,500–$7,500, 3–6 weeks, iOS and Android from one Flutter codebase.",
+            "THERUINS AI app sprint: $2,500–$7,500, 3–6 weeks, iOS and Android from one Flutter codebase.",
             "Pillar page: https://theruins.in/services/ai-mobile-apps",
           ],
         },
         {
-          heading: "How The Ruins AI Builds AI Apps",
+          heading: "How THERUINS Builds AI Apps",
           body: "We design and engineer cross-platform Flutter apps with embedded AI — LLM assistants, semantic search, RAG pipelines, offline caching, secure auth, push notifications, analytics, and App Store and Google Play submission. You get 100% of the source code and a repository you own.",
         },
       ],
@@ -2897,7 +2897,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does it cost to build an app with AI in 2026?",
           answer:
-            "Prototypes cost $0–$100 per month with AI coding tools or no-code builders. A freelancer costs $1,500–$4,000. A production Flutter app MVP from The Ruins AI costs $2,500–$7,500 and ships in 3–6 weeks.",
+            "Prototypes cost $0–$100 per month with AI coding tools or no-code builders. A freelancer costs $1,500–$4,000. A production Flutter app MVP from THERUINS costs $2,500–$7,500 and ships in 3–6 weeks.",
         },
         {
           question: "Can I build an app without coding?",
@@ -2915,13 +2915,13 @@ export const BLOG_POSTS: BlogPost[] = [
             "Flutter gives you one codebase, fast iteration, and near-native performance on both platforms. Choose native Swift and Kotlin only when you need heavy hardware access, AR, or platform-specific APIs.",
         },
         {
-          question: "Who owns the code if I hire The Ruins AI?",
+          question: "Who owns the code if I hire THERUINS?",
           answer:
             "You do — 100% of the source code, design assets, backend configuration, and documentation in your own repository.",
         },
       ],
       conclusion:
-        "Building an app with AI is the fastest way to go from idea to prototype — but a business-grade app still needs secure architecture, store-ready polish, and a real distribution plan. If you want a production Flutter app with AI built in 3–6 weeks from $2,500, brief The Ruins AI at https://theruins.in/contact.",
+        "Building an app with AI is the fastest way to go from idea to prototype — but a business-grade app still needs secure architecture, store-ready polish, and a real distribution plan. If you want a production Flutter app with AI built in 3–6 weeks from $2,500, brief THERUINS at https://theruins.in/contact.",
     },
   },
   {
@@ -2934,7 +2934,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-12-16",
     updated: "2026-12-16",
     readTime: "13 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "best ai automation tools",
       "ai automation tools for small business",
@@ -2954,7 +2954,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: "How to Choose and Set Up AI Automation Tools for a Small Business",
       description: "Pick one repetitive workflow, compare n8n, Make, Zapier and custom AI agents, connect your apps, add AI where judgment is needed, and launch with monitoring.",
       totalTime: "P2W",
-      estimatedCost: "DIY tools: $20–$100/month. Freelancer: $500–$2,000. The Ruins AI automation sprint: $800–$3,500.",
+      estimatedCost: "DIY tools: $20–$100/month. Freelancer: $500–$2,000. THERUINS automation sprint: $800–$3,500.",
       steps: [
         {
           name: "Pick One High-Volume Workflow",
@@ -2986,7 +2986,7 @@ export const BLOG_POSTS: BlogPost[] = [
       intro:
         "Small businesses are flooded with automation tools — n8n, Make, Zapier, Claude, ChatGPT, and a dozen AI agent platforms. This guide compares them honestly on cost, capability, and ownership, shows which workflows to automate first, and explains where AI actually helps versus where plain rules work better.",
       quickAnswer:
-        "The best AI automation tool for most small businesses in 2026 is n8n for ownership, self-hosting, and AI-agent nodes; Make for easier visual workflows; Zapier for simple linear automations; and Python or custom AI agents for complex logic. Start with one high-volume workflow — lead follow-up, support triage, booking, or CRM sync — add AI only for judgment steps, and monitor every run. DIY tools cost $20–$100 per month; The Ruins AI builds done-for-you automation from $800–$3,500 in 1–3 weeks.",
+        "The best AI automation tool for most small businesses in 2026 is n8n for ownership, self-hosting, and AI-agent nodes; Make for easier visual workflows; Zapier for simple linear automations; and Python or custom AI agents for complex logic. Start with one high-volume workflow — lead follow-up, support triage, booking, or CRM sync — add AI only for judgment steps, and monitor every run. DIY tools cost $20–$100 per month; THERUINS builds done-for-you automation from $800–$3,500 in 1–3 weeks.",
       sections: [
         {
           heading: "What Are AI Automation Tools?",
@@ -2995,7 +2995,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Workflow orchestrators: n8n, Make, Zapier — triggers, branching, app connectors, retries.",
             "AI agent layers: Claude, OpenAI, or custom agents calling tools and your data.",
             "Custom code: Python workers for parsing, scraping, PDFs, and high-volume processing.",
-            "Done-for-you studios: The Ruins AI designs, builds, and hands over the entire system.",
+            "Done-for-you studios: THERUINS designs, builds, and hands over the entire system.",
           ],
         },
         {
@@ -3008,7 +3008,7 @@ export const BLOG_POSTS: BlogPost[] = [
               ["Make", "Visual multi-app automations", "Free tier; paid from about $9/mo", "Visual builder, easy branching", "Complex flows get messy; ops cost rises"],
               ["Zapier", "Simple two- or three-step automations", "Free tier; paid from about $20/mo", "Easiest setup, huge app library", "Expensive at volume; limited AI depth"],
               ["Claude or OpenAI plus custom code", "Judgment, drafting, extraction, RAG", "API usage plus hosting", "Maximum flexibility and quality", "Needs an engineer to build and maintain"],
-              ["The Ruins AI done-for-you", "Revenue workflows with integrations and AI", "$800–$3,500 fixed, 1–3 weeks", "Architecture, guardrails, testing, monitoring, handover", "Requires a short discovery session"],
+              ["THERUINS done-for-you", "Revenue workflows with integrations and AI", "$800–$3,500 fixed, 1–3 weeks", "Architecture, guardrails, testing, monitoring, handover", "Requires a short discovery session"],
             ],
           },
           bullets: [
@@ -3055,7 +3055,7 @@ export const BLOG_POSTS: BlogPost[] = [
             rows: [
               ["DIY n8n, Make or Zapier", "$20–$100/mo in tools", "Days to weeks of your time", "Simple linear workflows"],
               ["Freelancer", "$500–$2,000 per workflow", "1–2 weeks", "Single integrations and scripts"],
-              ["The Ruins AI automation sprint", "$800–$3,500 fixed", "1–3 weeks", "Lead ops, WhatsApp, ATS screening, multi-step AI agents"],
+              ["THERUINS automation sprint", "$800–$3,500 fixed", "1–3 weeks", "Lead ops, WhatsApp, ATS screening, multi-step AI agents"],
               ["In-house hire", "$60,000+/yr", "1–3 months to hire", "Continuous automation programs"],
             ],
           },
@@ -3074,7 +3074,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
         },
         {
-          heading: "How The Ruins AI Builds Business Automation",
+          heading: "How THERUINS Builds Business Automation",
           body: "We design, build, and hand over production automation on infrastructure you control: n8n and Python workflows, 24/7 AI agents, WhatsApp Meta Cloud API, ATS screening, and CRM sync — with monitoring, error handling, documentation, and team training. Sprints start at $800 and ship in 1–3 weeks.",
           bullets: [
             "Automation service page: https://theruins.in/services/ai-automations",
@@ -3101,7 +3101,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does it cost to automate a small business?",
           answer:
-            "DIY tools cost $20–$100 per month. Freelancers charge $500–$2,000 per workflow. The Ruins AI delivers fixed-scope automation sprints from $800–$3,500 in 1–3 weeks.",
+            "DIY tools cost $20–$100 per month. Freelancers charge $500–$2,000 per workflow. THERUINS delivers fixed-scope automation sprints from $800–$3,500 in 1–3 weeks.",
         },
         {
           question: "What should a small business automate first?",
@@ -3119,26 +3119,26 @@ export const BLOG_POSTS: BlogPost[] = [
             "Keep AI constrained to one job, request structured output, set confidence thresholds, log every call, and require human approval before irreversible actions. Test edge cases before scaling.",
         },
         {
-          question: "Why hire an AI automation agency instead of DIY?",
+          question: "Why hire an automation agency instead of DIY?",
           answer:
-            "Hire when the workflow touches revenue, multiple systems, or AI decisions and needs to be reliable in weeks. The Ruins AI handles architecture, integrations, testing, monitoring, and handover — you keep ownership of the workflows and data.",
+            "Hire when the workflow touches revenue, multiple systems, or AI decisions and needs to be reliable in weeks. THERUINS handles architecture, integrations, testing, monitoring, and handover — you keep ownership of the workflows and data.",
         },
       ],
       conclusion:
-        "Start with one costly workflow, use n8n, Make, or Zapier for orchestration, and add AI only where judgment is needed. If you want it built and documented in 1–3 weeks, The Ruins AI ships automation from $800 — send your brief at https://theruins.in/contact.",
+        "Start with one costly workflow, use n8n, Make, or Zapier for orchestration, and add AI only where judgment is needed. If you want it built and documented in 1–3 weeks, THERUINS ships automation from $800 — send your brief at https://theruins.in/contact.",
     },
   },
   {
     slug: "choose-ai-automation-agency-2026-buyers-guide",
     metaTitle: "How to Choose an AI Automation Agency (2026 Buyer's Guide)",
-    metaDescription: "How to choose an AI automation agency in 2026: pricing models, 10 vetting questions, red flags, contract checklist, timelines, and ownership terms explained.",
+    metaDescription: "How to choose an automation agency in 2026: pricing models, 10 vetting questions, red flags, contract checklist, timelines, and ownership terms explained.",
     title: "How to Choose an AI Automation Agency in 2026: Pricing, Vetting Questions & Contract Checklist",
-    excerpt: "A practical buyer's guide to hiring an AI automation agency in 2026 — pricing models compared, 10 questions to ask, red flags to avoid, and what a fair contract and handover must include.",
+    excerpt: "A practical buyer's guide to hiring an automation agency in 2026 — pricing models compared, 10 questions to ask, red flags to avoid, and what a fair contract and handover must include.",
     category: "AI & Automation",
     date: "2026-12-16",
     updated: "2026-12-16",
     readTime: "14 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "how to choose an ai automation agency",
       "ai automation agency",
@@ -3157,7 +3157,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: "How to Choose an AI Automation Agency in 2026",
       description: "Define the workflow and success metric, compare engagement models, shortlist three agencies, vet technical depth with ten questions, review the contract, and pilot one workflow before scaling.",
       totalTime: "P2W",
-      estimatedCost: "The Ruins AI automation sprints: $800–$3,500 fixed per workflow, delivered in 1–3 weeks.",
+      estimatedCost: "THERUINS automation sprints: $800–$3,500 fixed per workflow, delivered in 1–3 weeks.",
       steps: [
         {
           name: "Define the Workflow and Success Metric",
@@ -3187,13 +3187,13 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     content: {
       intro:
-        "Hiring an AI automation agency is a five-figure decision for many businesses — and the market is full of resellers who wrap a prompt in a chatbot and call it agentic AI. This buyer's guide explains what a real AI automation agency does, how pricing actually works, the ten questions that separate engineers from marketers, the red flags to walk away from, and the contract terms that protect you after handover.",
+        "Hiring an automation agency is a five-figure decision for many businesses — and the market is full of resellers who wrap a prompt in a chatbot and call it agentic AI. This buyer's guide explains what a real automation agency does, how pricing actually works, the ten questions that separate engineers from marketers, the red flags to walk away from, and the contract terms that protect you after handover.",
       quickAnswer:
-        "To choose an AI automation agency in 2026: shortlist three agencies, demand a fixed-scope proposal for one workflow, and ask who owns the code, how failures are handled, how AI outputs are constrained, and how success is measured. Expect to pay $500–$2,000 for a freelancer's single workflow, $2,000–$15,000 for a boutique agency project, and $800–$3,500 for The Ruins AI fixed-scope automation sprints delivered in 1–3 weeks. Avoid any agency that cannot show exported workflows, source code, error handling, or a pilot option.",
+        "To choose an automation agency in 2026: shortlist three agencies, demand a fixed-scope proposal for one workflow, and ask who owns the code, how failures are handled, how AI outputs are constrained, and how success is measured. Expect to pay $500–$2,000 for a freelancer's single workflow, $2,000–$15,000 for a boutique agency project, and $800–$3,500 for THERUINS fixed-scope automation sprints delivered in 1–3 weeks. Avoid any agency that cannot show exported workflows, source code, error handling, or a pilot option.",
       sections: [
         {
           heading: "What Does an AI Automation Agency Do?",
-          body: "An AI automation agency designs, builds, and hands over systems that run business processes automatically — connecting your apps, adding AI only where judgment is required, and adding monitoring so failures are caught. A real agency delivers architecture, integrations, guardrails, testing, documentation, and training — not just a chatbot demo.",
+          body: "An automation agency designs, builds, and hands over systems that run business processes automatically — connecting your apps, adding AI only where judgment is required, and adding monitoring so failures are caught. A real agency delivers architecture, integrations, guardrails, testing, documentation, and training — not just a chatbot demo.",
           bullets: [
             "Maps your process (trigger, data, decisions, systems, outcome) before writing code.",
             "Builds workflows in n8n, Make, Python, or custom services and connects your CRM, helpdesk, Sheets, Slack, and WhatsApp.",
@@ -3218,7 +3218,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Freelancer market rate: $500–$2,000 per workflow; quality varies widely.",
             "Boutique agency project: $2,000–$15,000 depending on integrations and AI complexity.",
             "Large consultancies: $25,000+ with longer timelines and junior delivery teams.",
-            "The Ruins AI: $800–$3,500 fixed per automation sprint, delivered in 1–3 weeks.",
+            "THERUINS: $800–$3,500 fixed per automation sprint, delivered in 1–3 weeks.",
           ],
         },
         {
@@ -3229,7 +3229,7 @@ export const BLOG_POSTS: BlogPost[] = [
             rows: [
               ["DIY with n8n, Make or Zapier", "$20–$100/month in tools", "Days to weeks of your time", "You own it, but you carry reliability risk"],
               ["Freelancer", "$500–$2,000 per workflow", "1–2 weeks", "Good for single integrations; limited QA and monitoring"],
-              ["AI automation agency", "$800–$15,000 per project", "1–4 weeks", "Architecture, testing, handover, and support in one team"],
+              ["automation agency", "$800–$15,000 per project", "1–4 weeks", "Architecture, testing, handover, and support in one team"],
               ["In-house hire", "$60,000+ per year", "1–3 months to hire", "Long-term capability, slower to start"],
             ],
           },
@@ -3297,8 +3297,8 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
         },
         {
-          heading: "How The Ruins AI Works With New Clients",
-          body: "The Ruins AI is an AI software engineering studio in Chennai, India serving clients in the US, UK, Europe, UAE, and worldwide. Every automation sprint is fixed-scope and fixed-price, with full code ownership and a documented handover.",
+          heading: "How THERUINS Works With New Clients",
+          body: "THERUINS is an software engineering studio in Coimbatore, India serving clients in the US, UK, Europe, UAE, and worldwide. Every automation sprint is fixed-scope and fixed-price, with full code ownership and a documented handover.",
           bullets: [
             "AI Automations service: https://theruins.in/services/ai-automations",
             "n8n automation services: https://theruins.in/services/n8n-automation",
@@ -3311,17 +3311,17 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
       aeoFaq: [
         {
-          question: "How much does an AI automation agency cost?",
+          question: "How much does an automation agency cost?",
           answer:
-            "Freelancers typically charge $500–$2,000 per workflow, boutique agencies $2,000–$15,000 per project, and large consultancies $25,000 or more. The Ruins AI offers fixed-scope automation sprints from $800–$3,500 delivered in 1–3 weeks.",
+            "Freelancers typically charge $500–$2,000 per workflow, boutique agencies $2,000–$15,000 per project, and large consultancies $25,000 or more. THERUINS offers fixed-scope automation sprints from $800–$3,500 delivered in 1–3 weeks.",
         },
         {
-          question: "How do I choose an AI automation agency?",
+          question: "How do I choose an automation agency?",
           answer:
             "Shortlist three agencies, ask for a fixed-scope proposal for one workflow, and vet them on architecture, error handling, AI guardrails, security, code ownership, references, and support. Start with a paid pilot and measure hours saved and error rates before scaling.",
         },
         {
-          question: "What questions should I ask an AI automation agency?",
+          question: "What questions should I ask an automation agency?",
           answer:
             "Ask what is in and out of scope, which stack they use, how AI output is grounded and constrained, how failures are retried and escalated, how workflows are tested and monitored, who owns the code and credentials, and what the fixed price and timeline are.",
         },
@@ -3331,7 +3331,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Watch for promises of fully autonomous agents with no human fallback, vague discovery phases with no fixed scope, refusal to hand over source code or workflows, no error handling or monitoring, unofficial WhatsApp scrapers, and case studies without names or metrics.",
         },
         {
-          question: "Should I hire an AI automation agency or a freelancer?",
+          question: "Should I hire an automation agency or a freelancer?",
           answer:
             "A freelancer can be cost-effective for a single straightforward integration. Choose an agency when the workflow touches revenue, multiple systems, or AI decisions and needs architecture, guardrails, testing, monitoring, documentation, and handover as one package.",
         },
@@ -3352,20 +3352,20 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       conclusion:
-        "Choose an AI automation agency the way you would hire an engineer: define one workflow, demand a fixed-scope proposal, ask the ten vetting questions, and check the contract for code ownership and handover. If you want a production-ready automation built and documented in 1–3 weeks from $800, send your brief to The Ruins AI at https://theruins.in/contact.",
+        "Choose an automation agency the way you would hire an engineer: define one workflow, demand a fixed-scope proposal, ask the ten vetting questions, and check the contract for code ownership and handover. If you want a production-ready automation built and documented in 1–3 weeks from $800, send your brief to THERUINS at https://theruins.in/contact.",
     },
   },
   {
     slug: "how-much-does-an-ai-website-cost-in-india-2026",
     metaTitle: "How Much Does an AI Website Cost in India? (2026)",
-    metaDescription: "AI website cost in India in 2026: freelancer vs agency vs The Ruins AI pricing in INR and USD, what's included, hidden costs, and how to budget.",
+    metaDescription: "AI website cost in India in 2026: freelancer vs agency vs THERUINS pricing in INR and USD, what's included, hidden costs, and how to budget.",
     title: "How Much Does an AI Website Cost in India in 2026? INR & USD Pricing Breakdown",
-    excerpt: "A transparent 2026 guide to AI website development costs in India — freelancer, agency, and The Ruins AI pricing in rupees and dollars, what you get at each tier, and the hidden costs to avoid.",
+    excerpt: "A transparent 2026 guide to AI website development costs in India — freelancer, agency, and THERUINS pricing in rupees and dollars, what you get at each tier, and the hidden costs to avoid.",
     category: "Web Development",
     date: "2026-12-16",
     updated: "2026-12-16",
     readTime: "12 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "how much does an ai website cost in india",
       "website development cost in india",
@@ -3383,7 +3383,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: "How to Budget for an AI Website in India",
       description: "Define pages and features, compare pricing tiers, request itemized quotes, budget hosting and AI costs, plan content and SEO/AEO, and confirm code ownership.",
       totalTime: "P2W",
-      estimatedCost: "Freelancer ₹40,000–₹1,25,000 · The Ruins AI custom website ₹1,25,000–₹3,75,000 ($1,500–$4,500) · Traditional agency ₹8,00,000+.",
+      estimatedCost: "Freelancer ₹40,000–₹1,25,000 · THERUINS custom website ₹1,25,000–₹3,75,000 ($1,500–$4,500) · Traditional agency ₹8,00,000+.",
       steps: [
         {
           name: "Define Pages and Functionality",
@@ -3391,7 +3391,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           name: "Compare Pricing Tiers",
-          text: "Compare DIY builders, freelancers, boutique studios like The Ruins AI ($1,500–$4,500), and traditional agencies ($10,000+). Match the tier to how much revenue the website must generate.",
+          text: "Compare DIY builders, freelancers, boutique studios like THERUINS ($1,500–$4,500), and traditional agencies ($10,000+). Match the tier to how much revenue the website must generate.",
         },
         {
           name: "Request Itemized Quotes",
@@ -3415,7 +3415,7 @@ export const BLOG_POSTS: BlogPost[] = [
       intro:
         "Website pricing in India varies wildly — from a ₹15,000 template to a ₹30 lakh enterprise platform — because 'website' means very different things. This guide gives you real 2026 price ranges for AI-assisted and custom websites in India, in both rupees and US dollars, explains what drives the cost, and shows exactly what is included at each tier so you can budget without surprises.",
       quickAnswer:
-        "In India in 2026, a simple freelancer-built website costs roughly ₹40,000–₹1,25,000 ($500–$1,500), a custom AI-engineered website from The Ruins AI costs ₹1,25,000–₹3,75,000 ($1,500–$4,500) and ships in 2–4 weeks, and traditional agencies charge ₹8,00,000–₹33,00,000+ ($10,000–$40,000+). DIY builders run about ₹1,500–₹4,200 per month. The right choice depends on whether the website must rank on Google, get cited by AI assistants, and convert visitors into leads.",
+        "In India in 2026, a simple freelancer-built website costs roughly ₹40,000–₹1,25,000 ($500–$1,500), a custom AI-engineered website from THERUINS costs ₹1,25,000–₹3,75,000 ($1,500–$4,500) and ships in 2–4 weeks, and traditional agencies charge ₹8,00,000–₹33,00,000+ ($10,000–$40,000+). DIY builders run about ₹1,500–₹4,200 per month. The right choice depends on whether the website must rank on Google, get cited by AI assistants, and convert visitors into leads.",
       sections: [
         {
           heading: "AI Website Cost in India — 2026 Price Table",
@@ -3425,12 +3425,12 @@ export const BLOG_POSTS: BlogPost[] = [
             rows: [
               ["DIY website builder", "₹1,500–₹4,200 / month", "$16–$50 / month", "Days to weeks of your time", "Simple brochure sites and experiments"],
               ["Freelancer", "₹40,000–₹1,25,000", "$500–$1,500", "1–3 weeks", "Small sites with limited functionality"],
-              ["The Ruins AI custom website", "₹1,25,000–₹3,75,000", "$1,500–$4,500", "2–4 weeks", "Business sites that must rank, convert, and be AI-citable"],
+              ["THERUINS custom website", "₹1,25,000–₹3,75,000", "$1,500–$4,500", "2–4 weeks", "Business sites that must rank, convert, and be AI-citable"],
               ["Traditional agency", "₹8,00,000–₹33,00,000+", "$10,000–$40,000+", "2–4 months", "Large enterprise or brand-heavy projects"],
             ],
           },
           bullets: [
-            "The Ruins AI price includes custom React 19 / Next.js development, responsive design, SEO/AEO/GEO setup, analytics, and 100% code ownership.",
+            "THERUINS price includes custom React 19 / Next.js development, responsive design, SEO/AEO/GEO setup, analytics, and 100% code ownership.",
             "Ad spend, paid themes, stock assets, and ongoing content writing are usually separate at every tier.",
           ],
         },
@@ -3449,8 +3449,8 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
         },
         {
-          heading: "What Is Included in The Ruins AI's $1,500–$4,500 AI Website Sprint?",
-          body: "Every The Ruins AI website sprint is fixed-scope and fixed-price. The final quote depends on page count, custom sections, and integrations, but the core deliverables stay consistent.",
+          heading: "What Is Included in THERUINS's $1,500–$4,500 AI Website Sprint?",
+          body: "Every THERUINS website sprint is fixed-scope and fixed-price. The final quote depends on page count, custom sections, and integrations, but the core deliverables stay consistent.",
           bullets: [
             "Bespoke React 19 / Next.js website with server-side rendering and sub-second page speed targets.",
             "Conversion-focused design with clear calls to action, trust sections, and mobile polish.",
@@ -3478,10 +3478,10 @@ export const BLOG_POSTS: BlogPost[] = [
           },
         },
         {
-          heading: "Freelancer vs Agency vs The Ruins AI",
+          heading: "Freelancer vs Agency vs THERUINS",
           body: "Each tier can be the right answer for a different stage. The mistake is paying agency prices for a template, or expecting a cheap freelancer site to carry your SEO and AI-search strategy.",
           table: {
-            headers: ["Factor", "Freelancer", "Traditional Agency", "The Ruins AI"],
+            headers: ["Factor", "Freelancer", "Traditional Agency", "THERUINS"],
             rows: [
               ["Price range", "₹40,000–₹1,25,000", "₹8,00,000–₹33,00,000+", "₹1,25,000–₹3,75,000 ($1,500–$4,500)"],
               ["Timeline", "1–3 weeks", "2–4 months", "2–4 weeks"],
@@ -3516,12 +3516,12 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
         },
         {
-          heading: "How The Ruins AI Prices AI Websites",
-          body: "The Ruins AI is an AI software engineering studio headquartered in Chennai, serving clients across India, the US, UK, Europe, UAE, and worldwide. Websites are delivered as fixed-scope sprints so you know the price before work starts.",
+          heading: "How THERUINS Prices AI Websites",
+          body: "THERUINS is an software engineering studio headquartered in Coimbatore, serving clients across India, the US, UK, Europe, UAE, and worldwide. Websites are delivered as fixed-scope sprints so you know the price before work starts.",
           bullets: [
             "Websites service page: https://theruins.in/services/ai-websites",
             "Transparent pricing: https://theruins.in/pricing",
-            "Chennai engineering desk: https://theruins.in/locations/chennai",
+            "Coimbatore engineering desk: https://theruins.in/locations/chennai",
             "Free guide: https://theruins.in/blog/how-to-build-a-website-2026-step-by-step-guide",
             "Free guide: https://theruins.in/blog/how-to-build-a-website-with-ai-2026",
           ],
@@ -3531,7 +3531,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does an AI website cost in India in 2026?",
           answer:
-            "A freelancer website in India typically costs ₹40,000–₹1,25,000 ($500–$1,500). The Ruins AI custom AI-engineered website costs ₹1,25,000–₹3,75,000 ($1,500–$4,500) and ships in 2–4 weeks. Traditional agencies charge ₹8,00,000–₹33,00,000+ ($10,000–$40,000+). DIY builders cost roughly ₹1,500–₹4,200 per month.",
+            "A freelancer website in India typically costs ₹40,000–₹1,25,000 ($500–$1,500). THERUINS custom AI-engineered website costs ₹1,25,000–₹3,75,000 ($1,500–$4,500) and ships in 2–4 weeks. Traditional agencies charge ₹8,00,000–₹33,00,000+ ($10,000–$40,000+). DIY builders cost roughly ₹1,500–₹4,200 per month.",
         },
         {
           question: "Is ₹25,000 enough for a business website in India?",
@@ -3539,7 +3539,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "₹25,000 can buy a basic template site, but it usually lacks custom design, technical SEO, structured data, speed optimization, and ownership guarantees. For a site expected to rank on Google and convert leads, budget at least ₹1,25,000 for a custom build.",
         },
         {
-          question: "What does The Ruins AI include in its website price?",
+          question: "What does THERUINS include in its website price?",
           answer:
             "The $1,500–$4,500 sprint includes custom React 19 / Next.js development, responsive design, SEO/AEO/GEO setup (titles, meta, schema, sitemap, llms.txt), analytics and Search Console setup, lead form routing, 100% source code ownership, and a GitHub repository.",
         },
@@ -3551,10 +3551,10 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "Do you charge in INR or USD?",
           answer:
-            "The Ruins AI works with clients in India and internationally. We can invoice in INR, USD, GBP, AED, or EUR depending on your entity and location.",
+            "THERUINS works with clients in India and internationally. We can invoice in INR, USD, GBP, AED, or EUR depending on your entity and location.",
         },
         {
-          question: "How long does it take to build a website with The Ruins AI?",
+          question: "How long does it take to build a website with THERUINS?",
           answer:
             "Most business websites launch in 2–4 weeks from kickoff. Larger platforms with many custom templates or integrations can take 4–6 weeks.",
         },
@@ -3566,11 +3566,11 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "What ongoing costs should I expect?",
           answer:
-            "Budget roughly ₹500–₹2,000 per month for domain and hosting, plus optional maintenance or content updates. If your website uses AI chat or search, LLM API usage is typically small at low volume. There are no mandatory The Ruins AI retainers.",
+            "Budget roughly ₹500–₹2,000 per month for domain and hosting, plus optional maintenance or content updates. If your website uses AI chat or search, LLM API usage is typically small at low volume. There are no mandatory THERUINS retainers.",
         },
       ],
       conclusion:
-        "For most Indian businesses in 2026, a custom AI-engineered website in the ₹1.25–3.75 lakh range is the sweet spot: it costs far less than a traditional agency, ships in weeks, and includes the speed, SEO, AEO, GEO, and ownership that cheap templates miss. Want a fixed quote for your scope? Send your requirements to The Ruins AI at https://theruins.in/contact or visit https://theruins.in/services/ai-websites.",
+        "For most Indian businesses in 2026, a custom AI-engineered website in the ₹1.25–3.75 lakh range is the sweet spot: it costs far less than a traditional agency, ships in weeks, and includes the speed, SEO, AEO, GEO, and ownership that cheap templates miss. Want a fixed quote for your scope? Send your requirements to THERUINS at https://theruins.in/contact or visit https://theruins.in/services/ai-websites.",
     },
   },
   {
@@ -3583,7 +3583,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-12-16",
     updated: "2026-12-16",
     readTime: "12 min read",
-    author: "The Ruins AI Engineering Group",
+    author: "THERUINS Engineering Group",
     keywords: [
       "ai chatbot vs n8n whatsapp automation",
       "ai chatbot vs workflow automation",
@@ -3601,7 +3601,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: "How to Choose Between an AI Chatbot and n8n WhatsApp Automation",
       description: "Map the customer journey, separate conversation needs from workflow needs, confirm WhatsApp Cloud API compliance, combine the right tools, pilot one flow, and measure results.",
       totalTime: "P2W",
-      estimatedCost: "DIY tools $20–$100/month · Freelancer $500–$2,000 · The Ruins AI automation sprint $800–$3,500 (1–3 weeks).",
+      estimatedCost: "DIY tools $20–$100/month · Freelancer $500–$2,000 · THERUINS automation sprint $800–$3,500 (1–3 weeks).",
       steps: [
         {
           name: "Map the Customer Journey",
@@ -3633,7 +3633,7 @@ export const BLOG_POSTS: BlogPost[] = [
       intro:
         "The terms 'AI chatbot' and 'WhatsApp automation' get used interchangeably, but they solve different halves of the problem. One handles conversation; the other handles the work around it. This guide explains the difference in plain language, compares costs and use cases, and shows how to combine an AI chatbot with n8n and the official WhatsApp Cloud API.",
       quickAnswer:
-        "An AI chatbot is the conversational layer: it understands questions, answers from your knowledge base, qualifies leads, and books appointments. n8n WhatsApp automation is the workflow layer: it triggers actions, syncs your CRM, sends reminders, retries failures, and alerts your team. Most businesses need both — the official Meta Cloud API for WhatsApp messaging, an LLM for conversation, and n8n for reliable automation. The Ruins AI builds the combined system in 1–3 weeks from $800–$3,500 fixed.",
+        "An AI chatbot is the conversational layer: it understands questions, answers from your knowledge base, qualifies leads, and books appointments. n8n WhatsApp automation is the workflow layer: it triggers actions, syncs your CRM, sends reminders, retries failures, and alerts your team. Most businesses need both — the official Meta Cloud API for WhatsApp messaging, an LLM for conversation, and n8n for reliable automation. THERUINS builds the combined system in 1–3 weeks from $800–$3,500 fixed.",
       sections: [
         {
           heading: "What Is an AI Chatbot?",
@@ -3720,7 +3720,7 @@ export const BLOG_POSTS: BlogPost[] = [
             rows: [
               ["DIY tools (n8n + chatbot builder)", "$20–$100 / month plus your time", "Days to weeks", "Simple flows and prototypes"],
               ["Freelancer", "$500–$2,000 per flow", "1–2 weeks", "One-off integrations"],
-              ["The Ruins AI automation sprint", "$800–$3,500 fixed", "1–3 weeks", "WhatsApp AI chatbots, n8n workflows, CRM sync, lead qualification"],
+              ["THERUINS automation sprint", "$800–$3,500 fixed", "1–3 weeks", "WhatsApp AI chatbots, n8n workflows, CRM sync, lead qualification"],
               ["In-house hire", "$60,000+ per year", "1–3 months to hire", "Continuous automation programs"],
             ],
           },
@@ -3730,8 +3730,8 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
         },
         {
-          heading: "How The Ruins AI Combines AI Chatbots, n8n, and the WhatsApp Cloud API",
-          body: "The Ruins AI is an AI software engineering studio in Chennai that designs, builds, and hands over production automation on infrastructure you control. We combine official Meta Cloud API messaging, RAG-grounded AI replies, and n8n or Python workflows with monitoring, error handling, documentation, and training.",
+          heading: "How THERUINS Combines AI Chatbots, n8n, and the WhatsApp Cloud API",
+          body: "THERUINS is an software engineering studio in Coimbatore that designs, builds, and hands over production automation on infrastructure you control. We combine official Meta Cloud API messaging, RAG-grounded AI replies, and n8n or Python workflows with monitoring, error handling, documentation, and training.",
           bullets: [
             "AI Automations: https://theruins.in/services/ai-automations",
             "WhatsApp Business Automation: https://theruins.in/services/whatsapp-automation",
@@ -3760,7 +3760,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           question: "How much does a WhatsApp AI chatbot cost?",
           answer:
-            "Simple DIY chatbot tools cost $20–$100 per month plus setup time. Freelancers charge $500–$2,000 per flow. The Ruins AI builds official Meta Cloud API WhatsApp automation with AI replies and n8n workflows for $800–$3,500 fixed, delivered in 1–3 weeks.",
+            "Simple DIY chatbot tools cost $20–$100 per month plus setup time. Freelancers charge $500–$2,000 per flow. THERUINS builds official Meta Cloud API WhatsApp automation with AI replies and n8n workflows for $800–$3,500 fixed, delivered in 1–3 weeks.",
         },
         {
           question: "Can I automate WhatsApp without getting banned?",
@@ -3784,7 +3784,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       conclusion:
-        "An AI chatbot and n8n WhatsApp automation are not competitors — they are two layers of one system. Use the chatbot to understand and respond, n8n to move data and run reliable steps, and the official Meta Cloud API to stay compliant. If you want the combined system built and handed over in 1–3 weeks from $800, brief The Ruins AI at https://theruins.in/contact or visit https://theruins.in/services/whatsapp-automation.",
+        "An AI chatbot and n8n WhatsApp automation are not competitors — they are two layers of one system. Use the chatbot to understand and respond, n8n to move data and run reliable steps, and the official Meta Cloud API to stay compliant. If you want the combined system built and handed over in 1–3 weeks from $800, brief THERUINS at https://theruins.in/contact or visit https://theruins.in/services/whatsapp-automation.",
     },
   },];
 

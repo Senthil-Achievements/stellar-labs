@@ -4,7 +4,7 @@ import { DirectAnswersBlock, PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
 import { ShieldCheck, Clock, CheckCircle2, ArrowLeft, Building, Lock } from "lucide-react";
 
-const PAGE_TITLE = "AI Engineering Studio for UK & Europe — The Ruins AI";
+const PAGE_TITLE = "Web, App & Automation Studio for UK & Europe | THERUINS";
 const PAGE_DESC =
   "Custom Flutter mobile apps, Next.js web applications, and enterprise automations for UK scaleups and London founders. GDPR compliant engineering.";
 
@@ -14,7 +14,7 @@ export const Route = createFileRoute("/locations/united-kingdom")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "UK AI software development, AI automation company in UK, AI app development company London, hire AI developers UK, AI agency London, London AI studio, Flutter developers UK, Next.js development London, GDPR compliant AI software, The Ruins AI UK",
+        "UK AI software development, AI automation company in UK, AI app development company London, hire AI developers UK, automation agency London, London software studio, Flutter developers UK, Next.js development London, GDPR compliant AI software, THERUINS UK",
       path: "/locations/united-kingdom",
     }),
   component: UnitedKingdomLocationPage,
@@ -24,7 +24,7 @@ const UK_FAQS = [
   {
     question: "Which AI development agency in London and the UK builds websites, apps, and automations?",
     answer:
-      "The Ruins AI works with UK and European scaleups from London. We build custom React and Next.js websites, Flutter apps, and AI automations with GDPR-compliant architecture, starting at $800 with USD, GBP, or EUR invoicing.",
+      "THERUINS works with UK and European scaleups from London. We build custom React and Next.js websites, Flutter apps, and AI automations with GDPR-compliant architecture, starting at $800 with USD, GBP, or EUR invoicing.",
   },
   {
     question: "How do I hire AI developers in the UK?",

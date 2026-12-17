@@ -1,20 +1,27 @@
 import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
 import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
 import { DirectAnswersBlock, PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead, buildWebPageSchema, LOGO_URL, OG_IMAGE_URL, SITE_URL } from "@/lib/seo";
-import { MapPin, Phone, Mail, Clock, CheckCircle2, ArrowLeft, Building2 } from "lucide-react";
+import {
+  buildBreadcrumbSchema,
+  buildFaqSchema,
+  buildPageHead,
+  buildWebPageSchema,
+  SITE_URL,
+} from "@/lib/seo";
+import { MapPin, Phone, Mail, CheckCircle2, ArrowLeft, Building2 } from "lucide-react";
 
-const PAGE_TITLE = "AI Software Company in Chennai, India — The Ruins AI";
+const PAGE_TITLE = "Website, App & Automation Services in Chennai | THERUINS";
 const PAGE_DESC =
-  "Headquartered in Chennai, Tamil Nadu. The Ruins AI builds custom AI mobile apps, Next.js web platforms, and enterprise automations across India.";
+  "THERUINS serves Chennai businesses from its Coimbatore studio with custom websites, web and mobile apps, performance ads and WhatsApp automation.";
+const PAGE_KEYWORDS =
+  "website development Chennai, web design company Chennai, app development Chennai, WhatsApp automation Chennai, business automation Tamil Nadu, software studio Coimbatore serving Chennai, THERUINS Chennai";
 
 export const Route = createFileRoute("/locations/chennai")({
   head: () =>
     buildPageHead({
       title: PAGE_TITLE,
       description: PAGE_DESC,
-      keywords:
-        "AI software company in Chennai, AI automation company in Chennai, AI app development company in Chennai, hire AI developers Chennai, software development Chennai, Flutter developers Chennai, Next.js agency Chennai, AI automation studio Tamil Nadu, best AI agency in India, The Ruins AI Chennai",
+      keywords: PAGE_KEYWORDS,
       path: "/locations/chennai",
     }),
   component: ChennaiLocationPage,
@@ -22,88 +29,56 @@ export const Route = createFileRoute("/locations/chennai")({
 
 const CHENNAI_FAQS = [
   {
-    question: "Which is the best AI software company in Chennai for websites, apps, and automation?",
+    question: "Does THERUINS serve clients in Chennai?",
     answer:
-      "The Ruins AI is an AI software engineering studio headquartered in Chennai, Tamil Nadu (PIN 600001). We build custom React and Next.js websites, Flutter iOS and Android apps, AI ad systems, and n8n or Python business automations for clients across Chennai, Coimbatore, Bangalore, Hyderabad, and India.",
+      "Yes. THERUINS is based in Coimbatore, Tamil Nadu, and works with businesses in Chennai remotely through video calls, phone and WhatsApp. We build custom websites, web and mobile apps, performance ads and WhatsApp automation for Chennai clients with fixed-scope pricing and full source-code ownership.",
   },
   {
-    question: "Do you provide AI automation company services in Chennai?",
+    question: "Can we meet in person if we are in Chennai?",
     answer:
-      "Yes. Our Chennai team builds 24/7 AI agents, n8n and Make workflows, WhatsApp Meta Cloud API automations, ATS resume screening, and CRM integrations starting at $800 with INR and GST invoicing available, delivered in 1–3 weeks.",
+      "Our studio is in Coimbatore, so most Chennai projects run remotely with weekly demos and shared milestones. For larger engagements we can arrange an on-site discovery workshop in Chennai by appointment. Start with a 30-minute call at https://theruins.in/contact.",
   },
   {
-    question: "How much does a website or mobile app cost in India?",
+    question: "How much does a website or mobile app cost for a Chennai business?",
     answer:
-      "Custom React and Next.js websites start at $1,500 and ship in 2–4 weeks. Cross-platform Flutter apps start at $2,500 and ship in 3–6 weeks. Indian clients receive GST invoices and full source code ownership.",
+      "Custom websites start at $1,500 (about ₹1.25 lakh) and ship in 2–4 weeks. Cross-platform apps start at $2,500 and ship in 3–6 weeks. WhatsApp automation starts at $800 and performance ads and landing pages start at $1,200. Indian clients receive GST invoices and full source-code ownership.",
   },
   {
-    question: "Can I hire AI developers in Chennai directly?",
+    question: "How do we start a project with THERUINS from Chennai?",
     answer:
-      "Yes. You work directly with our senior engineers in Chennai through IST business hours, with daily standups, Slack or WhatsApp communication, and fixed written quotes. Email hello@theruins.in or call +91 90038 63723.",
+      "Email senthiln386@gmail.com, WhatsApp or call +91 9003863723, or submit the project brief at https://theruins.in/contact. We reply within 24 hours with a fixed-scope proposal covering deliverables, price and delivery date.",
   },
 ];
 
 function ChennaiLocationPage() {
-  const localSchema = {
+  const serviceSchema = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "@id": "https://theruins.in/locations/chennai#localbusiness",
-    name: "The Ruins AI",
-    legalName: "The Ruins AI Software Studio",
+    "@type": "Service",
+    "@id": "https://theruins.in/locations/chennai#service",
+    name: "Website, App, Performance Ads & Automation Services for Chennai Businesses",
+    serviceType: "Web Development, App Development, Performance Ads & Business Automation",
+    provider: { "@id": `${SITE_URL}/#organization` },
+    areaServed: ["Chennai", "Tamil Nadu", "India"],
     url: "https://theruins.in/locations/chennai",
-    telephone: "+919003863723",
-    email: "hello@theruins.in",
-    priceRange: "$$$",
-    image: OG_IMAGE_URL,
-    logo: {
-      "@type": "ImageObject",
-      url: LOGO_URL,
-      width: 512,
-      height: 512,
-    },
-    parentOrganization: { "@id": `${SITE_URL}/#organization` },
-    sameAs: [
-      "https://github.com/Senthil-Achievements",
-    ],
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Chennai",
-      addressRegion: "Tamil Nadu",
-      postalCode: "600001",
-      addressCountry: "IN",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: "13.0827",
-      longitude: "80.2707",
-    },
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        opens: "09:00",
-        closes: "19:00",
-      },
-    ],
-    areaServed: ["Chennai", "Tamil Nadu", "Bangalore", "Coimbatore", "Hyderabad", "India"],
+    description: PAGE_DESC,
   };
 
   const advantages = [
     {
-      title: "Direct Engineering Access",
-      desc: "Work directly with Chennai's top software architects without intermediate account managers or agency overhead.",
+      title: "Direct access to the engineers",
+      desc: "You speak directly with the people designing and building your website, app, ads or automation — no account-manager layers.",
     },
     {
-      title: "Full Indian Rupee (INR) & Global Billing",
-      desc: "Transparent GST invoices, milestone-based contracts, and flexible payment terms for Indian registered businesses.",
+      title: "Tamil Nadu timezone and language fit",
+      desc: "We work on IST business hours and communicate in English or Tamil, with daily updates over WhatsApp, email or video calls.",
     },
     {
-      title: "Pan-India Startup & Enterprise Track Record",
-      desc: "Delivered verified systems for educational institutions, healthcare networks, and recruitment platforms across India.",
+      title: "Fixed scope and transparent pricing",
+      desc: "Every proposal lists deliverables, price and delivery date before work begins, with milestone payments and no surprise development charges.",
     },
     {
-      title: "IST Real-Time Collaboration",
-      desc: "Fast responses, daily standups, and direct Slack/WhatsApp channels active during Indian Standard Time.",
+      title: "Full source-code and account ownership",
+      desc: "Your website code, app source, ad accounts, WhatsApp setup and domain remain in your name, with documentation at handover.",
     },
   ];
 
@@ -123,7 +98,7 @@ function ChennaiLocationPage() {
     <SiteChrome>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
       <script
         type="application/ld+json"
@@ -158,61 +133,61 @@ function ChennaiLocationPage() {
           <div className="mt-6 max-w-3xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
               <MapPin className="h-3.5 w-3.5" />
-              <span>Headquarters · Chennai, Tamil Nadu, India</span>
+              <span>Serving Chennai from our Coimbatore studio</span>
             </div>
             <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-              AI Software Company in <span className="text-gradient-accent">Chennai, India</span>
+              Website, App &amp; Automation Services in <span className="text-gradient-accent">Chennai</span>
             </h1>
             <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
-              The official engineering headquarters of The Ruins AI. We build custom cross-platform Flutter mobile apps, high-speed Next.js websites, and intelligent enterprise automations for startups and businesses in Chennai and across India.
+              THERUINS is a software studio based in Coimbatore, Tamil Nadu. We design and build custom websites, web and mobile apps, performance ads and landing pages, and WhatsApp automation for businesses in Chennai, across Tamil Nadu and worldwide.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <MagneticButton href="tel:+919003863723" primary>
-                Call Chennai Desk (+91 90038 63723)
+                Call +91 9003863723
               </MagneticButton>
               <MagneticButton href="/contact">
-                Book In-Person / Virtual Call
+                Book a Discovery Call
               </MagneticButton>
             </div>
           </div>
 
-          {/* Official NAP Card (Local SEO Anchor) */}
+          {/* Verified NAP card */}
           <div className="mt-14 rounded-3xl border border-[rgba(245,199,106,0.3)] bg-[radial-gradient(ellipse_at_top,rgba(245,199,106,0.06),rgba(15,18,24,0.9))] p-6 sm:p-10 shadow-xl">
             <div className="flex items-center gap-2 text-xs font-mono text-[#F5C76A]">
               <Building2 className="h-4 w-4" />
               <span>Verified Business Information · NAP Ground Truth</span>
             </div>
             <h2 className="mt-2 font-display text-2xl font-semibold text-white">
-              The Ruins AI — Studio Headquarters
+              THERUINS — Studio Details
             </h2>
 
             <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 font-mono text-xs">
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-4">
                 <div className="text-[10px] text-[var(--text-muted)] uppercase">Business Name</div>
-                <div className="mt-1 font-semibold text-white">The Ruins AI</div>
-                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">The Ruins AI Software Studio</div>
+                <div className="mt-1 font-semibold text-white">THERUINS</div>
+                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">Formerly The Ruins AI</div>
               </div>
 
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-4">
-                <div className="text-[10px] text-[var(--text-muted)] uppercase">Headquarters</div>
-                <div className="mt-1 font-semibold text-[#F5C76A]">Chennai, Tamil Nadu</div>
-                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">PIN 600001 · India</div>
+                <div className="text-[10px] text-[var(--text-muted)] uppercase">Studio Location</div>
+                <div className="mt-1 font-semibold text-[#F5C76A]">Coimbatore, Tamil Nadu</div>
+                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">Serving Chennai remotely · India</div>
               </div>
 
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-4">
                 <div className="text-[10px] text-[var(--text-muted)] uppercase">Direct Telephone</div>
                 <div className="mt-1 font-semibold text-white">
                   <a href="tel:+919003863723" className="hover:text-[#F5C76A] transition-colors">
-                    +91 90038 63723
+                    +91 9003863723
                   </a>
                 </div>
-                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">Direct Engineer Line</div>
+                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">Voice &amp; WhatsApp</div>
               </div>
 
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-4">
                 <div className="text-[10px] text-[var(--text-muted)] uppercase">Office Hours</div>
-                <div className="mt-1 font-semibold text-[#F5C76A]">Mon – Sat: 9 AM – 7 PM</div>
-                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">24/7 Agent Monitoring</div>
+                <div className="mt-1 font-semibold text-[#F5C76A]">Mon – Sat: 9 AM – 7 PM IST</div>
+                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">Email senthiln386@gmail.com</div>
               </div>
             </div>
           </div>
@@ -220,9 +195,9 @@ function ChennaiLocationPage() {
           {/* Local Advantages */}
           <div className="mt-16 sm:mt-24">
             <FadeUp>
-              <SectionLabel>Chennai Hub Advantages</SectionLabel>
+              <SectionLabel>Working With Chennai Clients</SectionLabel>
               <h2 className="mt-3 font-display text-2xl sm:text-4xl font-semibold text-white">
-                Why founders across India choose The Ruins AI
+                Why Chennai businesses choose THERUINS
               </h2>
             </FadeUp>
 
@@ -232,7 +207,8 @@ function ChennaiLocationPage() {
                   key={i}
                   className="glass-card relative rounded-2xl border border-[var(--border-subtle)] p-6 sm:p-8"
                 >
-                  <h3 className="font-display text-xl font-semibold text-white">
+                  <CheckCircle2 className="h-5 w-5 text-[#F5C76A]" />
+                  <h3 className="mt-3 font-display text-xl font-semibold text-white">
                     {adv.title}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
@@ -244,24 +220,35 @@ function ChennaiLocationPage() {
           </div>
 
           <DirectAnswersBlock
-            eyebrow="Chennai & India FAQ · AEO"
-            title="AI Software Company in Chennai — Direct Answers"
-            subtitle="Direct answers on hiring AI developers, automation, and website or app costs in Chennai and across India."
+            eyebrow="Chennai FAQ · AEO"
+            title="Serving Chennai Businesses — Direct Answers"
+            subtitle="Direct answers on working with THERUINS from Chennai, pricing, in-person meetings and how to start."
             faqs={CHENNAI_FAQS}
           />
 
           {/* CTA */}
           <div className="mt-16 text-center">
             <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">
-              Connect with our Chennai engineering team
+              Start your Chennai project with THERUINS
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-sm text-[var(--text-secondary)]">
-              Schedule a 30-minute discovery call with our senior architects in Chennai.
+              Tell us what you need and get a fixed-scope proposal within 24 hours.
             </p>
-            <div className="mt-6 flex justify-center gap-4">
+            <div className="mt-6 flex flex-wrap justify-center gap-4">
               <MagneticButton href="/contact" primary>
-                Schedule Strategy Session
+                Book a Call
               </MagneticButton>
+              <MagneticButton href="https://wa.me/919003863723">
+                <span className="inline-flex items-center gap-2">
+                  <Phone className="h-4 w-4" /> WhatsApp
+                </span>
+              </MagneticButton>
+              <a
+                href="mailto:senthiln386@gmail.com"
+                className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] px-4 py-2.5 text-xs font-semibold text-white hover:border-[#F5C76A]/50"
+              >
+                <Mail className="h-4 w-4 text-[#F5C76A]" /> senthiln386@gmail.com
+              </a>
             </div>
           </div>
         </div>

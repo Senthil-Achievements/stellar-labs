@@ -3,9 +3,9 @@ import { SiteChrome, EntityFactsheet, WhyUs, Testimonials, Industries } from "@/
 import { PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 
-const PAGE_TITLE = "About The Ruins AI — AI Engineering Studio & Team";
+const PAGE_TITLE = "About THERUINS — Web, App, Ads & Automation Studio";
 const PAGE_DESC =
-  "Learn how The Ruins AI pairs senior software engineering with AI to build custom apps, websites, AI ad systems, and business automations.";
+  "Learn about THERUINS, a Coimbatore software studio founded by Senthil, building custom websites, apps, performance ads and business automation.";
 
 export const Route = createFileRoute("/about")({
   head: () =>
@@ -13,7 +13,7 @@ export const Route = createFileRoute("/about")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "about The Ruins AI, THERUINS team, AI startup studio, software engineering studio, AI engineering philosophy, Apps Websites Ads Automations",
+        "about THERUINS, THERUINS team, Coimbatore software studio, website development Coimbatore, app development Coimbatore, founder Senthil, websites apps ads automation",
       path: "/about",
     }),
   component: AboutPage,
@@ -42,10 +42,10 @@ function AboutPage() {
             <span>Studio & Philosophy</span>
           </div>
           <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-            About The Ruins AI — <span className="text-gradient-accent">Engineering Philosophy</span>
+            About THERUINS — <span className="text-gradient-accent">Our Studio &amp; Philosophy</span>
           </h1>
           <p className="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
-            How The Ruins AI pairs deep software engineering with artificial intelligence to build custom apps, websites, ads, and automations.
+            THERUINS is a software studio based in Coimbatore, Tamil Nadu, founded by Senthil. We build custom websites, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation for clients across Erode, Gobichettipalayam, India and worldwide.
           </p>
         </div>
         <EntityFactsheet />

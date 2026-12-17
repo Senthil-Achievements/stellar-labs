@@ -1,4 +1,4 @@
-# robots.txt for https://theruins.in — The Ruins AI (THERUINS)
+# robots.txt for https://theruins.in — THERUINS (formerly The Ruins AI)
 # We welcome search engines, answer engines, and AI assistants to index and cite our public pages.
 # Machine-readable profile: https://theruins.in/llms.txt
 # Full knowledge base: https://theruins.in/llms-full.txt

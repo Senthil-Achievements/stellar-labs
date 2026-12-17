@@ -11,11 +11,15 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as AppDevelopmentCoimbatoreRouteImport } from './routes/app-development-coimbatore'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaqRouteImport } from './routes/faq'
+import { Route as PerformanceAdsLandingPagesRouteImport } from './routes/performance-ads-landing-pages'
 import { Route as PressRouteImport } from './routes/press'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as ProcessRouteImport } from './routes/process'
+import { Route as WebsiteDevelopmentCoimbatoreRouteImport } from './routes/website-development-coimbatore'
+import { Route as WhatsappBusinessAutomationRouteImport } from './routes/whatsapp-business-automation'
 import { Route as WorkRouteImport } from './routes/work'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
@@ -43,6 +47,12 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AppDevelopmentCoimbatoreRoute =
+  AppDevelopmentCoimbatoreRouteImport.update({
+    id: '/app-development-coimbatore',
+    path: '/app-development-coimbatore',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
@@ -53,6 +63,12 @@ const FaqRoute = FaqRouteImport.update({
   path: '/faq',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PerformanceAdsLandingPagesRoute =
+  PerformanceAdsLandingPagesRouteImport.update({
+    id: '/performance-ads-landing-pages',
+    path: '/performance-ads-landing-pages',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PressRoute = PressRouteImport.update({
   id: '/press',
   path: '/press',
@@ -68,6 +84,18 @@ const ProcessRoute = ProcessRouteImport.update({
   path: '/process',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WebsiteDevelopmentCoimbatoreRoute =
+  WebsiteDevelopmentCoimbatoreRouteImport.update({
+    id: '/website-development-coimbatore',
+    path: '/website-development-coimbatore',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const WhatsappBusinessAutomationRoute =
+  WhatsappBusinessAutomationRouteImport.update({
+    id: '/whatsapp-business-automation',
+    path: '/whatsapp-business-automation',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const WorkRoute = WorkRouteImport.update({
   id: '/work',
   path: '/work',
@@ -153,11 +181,15 @@ const ServicesWhatsappAutomationRoute =
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/app-development-coimbatore': typeof AppDevelopmentCoimbatoreRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/performance-ads-landing-pages': typeof PerformanceAdsLandingPagesRoute
   '/press': typeof PressRoute
   '/pricing': typeof PricingRoute
   '/process': typeof ProcessRoute
+  '/website-development-coimbatore': typeof WebsiteDevelopmentCoimbatoreRoute
+  '/whatsapp-business-automation': typeof WhatsappBusinessAutomationRoute
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/locations/chennai': typeof LocationsChennaiRoute
@@ -178,11 +210,15 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/app-development-coimbatore': typeof AppDevelopmentCoimbatoreRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/performance-ads-landing-pages': typeof PerformanceAdsLandingPagesRoute
   '/press': typeof PressRoute
   '/pricing': typeof PricingRoute
   '/process': typeof ProcessRoute
+  '/website-development-coimbatore': typeof WebsiteDevelopmentCoimbatoreRoute
+  '/whatsapp-business-automation': typeof WhatsappBusinessAutomationRoute
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/locations/chennai': typeof LocationsChennaiRoute
@@ -204,11 +240,15 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/app-development-coimbatore': typeof AppDevelopmentCoimbatoreRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/performance-ads-landing-pages': typeof PerformanceAdsLandingPagesRoute
   '/press': typeof PressRoute
   '/pricing': typeof PricingRoute
   '/process': typeof ProcessRoute
+  '/website-development-coimbatore': typeof WebsiteDevelopmentCoimbatoreRoute
+  '/whatsapp-business-automation': typeof WhatsappBusinessAutomationRoute
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/locations/chennai': typeof LocationsChennaiRoute
@@ -231,11 +271,15 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
+    | '/app-development-coimbatore'
     | '/contact'
     | '/faq'
+    | '/performance-ads-landing-pages'
     | '/press'
     | '/pricing'
     | '/process'
+    | '/website-development-coimbatore'
+    | '/whatsapp-business-automation'
     | '/work'
     | '/blog/$slug'
     | '/locations/chennai'
@@ -256,11 +300,15 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/about'
+    | '/app-development-coimbatore'
     | '/contact'
     | '/faq'
+    | '/performance-ads-landing-pages'
     | '/press'
     | '/pricing'
     | '/process'
+    | '/website-development-coimbatore'
+    | '/whatsapp-business-automation'
     | '/work'
     | '/blog/$slug'
     | '/locations/chennai'
@@ -281,11 +329,15 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
+    | '/app-development-coimbatore'
     | '/contact'
     | '/faq'
+    | '/performance-ads-landing-pages'
     | '/press'
     | '/pricing'
     | '/process'
+    | '/website-development-coimbatore'
+    | '/whatsapp-business-automation'
     | '/work'
     | '/blog/$slug'
     | '/locations/chennai'
@@ -307,11 +359,15 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  AppDevelopmentCoimbatoreRoute: typeof AppDevelopmentCoimbatoreRoute
   ContactRoute: typeof ContactRoute
   FaqRoute: typeof FaqRoute
+  PerformanceAdsLandingPagesRoute: typeof PerformanceAdsLandingPagesRoute
   PressRoute: typeof PressRoute
   PricingRoute: typeof PricingRoute
   ProcessRoute: typeof ProcessRoute
+  WebsiteDevelopmentCoimbatoreRoute: typeof WebsiteDevelopmentCoimbatoreRoute
+  WhatsappBusinessAutomationRoute: typeof WhatsappBusinessAutomationRoute
   WorkRoute: typeof WorkRoute
   BlogSlugRoute: typeof BlogSlugRoute
   LocationsChennaiRoute: typeof LocationsChennaiRoute
@@ -346,6 +402,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/app-development-coimbatore': {
+      id: '/app-development-coimbatore'
+      path: '/app-development-coimbatore'
+      fullPath: '/app-development-coimbatore'
+      preLoaderRoute: typeof AppDevelopmentCoimbatoreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/contact': {
       id: '/contact'
       path: '/contact'
@@ -358,6 +421,13 @@ declare module '@tanstack/react-router' {
       path: '/faq'
       fullPath: '/faq'
       preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/performance-ads-landing-pages': {
+      id: '/performance-ads-landing-pages'
+      path: '/performance-ads-landing-pages'
+      fullPath: '/performance-ads-landing-pages'
+      preLoaderRoute: typeof PerformanceAdsLandingPagesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/press': {
@@ -379,6 +449,20 @@ declare module '@tanstack/react-router' {
       path: '/process'
       fullPath: '/process'
       preLoaderRoute: typeof ProcessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/website-development-coimbatore': {
+      id: '/website-development-coimbatore'
+      path: '/website-development-coimbatore'
+      fullPath: '/website-development-coimbatore'
+      preLoaderRoute: typeof WebsiteDevelopmentCoimbatoreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/whatsapp-business-automation': {
+      id: '/whatsapp-business-automation'
+      path: '/whatsapp-business-automation'
+      fullPath: '/whatsapp-business-automation'
+      preLoaderRoute: typeof WhatsappBusinessAutomationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/work': {
@@ -499,11 +583,15 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  AppDevelopmentCoimbatoreRoute: AppDevelopmentCoimbatoreRoute,
   ContactRoute: ContactRoute,
   FaqRoute: FaqRoute,
+  PerformanceAdsLandingPagesRoute: PerformanceAdsLandingPagesRoute,
   PressRoute: PressRoute,
   PricingRoute: PricingRoute,
   ProcessRoute: ProcessRoute,
+  WebsiteDevelopmentCoimbatoreRoute: WebsiteDevelopmentCoimbatoreRoute,
+  WhatsappBusinessAutomationRoute: WhatsappBusinessAutomationRoute,
   WorkRoute: WorkRoute,
   BlogSlugRoute: BlogSlugRoute,
   LocationsChennaiRoute: LocationsChennaiRoute,

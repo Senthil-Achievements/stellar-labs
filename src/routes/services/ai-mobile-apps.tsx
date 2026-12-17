@@ -10,9 +10,9 @@ import {
 } from "@/lib/seo";
 import { Smartphone, CheckCircle2, Cpu, Zap, Shield, ArrowLeft } from "lucide-react";
 
-const PAGE_TITLE = "Flutter AI App Development — iOS & Android | The Ruins AI";
+const PAGE_TITLE = "App Development — Flutter iOS & Android Apps | THERUINS";
 const PAGE_DESC =
-  "Need an AI mobile app? The Ruins AI engineers Flutter iOS & Android apps and SaaS platforms from $2,500–$7,500 in 3–6 weeks with LLM & vector search.";
+  "THERUINS builds custom Flutter iOS and Android apps and web applications from $2,500–$7,500, delivered in 3–6 weeks with full source-code ownership.";
 const PAGE_KEYWORDS =
   "I need a mobile app, how to build an app, how to build an AI mobile app, build AI mobile app, AI mobile app development company, Flutter iOS Android developers, on-device LLM mobile app, startup MVP app agency, The Ruins AI mobile apps";
 

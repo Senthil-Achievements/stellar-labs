@@ -3,9 +3,9 @@ import { SiteChrome, Work, Testimonials } from "@/components/Portfolio";
 import { PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 
-const PAGE_TITLE = "Case Studies & Work — The Ruins AI Studio";
+const PAGE_TITLE = "Case Studies & Client Work — THERUINS Software Studio";
 const PAGE_DESC =
-  "Explore shipped digital products, custom AI mobile apps, web platforms, and automated systems engineered by The Ruins AI studio.";
+  "Explore live client websites and shipped web, app, ads and automation projects from THERUINS, a software studio based in Coimbatore, Tamil Nadu.";
 
 export const Route = createFileRoute("/work")({
   head: () =>
@@ -13,7 +13,7 @@ export const Route = createFileRoute("/work")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "The Ruins AI work, THERUINS portfolio, AI software case studies, shipped Flutter apps, custom web platforms, ResumeScan, Faculty Mark Register, Vastra",
+        "THERUINS work, THERUINS portfolio, AI software case studies, shipped Flutter apps, custom web platforms, ResumeScan, Faculty Mark Register, Vastra",
       path: "/work",
     }),
   component: WorkPage,
@@ -45,7 +45,7 @@ function WorkPage() {
             Featured Case Studies & <span className="text-gradient-accent">Shipped Work</span>
           </h1>
           <p className="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
-            Explore verified mobile applications, high-converting platforms, and intelligent automations delivered by The Ruins AI studio.
+            Explore verified mobile applications, high-converting platforms, and intelligent automations delivered by THERUINS studio.
           </p>
         </div>
         <Work />

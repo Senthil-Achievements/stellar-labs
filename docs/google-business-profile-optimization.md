@@ -1,6 +1,6 @@
-# Google Business Profile (GBP) Optimization Playbook for The Ruins AI
+# Google Business Profile (GBP) Optimization Playbook for THERUINS
 
-This guide provides the exact configuration, category selections, business description, and local map-pack ranking strategy to optimize the Google Business Profile for **The Ruins AI** (`https://theruins.in/`).
+This guide provides the exact configuration, category selections, business description, and local map-pack ranking strategy to optimize the Google Business Profile for **THERUINS** (`https://theruins.in/`).
 
 ---
 
@@ -10,12 +10,12 @@ When claiming or verifying the profile in Google Business Profile Manager:
 
 | Field | Exact Verified Value | Notes |
 | :--- | :--- | :--- |
-| **Business Name** | `The Ruins AI` | Keep clean — do not keyword-stuff the name directly to avoid suspension. |
-| **Primary Category** | `Software Company` | Highest weight for AI/software engineering queries. |
-| **Secondary Categories** | `Website Designer`<br>`Internet Marketing Service`<br>`Computer Consultant`<br>`Database Management Company` | Covers Web development, Meta/Google ads, and automations. |
-| **Headquarters Address** | `Chennai Central, Chennai, Tamil Nadu 600001, India` | Matches on-site schema & postal records. |
-| **Coordinates** | `13.0827° N, 80.2707° E` | Matches JSON-LD geo coordinates. |
-| **Phone Number** | `+91 90038 63723` | Direct engineer call / WhatsApp line. |
+| **Business Name** | `THERUINS` | Keep clean — do not keyword-stuff the name directly to avoid suspension. |
+| **Primary Category** | `Website Designer` | Directly matches the core website development service and local buyer queries. |
+| **Secondary Categories** | `Software Company`<br>`Internet Marketing Service`<br>`Computer Consultant`<br>`Database Management Company` | Covers app development, performance ads, and business automation. |
+| **Headquarters Address** | `Coimbatore, Tamil Nadu, India` | Matches on-site schema & postal records. |
+| **Coordinates** | `11.0168° N, 76.9558° E` | Matches JSON-LD geo coordinates. |
+| **Phone Number** | `+91 9003863723` | Direct engineer call / WhatsApp line. |
 | **Website URL** | `https://theruins.in/` | Include canonical HTTPS. |
 | **Appointment Link** | `https://theruins.in/contact` | Direct link to strategy call calendar. |
 
@@ -24,8 +24,9 @@ When claiming or verifying the profile in Google Business Profile Manager:
 ## 2. Service Areas (Hybrid Storefront & Service Area Business)
 
 Add the following locations under **Service areas**:
-- **Local Primary**: Chennai, Tamil Nadu, India
-- **Regional India**: Bangalore, Coimbatore, Hyderabad, Mumbai, Delhi NCR
+- **Local Primary**: Coimbatore, Tamil Nadu, India
+- **Local Secondary**: Erode, Gobichettipalayam, Tamil Nadu
+- **Regional India**: Chennai, Bangalore, Hyderabad, Mumbai, Delhi NCR
 - **International Direct**: United States, United Kingdom, United Arab Emirates, Canada, Australia, Singapore
 
 ---
@@ -34,7 +35,7 @@ Add the following locations under **Service areas**:
 
 Copy and paste this pre-optimized description into your GBP dashboard:
 
-> The Ruins AI is an official AI software engineering startup studio and digital production house headquartered in Chennai, India. We design, engineer, and deploy custom cross-platform AI Mobile Apps (Flutter for iOS & Android), high-speed AI Websites (React 19 & Next.js), automated AI Ad Systems (Meta & Google campaigns), and intelligent enterprise Workflow Automations (n8n, Python & 24/7 autonomous agents). With sub-second performance, zero template bloat, and 100% code ownership, we partner with venture-backed founders and ambitious businesses in Chennai, across India, and globally in the US, UK, and UAE. Contact us at +91 90038 63723 or visit theruins.in to schedule a 30-minute technical roadmap discovery session.
+> THERUINS (formerly The Ruins AI) is a software studio based in Coimbatore, Tamil Nadu, India, founded by Senthil. We design and build custom websites, e-commerce and high-speed web design, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation with lead management systems. Projects are delivered as fixed-scope sprints in 7 days to 6 weeks, from $800 to $7,500, with 100% source-code and domain ownership at handover. We serve businesses in Coimbatore, Erode, Gobichettipalayam and across Tamil Nadu, plus remote clients in the US, UK, UAE and worldwide. Call or WhatsApp +91 9003863723 or visit theruins.in to book a discovery call.
 
 ---
 
@@ -74,4 +75,4 @@ Google Map Pack ranking heavily favors velocity and keyword-rich reviews:
 1. **Short Review Link**: Generate your direct review link from GBP: `https://g.page/r/.../review`.
 2. **Review Prompt Template**:
    > *"If you enjoyed our sprint delivery, could you leave us a quick review mentioning what we built (e.g. Flutter app, Next.js website, or automation) and how it performed?"*
-3. **Response Protocol**: Reply to every review within 24 hours, mentioning the specific service delivered (e.g. *"Thank you for trusting The Ruins AI team in Chennai for your Next.js web platform..."*).
+3. **Response Protocol**: Reply to every review within 24 hours, mentioning the specific service delivered (e.g. *"Thank you for trusting THERUINS team in Coimbatore for your Next.js web platform..."*).

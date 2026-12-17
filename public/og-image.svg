@@ -14,16 +14,16 @@
   <line x1="1000" y1="0" x2="1000" y2="630" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
   
   <!-- Top Badge -->
-  <rect x="420" y="70" width="360" height="38" rx="19" fill="rgba(245,199,106,0.12)" stroke="rgba(245,199,106,0.3)" stroke-width="1"/>
-  <circle cx="440" cy="89" r="4" fill="#F5C76A"/>
-  <text x="455" y="94" fill="#F5C76A" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="0.1em">OFFICIAL AI STARTUP STUDIO</text>
+  <rect x="360" y="70" width="480" height="38" rx="19" fill="rgba(245,199,106,0.12)" stroke="rgba(245,199,106,0.3)" stroke-width="1"/>
+  <circle cx="382" cy="89" r="4" fill="#F5C76A"/>
+  <text x="398" y="94" fill="#F5C76A" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="0.08em">WEBSITES · APPS · PERFORMANCE ADS · AUTOMATION</text>
   
   <!-- Main Logo & Brand -->
   <text x="600" y="210" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="800" letter-spacing="0.08em">
-    THE RUINS <tspan fill="#F5C76A">AI</tspan>
+    THE<tspan fill="#F5C76A">RUINS</tspan>
   </text>
   <text x="600" y="255" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" letter-spacing="0.18em">
-    THERUINS.IN · CUSTOM SOFTWARE ENGINEERING
+    THERUINS.IN · COIMBATORE, TAMIL NADU · REMOTE WORLDWIDE
   </text>
 
   <!-- 4 Core Pillars Cards -->
@@ -31,38 +31,38 @@
     <!-- Pillar 1: APPS -->
     <rect x="0" y="0" width="230" height="150" rx="16" fill="rgba(15,18,24,0.85)" stroke="rgba(245,199,106,0.25)" stroke-width="1"/>
     <text x="20" y="38" fill="#F5C76A" font-family="monospace" font-size="12" font-weight="bold">01 · APPS</text>
-    <text x="20" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Flutter &amp; Web</text>
+    <text x="20" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Flutter &amp; React</text>
     <text x="20" y="100" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">iOS &amp; Android Apps</text>
-    <text x="20" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">Native 60fps &amp; SaaS</text>
+    <text x="20" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">iOS, Android &amp; Web</text>
 
     <!-- Pillar 2: WEBSITES -->
     <rect x="255" y="0" width="230" height="150" rx="16" fill="rgba(15,18,24,0.85)" stroke="rgba(245,199,106,0.25)" stroke-width="1"/>
     <text x="275" y="38" fill="#F5C76A" font-family="monospace" font-size="12" font-weight="bold">02 · WEBSITES</text>
-    <text x="275" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">React &amp; Next.js</text>
-    <text x="275" y="100" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">Sub-second Speed</text>
-    <text x="275" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">GEO &amp; SEO Ranked</text>
+    <text x="275" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Custom Websites</text>
+    <text x="275" y="100" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">E-commerce &amp; SEO</text>
+    <text x="275" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">High-Speed Design</text>
 
     <!-- Pillar 3: ADS -->
     <rect x="510" y="0" width="230" height="150" rx="16" fill="rgba(15,18,24,0.85)" stroke="rgba(245,199,106,0.25)" stroke-width="1"/>
     <text x="530" y="38" fill="#F5C76A" font-family="monospace" font-size="12" font-weight="bold">03 · ADS</text>
-    <text x="530" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">AI Ad Systems</text>
+    <text x="530" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Performance Ads</text>
     <text x="530" y="100" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">Meta &amp; Google Ads</text>
-    <text x="530" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">High-Converting Funnels</text>
+    <text x="530" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">Landing Pages &amp; Leads</text>
 
     <!-- Pillar 4: AUTOMATIONS -->
     <rect x="765" y="0" width="230" height="150" rx="16" fill="rgba(15,18,24,0.85)" stroke="rgba(245,199,106,0.25)" stroke-width="1"/>
     <text x="785" y="38" fill="#F5C76A" font-family="monospace" font-size="12" font-weight="bold">04 · AUTOMATIONS</text>
-    <text x="785" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">AI Agents &amp; Ops</text>
-    <text x="785" y="100" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">24/7 Autonomous Agents</text>
-    <text x="785" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">n8n / Make Pipelines</text>
+    <text x="785" y="72" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">WhatsApp &amp; CRM</text>
+    <text x="785" y="100" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">Lead Management</text>
+    <text x="785" y="120" fill="rgba(255,255,255,0.6)" font-family="system-ui, -apple-system, sans-serif" font-size="12">n8n Workflows</text>
   </g>
 
   <!-- Footer Tagline -->
   <text x="600" y="550" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" letter-spacing="0.05em">
-    Custom AI Apps · High-Speed Websites · AI Ad Engines · Intelligent Automations
+    Custom Websites · Web &amp; Mobile Apps · Performance Ads · Business Automation
   </text>
   <text x="600" y="580" text-anchor="middle" fill="#F5C76A" font-family="monospace" font-size="13">
-    https://theruins.in · hello@theruins.in
+    https://theruins.in · senthiln386@gmail.com
   </text>
 
   <!-- Defs -->

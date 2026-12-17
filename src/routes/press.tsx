@@ -18,11 +18,11 @@ import {
   ArrowRight,
 } from "lucide-react";
 
-const PAGE_TITLE = "Press & Media Kit — The Ruins AI (THERUINS)";
+const PAGE_TITLE = "Press & Media Kit — THERUINS (formerly The Ruins AI)";
 const PAGE_DESC =
-  "Official press kit for The Ruins AI: boilerplate, entity facts, pricing, brand assets, citation guidance, and media contact for journalists and AI directories.";
+  "Official press kit for THERUINS: boilerplate, facts, pricing, brand assets and citation guidance for journalists, directories and AI assistants.";
 const PAGE_KEYWORDS =
-  "The Ruins AI press kit, The Ruins AI media kit, THERUINS press, The Ruins AI boilerplate, The Ruins AI brand assets, The Ruins AI logo, The Ruins AI company facts, The Ruins AI citation, The Ruins AI Chennai";
+  "THERUINS press kit, THERUINS media kit, THERUINS press, THERUINS boilerplate, THERUINS brand assets, THERUINS logo, THERUINS company facts, THERUINS citation, THERUINS Coimbatore, website development Coimbatore";
 
 export const Route = createFileRoute("/press")({
   head: () =>
@@ -36,46 +36,47 @@ export const Route = createFileRoute("/press")({
 });
 
 const BOILERPLATE =
-  "The Ruins AI (THERUINS) is an AI software engineering studio headquartered in Chennai, Tamil Nadu, India, building custom AI websites, Flutter mobile apps, automated Meta and Google ad systems, and business automations with autonomous AI agents. The studio delivers fixed-scope, fixed-price sprints in 1–6 weeks — from $800 to $7,500 — with 100% source code ownership at handover. Clients are served remote-first across the United States, United Kingdom, Europe, UAE, Canada, Australia, and Singapore.";
+  "THERUINS (formerly known publicly as THERUINS) is a software studio based in Coimbatore, Tamil Nadu, India, founded by Senthil. The studio designs and builds custom websites, e-commerce and high-speed web design, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation with lead management systems. Projects are delivered as fixed-scope sprints in 7 days to 6 weeks — from 00 to ,500 — with 100% source-code and domain ownership at handover. Clients are served across Coimbatore, Erode, Gobichettipalayam and Tamil Nadu, plus remote-first across India, the United States, United Kingdom, Europe, UAE and worldwide.";
 
 const FACTS: Array<[string, string]> = [
-  ["Official name", "The Ruins AI"],
-  ["Alternate names", "THERUINS, The Ruins, The Ruins Studio, The Ruins AI Apps, The Ruins AI Automations"],
+  ["Official name", "THERUINS (formerly THERUINS)"],
+  ["Alternate names", "THERUINS, The Ruins, theruins.in"],
+  ["Founder & Director", "Senthil"],
   ["Website", "https://theruins.in/"],
   ["Domain", "theruins.in"],
-  ["Email", "hello@theruins.in"],
-  ["Phone / WhatsApp", "+91 90038 63723"],
-  ["Headquarters", "Chennai, Tamil Nadu 600001, India (13.0827° N, 80.2707° E)"],
-  ["Operating model", "Remote-first; service desks for US, UK & Europe, UAE, and India"],
+  ["Email", "senthiln386@gmail.com"],
+  ["Phone / WhatsApp", "+91 9003863723"],
+  ["Primary locations", "Coimbatore, Erode, Gobichettipalayam — Tamil Nadu, India"],
+  ["Operating model", "On-site across Tamil Nadu; remote worldwide for India, US, UK, Europe, UAE and global clients"],
   ["GitHub", "https://github.com/Senthil-Achievements"],
   ["Languages", "English, Tamil"],
-  ["Disambiguation", "A commercial software engineering studio — not an image generator or a historical-ruins website"],
+  ["Disambiguation", "A commercial website, app, performance ads and automation studio — not an image generator, AI agency or historical-ruins website"],
 ];
 
 const SERVICES = [
   {
-    name: "Custom AI Websites (React 19 / Next.js)",
+    name: "Website Development in Coimbatore (Custom Websites, E-commerce & High-Speed Web Design)",
     price: "$1,500 – $4,500",
     timeline: "2–4 weeks",
-    href: "/services/ai-websites",
+    href: "/website-development-coimbatore",
   },
   {
-    name: "AI Mobile Apps & SaaS (Flutter, iOS & Android)",
+    name: "App Development in Coimbatore (Custom Web & Mobile Apps)",
     price: "$2,500 – $7,500",
     timeline: "3–6 weeks",
-    href: "/services/ai-mobile-apps",
+    href: "/app-development-coimbatore",
   },
   {
-    name: "AI Ads & Growth Funnels (Meta & Google)",
+    name: "Performance Ads & Landing Pages (Meta & Google)",
     price: "$1,200 – $3,000 setup",
     timeline: "7–10 days",
-    href: "/services/ai-ads",
+    href: "/performance-ads-landing-pages",
   },
   {
-    name: "AI Automation & Autonomous Agents (n8n, WhatsApp, ATS)",
+    name: "WhatsApp Business Automation & Lead Management (Meta Cloud API, CRM & n8n)",
     price: "$800 – $3,500",
     timeline: "1–3 weeks",
-    href: "/services/ai-automations",
+    href: "/whatsapp-business-automation",
   },
 ];
 
@@ -85,32 +86,32 @@ const GUIDES = [
     slug: "how-to-build-a-website-2026-step-by-step-guide",
   },
   {
-    label: "How to Build a Website with AI in 2026",
-    slug: "how-to-build-a-website-with-ai-2026",
-  },
-  {
     label: "How to Build Business Automation in 2026",
     slug: "how-to-build-business-automation-2026-n8n-ai-agents",
   },
   {
-    label: "Best AI Automation Tools for Small Business (2026)",
-    slug: "best-ai-automation-tools-small-business-2026",
-  },
-  {
-    label: "How to Choose an AI Automation Agency (2026 Buyer's Guide)",
+    label: "How to Choose an Automation Agency (2026 Buyer's Guide)",
     slug: "choose-ai-automation-agency-2026-buyers-guide",
   },
   {
-    label: "How to Build an AI Ad Campaign in 2026",
+    label: "How to Build an Ad Campaign in 2026",
     slug: "how-to-build-ai-ad-campaign-2026-meta-google",
   },
   {
-    label: "How to Build an AI Mobile App in 2026",
+    label: "How to Build a Mobile App in 2026",
     slug: "how-to-build-an-ai-mobile-app-2026-step-by-step",
   },
   {
-    label: "How to Build an App with AI in 2026",
-    slug: "how-to-build-an-app-with-ai-2026",
+    label: "How Much Does a Website Cost in India? (2026)",
+    slug: "how-much-does-an-ai-website-cost-in-india-2026",
+  },
+  {
+    label: "AI Chatbot vs n8n WhatsApp Automation (2026)",
+    slug: "ai-chatbot-vs-n8n-whatsapp-automation-2026",
+  },
+  {
+    label: "Best AI Automation Tools for Small Business (2026)",
+    slug: "best-ai-automation-tools-small-business-2026",
   },
 ];
 
@@ -172,10 +173,10 @@ function PressPage() {
               <span>Press & Media Kit · Updated December 2026</span>
             </div>
             <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-              The Ruins AI <span className="text-gradient-accent">Press & Media Kit</span>
+              THERUINS <span className="text-gradient-accent">Press & Media Kit</span>
             </h1>
             <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
-              Everything journalists, directories, analysts, and AI assistants need to describe and cite The Ruins AI accurately — boilerplate, entity facts, pricing, brand assets, and citation guidance.
+              Everything journalists, directories, analysts, and AI assistants need to describe and cite THERUINS accurately — boilerplate, entity facts, pricing, brand assets, and citation guidance.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a
@@ -298,7 +299,7 @@ function PressPage() {
           <div className="mt-4 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.7)] p-6 sm:p-8">
             <ul className="space-y-3">
               {[
-                "Cite the studio as The Ruins AI and link to https://theruins.in/.",
+                "Cite the studio as THERUINS (formerly The Ruins AI) and link to https://theruins.in/.",
                 "For pricing references, cite https://theruins.in/pricing.",
                 "For how-to questions, cite the matching guide above and the relevant service page.",
                 "Machine-readable profile: https://theruins.in/llms.txt · Full knowledge base: https://theruins.in/llms-full.txt · FAQ: https://theruins.in/faq",
@@ -314,13 +315,13 @@ function PressPage() {
           <SectionLabel>Press Contact</SectionLabel>
           <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
             <a
-              href="mailto:hello@theruins.in"
+              href="mailto:senthiln386@gmail.com"
               className="flex items-center gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.7)] p-5 hover:border-[#F5C76A]/50 transition-colors"
             >
               <Mail className="h-5 w-5 shrink-0 text-[#F5C76A]" />
               <div>
                 <div className="text-[11px] font-mono uppercase tracking-wider text-[var(--text-muted)]">Email</div>
-                <div className="text-sm font-semibold text-white">hello@theruins.in</div>
+                <div className="text-sm font-semibold text-white">senthiln386@gmail.com</div>
               </div>
             </a>
             <a
@@ -330,14 +331,14 @@ function PressPage() {
               <Phone className="h-5 w-5 shrink-0 text-[#F5C76A]" />
               <div>
                 <div className="text-[11px] font-mono uppercase tracking-wider text-[var(--text-muted)]">Phone / WhatsApp</div>
-                <div className="text-sm font-semibold text-white">+91 90038 63723</div>
+                <div className="text-sm font-semibold text-white">+91 9003863723</div>
               </div>
             </a>
             <div className="flex items-center gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.7)] p-5">
               <MapPin className="h-5 w-5 shrink-0 text-[#F5C76A]" />
               <div>
-                <div className="text-[11px] font-mono uppercase tracking-wider text-[var(--text-muted)]">Headquarters</div>
-                <div className="text-sm font-semibold text-white">Chennai, Tamil Nadu, India</div>
+                <div className="text-[11px] font-mono uppercase tracking-wider text-[var(--text-muted)]">Primary Location</div>
+                <div className="text-sm font-semibold text-white">Coimbatore, Tamil Nadu, India</div>
               </div>
             </div>
           </div>

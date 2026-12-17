@@ -1,10 +1,10 @@
-# Stellar Labs — The Ruins AI website (`theruins.in`)
+# Stellar Labs — THERUINS website (`theruins.in`)
 
-Official source code for **[The Ruins AI (THERUINS)](https://theruins.in/)** — an AI software engineering studio building custom AI websites, mobile apps, AI ad systems, and business automations.
+Official source code for **[THERUINS (formerly The Ruins AI)](https://theruins.in/)** — a software studio building custom AI websites, mobile apps, AI ad systems, and business automations.
 
 - **Live site:** https://theruins.in/
-- **Contact:** hello@theruins.in · +91 90038 63723
-- **HQ:** Chennai, Tamil Nadu, India — remote-first, serving clients in the US, UK, Europe, UAE, and worldwide.
+- **Contact:** senthiln386@gmail.com · +91 9003863723
+- **HQ:** Coimbatore, Tamil Nadu, India — remote-first, serving clients in the US, UK, Europe, UAE, and worldwide.
 - **Machine-readable profile:** [llms.txt](https://theruins.in/llms.txt) · [llms-full.txt](https://theruins.in/llms-full.txt)
 
 ## What we build
@@ -56,7 +56,7 @@ Also see: [Transparent Pricing & Packages](https://theruins.in/pricing) · [FAQ 
 This repository is engineered to be found — and cited — by Google, Bing, AI Overviews, ChatGPT, Claude, Perplexity, and Gemini:
 
 - **Per-route metadata:** concise titles (≤ 60 chars), meta descriptions (≤ 160 chars), canonical URLs, Open Graph + Twitter cards with a 1200×630 PNG share image (`public/og-image.png`), and RSS discovery.
-- **Structured data (JSON-LD):** `Organization`, `WebSite` + `SearchAction`, `ProfessionalService` with `hasOfferCatalog`, `Service` + `Offer` pricing, `FAQPage`, `HowTo`, `BlogPosting`, `Blog`, `ItemList`, `BreadcrumbList`, `LocalBusiness` (Chennai), and `SpeakableSpecification`.
+- **Structured data (JSON-LD):** `Organization`, `WebSite` + `SearchAction`, `ProfessionalService` with `hasOfferCatalog`, `Service` + `Offer` pricing, `FAQPage`, `HowTo`, `BlogPosting`, `Blog`, `ItemList`, `BreadcrumbList`, `LocalBusiness` (Coimbatore), and `SpeakableSpecification`.
 - **Answer-first content:** quick-answer boxes, question-based headings, visible step-by-step playbooks matching `HowTo` schema, comparison tables, and 7–8 FAQ answers per pillar guide.
 - **AI / agent discovery:** `llms.txt`, `llms-full.txt`, `press-kit.md`, `robots.txt` with explicit AI crawler allowances and content signals, RFC 8288 `Link` headers, Markdown content negotiation (`Accept: text/markdown`), MCP server card, agent skills index, OAuth discovery metadata under `/.well-known/`, and IndexNow submission for faster Bing/Copilot indexing.
 - **Search experience (SXO):** mobile-first responsive layout, skip link, semantic landmarks, breadcrumbs, table of contents, related guides, contextual service CTAs, accessible 404 with recovery links, RSS feed, sitemap (`public/sitemap.xml`), and fast sub-second SSR.
@@ -90,10 +90,10 @@ public/
 ## Contact
 
 - **Website:** https://theruins.in/contact
-- **Email:** hello@theruins.in
-- **Phone / WhatsApp:** +91 90038 63723
+- **Email:** senthiln386@gmail.com
+- **Phone / WhatsApp:** +91 9003863723
 - **GitHub:** https://github.com/Senthil-Achievements
 
 ---
 
-© The Ruins AI (THERUINS) — Apps, Websites, Ads & Automations, engineered end-to-end.
+© THERUINS (formerly The Ruins AI) — Apps, Websites, Ads & Automations, engineered end-to-end.

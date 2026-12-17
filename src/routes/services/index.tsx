@@ -4,9 +4,9 @@ import { PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildItemListSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 import { Smartphone, Globe, Sparkles, Workflow, ArrowRight } from "lucide-react";
 
-const PAGE_TITLE = "The Ruins AI Services — Websites, Apps, Ads & Automations";
+const PAGE_TITLE = "THERUINS Services — Websites, Apps, Ads & Automations";
 const PAGE_DESC =
-  "Explore The Ruins AI's 4 core pillars: custom AI websites, Flutter mobile apps, automated Meta & Google AI ads, and 24/7 business automations.";
+  "Explore THERUINS services for Coimbatore and beyond: custom websites, web and mobile apps, performance ads, landing pages and WhatsApp automation.";
 
 export const Route = createFileRoute("/services/")({
   head: () =>
@@ -14,7 +14,7 @@ export const Route = createFileRoute("/services/")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "The Ruins AI services, I need a website, need a mobile app, AI ads agency, AI automation agency, Flutter app engineering, Meta recruitment ads, autonomous AI agents, custom Next.js website",
+        "THERUINS services, I need a website, need a mobile app, performance ads studio, automation agency, Flutter app engineering, Meta recruitment ads, autonomous AI agents, custom Next.js website",
       path: "/services",
     }),
   component: ServicesPage,
@@ -71,7 +71,7 @@ function ServicesPage() {
     type: "CollectionPage",
   });
   const itemListSchema = buildItemListSchema({
-    name: "The Ruins AI — 4 Core Engineering Services",
+    name: "THERUINS — 4 Core Engineering Services",
     description: PAGE_DESC,
     path: "/services",
     items: DEDICATED_SERVICES.map((s) => ({

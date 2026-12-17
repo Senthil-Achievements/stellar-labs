@@ -3,9 +3,9 @@ import { SiteChrome, Process, TechStack } from "@/components/Portfolio";
 import { PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 
-const PAGE_TITLE = "Our Process — How The Ruins AI Ships Software in Weeks";
+const PAGE_TITLE = "Our Process — How THERUINS Ships Projects in Weeks";
 const PAGE_DESC =
-  "See The Ruins AI's 6-stage engineering process: discovery, design, sprint builds, AI hardening, launch, and scale — fixed scope with weekly demos.";
+  "See how THERUINS ships websites, apps, ads and automation in weeks: discovery, build, launch and support, with fixed scope and weekly demos.";
 
 export const Route = createFileRoute("/process")({
   head: () =>
@@ -13,7 +13,7 @@ export const Route = createFileRoute("/process")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "software engineering process, The Ruins AI process, agile AI studio roadmap, shipping mobile apps, website development process, automation rollout",
+        "software engineering process, THERUINS process, agile software studio roadmap, shipping mobile apps, website development process, automation rollout",
       path: "/process",
     }),
   component: ProcessPage,
