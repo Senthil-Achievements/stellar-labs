@@ -11,7 +11,8 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { LOGO_URL, OG_IMAGE_URL, RSS_FEED_URL, SITE_URL } from "../lib/seo";
+import { OG_IMAGE_URL, RSS_FEED_URL, SITE_URL } from "../lib/seo";
+import { ROOT_JSON_LD } from "../lib/schema";
 
 function NotFoundComponent() {
   return (
@@ -97,43 +98,43 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
-        title: "The Ruins AI — AI Apps, Websites, Ads & Automations",
+        title: "THERUINS — Custom Websites, Apps, Ads & Business Automation",
       },
       {
         name: "description",
         content:
-          "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
+          "THERUINS builds custom websites, web & mobile apps, performance ads, landing pages and WhatsApp automation for businesses in Coimbatore, Tamil Nadu and worldwide.",
       },
       {
         name: "keywords",
         content:
-          "The Ruins AI, The Ruins, The Ruins AI Website, The Ruins AI Apps, The Ruins Studio, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, automated ad campaigns, intelligent automations, autonomous AI agents, Flutter mobile apps, Next.js web development, software engineering studio",
+          "THERUINS, THERUINS, theruins.in, website development Coimbatore, website developer Coimbatore, web design Coimbatore, app development Coimbatore, WhatsApp business automation, performance ads, landing pages, business automation Tamil Nadu, custom websites, web applications, mobile apps, lead management systems, Erode, Gobichettipalayam",
       },
-      { name: "author", content: "The Ruins AI (THERUINS)" },
-      { name: "publisher", content: "The Ruins AI" },
-      { name: "ai-content-declaration", content: "The Ruins AI official website - Software Engineering & AI Studio" },
-      { name: "entity:name", content: "The Ruins AI" },
+      { name: "author", content: "THERUINS" },
+      { name: "publisher", content: "THERUINS" },
+      { name: "ai-content-declaration", content: "THERUINS official website — websites, apps, performance ads and business automation" },
+      { name: "entity:name", content: "THERUINS" },
       { name: "entity:url", content: "https://theruins.in/" },
-      { name: "entity:disambiguation", content: "The Ruins AI (theruins.in) is an official AI engineering studio for Apps, Websites, Ads, and Automations." },
+      { name: "entity:disambiguation", content: "THERUINS (theruins.in), formerly THERUINS, is a website, app, performance ads and business automation studio based in Coimbatore, Tamil Nadu, India." },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
       { name: "googlebot", content: "index, follow, max-snippet:-1, max-image-preview:large" },
       { name: "bingbot", content: "index, follow, max-snippet:-1, max-image-preview:large" },
       { name: "geo.region", content: "IN-TN" },
-      { name: "geo.placename", content: "Chennai" },
-      { name: "geo.position", content: "13.0827;80.2707" },
-      { name: "ICBM", content: "13.0827, 80.2707" },
+      { name: "geo.placename", content: "Coimbatore" },
+      { name: "geo.position", content: "11.0168;76.9558" },
+      { name: "ICBM", content: "11.0168, 76.9558" },
       { name: "theme-color", content: "#0B0D12" },
       { name: "google-site-verification", content: "eVIySESIDtP8QQjRBde9c_lMWFbBI7BP-b61db3iSOU" },
-      { property: "og:site_name", content: "The Ruins AI (THERUINS)" },
-      { property: "og:locale", content: "en_US" },
+      { property: "og:site_name", content: "THERUINS" },
+      { property: "og:locale", content: "en_IN" },
       {
         property: "og:title",
-        content: "The Ruins AI — AI Apps, Websites, Ads & Automations",
+        content: "THERUINS — Custom Websites, Apps, Ads & Business Automation",
       },
       {
         property: "og:description",
         content:
-          "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
+          "THERUINS builds custom websites, web & mobile apps, performance ads, landing pages and WhatsApp automation for businesses in Coimbatore, Tamil Nadu and worldwide.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/` },
@@ -142,19 +143,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:image:type", content: "image/png" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
-      { property: "og:image:alt", content: "The Ruins AI — Custom Apps, Websites, Ads & Automations" },
+      { property: "og:image:alt", content: "THERUINS — Custom Websites, Apps, Ads & Automation" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "The Ruins AI — AI Apps, Websites, Ads & Automations",
+        content: "THERUINS — Custom Websites, Apps, Ads & Business Automation",
       },
       {
         name: "twitter:description",
         content:
-          "The Ruins AI is an engineering studio building custom AI mobile apps, high-speed websites, automated ad campaigns, and enterprise automations.",
+          "THERUINS builds custom websites, web & mobile apps, performance ads, landing pages and WhatsApp automation for businesses in Coimbatore, Tamil Nadu and worldwide.",
       },
       { name: "twitter:image", content: OG_IMAGE_URL },
-      { name: "twitter:image:alt", content: "The Ruins AI — Custom Apps, Websites, Ads & Automations" },
+      { name: "twitter:image:alt", content: "THERUINS — Custom Websites, Apps, Ads & Automation" },
       { name: "revisit-after", content: "2 days" },
       { name: "rating", content: "general" },
       { name: "distribution", content: "global" },
@@ -166,7 +167,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         rel: "alternate",
         type: "application/rss+xml",
-        title: "The Ruins AI — Engineering Insights",
+        title: "THERUINS — Engineering Insights",
         href: RSS_FEED_URL,
       },
       { rel: "service-desc", href: "/.well-known/api-catalog" },
@@ -212,263 +213,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://theruins.in/#organization",
-        "name": "The Ruins AI",
-        "legalName": "The Ruins AI Software Studio",
-        "alternateName": [
-          "The Ruins",
-          "THERUINS",
-          "The Ruins AI Website",
-          "The Ruins Studio",
-          "The Ruins AI Apps",
-          "The Ruins AI Automations",
-          "theruins.in"
-        ],
-        "url": "https://theruins.in/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": LOGO_URL,
-          "width": 512,
-          "height": 512,
-          "caption": "The Ruins AI (THERUINS) emblem"
-        },
-        "image": OG_IMAGE_URL,
-        "email": "hello@theruins.in",
-        "telephone": "+919003863723",
-        "sameAs": [
-          "https://github.com/Senthil-Achievements",
-          "https://theruins.in/"
-        ],
-        "contactPoint": [
-          {
-            "@type": "ContactPoint",
-            "telephone": "+919003863723",
-            "email": "hello@theruins.in",
-            "contactType": "sales",
-            "areaServed": "Worldwide",
-            "availableLanguage": ["English", "Tamil"]
-          }
-        ],
-        "description":
-          "The Ruins AI (THERUINS) is the official AI software engineering studio and digital product group that builds custom AI mobile apps, high-performance websites, automated AI ad systems, and intelligent business automations.",
-        "slogan": "Apps, Websites, Ads & Automations — engineered end-to-end.",
-        "disambiguatingDescription":
-          "The Ruins AI (theruins.in) is the official AI software engineering studio and digital production house specializing in custom AI mobile apps, websites, marketing/recruitment AI ads, and workflow automations. It is NOT an image generator of archaeological or fantasy ruins.",
-        "knowsAbout": [
-          "AI Apps Development",
-          "AI Websites & Custom Web Platforms",
-          "Flutter Mobile App Engineering",
-          "AI Ads & Creative Funnels",
-          "Meta & Facebook Ads Automation",
-          "Intelligent Workflow Automations",
-          "Autonomous 24/7 AI Agents",
-          "ATS Resume Screening Software",
-          "Software Engineering",
-          "Next.js & React Full-Stack Architecture",
-          "n8n Workflow Automation",
-          "WhatsApp Business API & Meta Cloud API Automation",
-          "Custom AI Agent Development",
-          "Generative Engine Optimization (GEO)",
-          "Answer Engine Optimization (AEO)",
-          "AI Search Optimization (AIO)",
-          "Search Engine Optimization (SEO)",
-          "Search Experience Optimization (SXO)"
-        ],
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://theruins.in/#website",
-        "url": "https://theruins.in/",
-        "name": "The Ruins AI",
-        "alternateName": [
-          "THERUINS",
-          "The Ruins",
-          "The Ruins AI Website"
-        ],
-        "description":
-          "Official website of The Ruins AI (theruins.in). Full-service AI software engineering studio specializing in custom AI mobile apps, high-performance websites, automated AI ad campaigns, and enterprise workflow automations.",
-        "inLanguage": "en",
-        "publisher": {
-          "@id": "https://theruins.in/#organization",
-        },
-        "copyrightHolder": {
-          "@id": "https://theruins.in/#organization",
-        },
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": {
-            "@type": "EntryPoint",
-            "urlTemplate": "https://theruins.in/blog?q={search_term_string}"
-          },
-          "query-input": "required name=search_term_string"
-        }
-      },
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://theruins.in/#service",
-        "name": "The Ruins AI — Software Engineering & AI Studio",
-        "legalName": "The Ruins AI Software Studio",
-        "url": "https://theruins.in/",
-        "image": OG_IMAGE_URL,
-        "logo": LOGO_URL,
-        "priceRange": "$$$",
-        "email": "hello@theruins.in",
-        "telephone": "+919003863723",
-        "sameAs": [
-          "https://github.com/Senthil-Achievements"
-        ],
-        "currenciesAccepted": "USD, INR, GBP, AED, EUR",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Chennai Central",
-          "addressLocality": "Chennai",
-          "addressRegion": "Tamil Nadu",
-          "postalCode": "600001",
-          "addressCountry": "IN"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": "13.0827",
-          "longitude": "80.2707"
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "09:00",
-            "closes": "19:00"
-          }
-        ],
-        "areaServed": [
-          "Chennai",
-          "Tamil Nadu",
-          "India",
-          "United States",
-          "United Kingdom",
-          "Canada",
-          "Australia",
-          "Europe",
-          "United Arab Emirates",
-          "Singapore",
-          "Worldwide"
-        ],
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "The Ruins AI Services (Apps, Websites, Ads, Automations & AI Agents)",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "url": "https://theruins.in/services/ai-mobile-apps",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Custom AI Mobile & Web Apps",
-                "url": "https://theruins.in/services/ai-mobile-apps",
-                "description":
-                  "Cross-platform iOS and Android mobile apps engineered with Flutter, plus scalable SaaS web applications with integrated LLMs and vector search.",
-              },
-            },
-            {
-              "@type": "Offer",
-              "url": "https://theruins.in/services/ai-websites",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "High-Performance AI Websites",
-                "url": "https://theruins.in/services/ai-websites",
-                "description":
-                  "Conversion-focused web platforms built with React 19, Next.js, and embedded AI capabilities — zero template bloat, sub-second speed, and full SEO/GEO/AEO optimization.",
-              },
-            },
-            {
-              "@type": "Offer",
-              "url": "https://theruins.in/services/ai-ads",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "AI Ads & Creative Growth Funnels",
-                "url": "https://theruins.in/services/ai-ads",
-                "description":
-                  "Automated ad copywriting, dynamic multi-angle creative generation, and high-converting Meta and Google recruitment & marketing ad campaigns.",
-              },
-            },
-            {
-              "@type": "Offer",
-              "url": "https://theruins.in/services/ai-automations",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Intelligent Workflow Automations & AI Agents",
-                "url": "https://theruins.in/services/ai-automations",
-                "description":
-                  "Autonomous 24/7 AI agents and robust n8n/Make/Python pipelines that automate candidate screening, customer triage, WhatsApp Cloud API, and multi-system CRM operations.",
-              },
-            },
-            {
-              "@type": "Offer",
-              "url": "https://theruins.in/services/whatsapp-automation",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "priceCurrency": "USD",
-                "minPrice": 800,
-                "maxPrice": 3500
-              },
-              "itemOffered": {
-                "@type": "Service",
-                "name": "WhatsApp Business Automation (Official Meta Cloud API)",
-                "url": "https://theruins.in/services/whatsapp-automation",
-                "description":
-                  "Official Meta Cloud API WhatsApp automation for AI replies, appointment booking, order updates, lead qualification, and CRM sync — zero ban risk, delivered in 1–3 weeks.",
-              },
-            },
-            {
-              "@type": "Offer",
-              "url": "https://theruins.in/services/n8n-automation",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "priceCurrency": "USD",
-                "minPrice": 800,
-                "maxPrice": 3500
-              },
-              "itemOffered": {
-                "@type": "Service",
-                "name": "n8n Automation Services",
-                "url": "https://theruins.in/services/n8n-automation",
-                "description":
-                  "Self-hosted n8n workflow development with AI agent nodes, 400+ integrations, error handling, monitoring, and full workflow ownership — delivered in 1–3 weeks.",
-              },
-            },
-            {
-              "@type": "Offer",
-              "url": "https://theruins.in/services/ai-agents",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "priceCurrency": "USD",
-                "minPrice": 800,
-                "maxPrice": 3500
-              },
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Custom AI Agent Development (Hire AI Agents)",
-                "url": "https://theruins.in/services/ai-agents",
-                "description":
-                  "Custom RAG-grounded AI agents for customer support, sales qualification, ATS screening, and back-office operations with guardrails and human escalation.",
-              },
-            },
-          ],
-        },
-      },
-    ],
-  };
-
   return (
     <html lang="en">
       <head>
         <HeadContent />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(ROOT_JSON_LD) }}
         />
         <script
           type="application/mcp+json"
@@ -477,7 +228,7 @@ function RootShell({ children }: { children: ReactNode }) {
               $schema: "https://modelcontextprotocol.io/schema/server-card.json",
               name: "theruins-in-browser",
               version: "1.0.0",
-              description: "WebMCP in-browser tools for The Ruins AI studio platform",
+              description: "WebMCP in-browser tools for THERUINS studio platform",
               tools: [
                 {
                   name: "get_services_catalog",
@@ -537,7 +288,7 @@ function RootShell({ children }: { children: ReactNode }) {
                     if (typeof window.navigator.modelContext.provideContext === 'function') {
                       window.navigator.modelContext.provideContext({
                         name: "theruins-ai",
-                        description: "WebMCP in-browser tools for The Ruins AI",
+                        description: "WebMCP in-browser tools for THERUINS",
                         tools: tools
                       });
                     }

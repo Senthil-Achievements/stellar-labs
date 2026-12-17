@@ -3,9 +3,9 @@ import { SiteChrome, FaqSection } from "@/components/Portfolio";
 import { PageBreadcrumb, ProjectBriefForm, type PillarKey } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 
-const PAGE_TITLE = "Contact The Ruins AI — Websites, Apps, Ads & Automation";
+const PAGE_TITLE = "Contact THERUINS — Websites, Apps, Ads & Automation";
 const PAGE_DESC =
-  "Tell The Ruins AI what you need built. Get a fixed-scope plan for a custom website, mobile app, AI ad system, or automation within 24 hours.";
+  "Tell THERUINS what you need built. Get a fixed-scope plan for a custom website, app, performance ads or WhatsApp automation within 24 hours.";
 
 const VALID_PILLARS: PillarKey[] = ["websites", "apps", "ads", "automations"];
 
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/contact")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "contact The Ruins AI, hire AI software studio, I need a website, need a mobile app, hire AI automation agency, hello@theruins.in, book strategy call",
+        "contact THERUINS, website development Coimbatore, app development Coimbatore, WhatsApp automation, performance ads, senthiln386@gmail.com, book strategy call",
       path: "/contact",
     }),
   component: ContactPage,
@@ -53,10 +53,10 @@ function ContactPage() {
             <span>Direct Consultation</span>
           </div>
           <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-            Contact The Ruins AI — <span className="text-gradient-accent">Book Strategy Call</span>
+            Contact THERUINS — <span className="text-gradient-accent">Book Strategy Call</span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
-            Connect directly with our senior engineering team to architect, estimate, and build your next digital product.
+            Share your requirement and get a fixed-scope proposal within 24 hours. We serve clients in Coimbatore, Erode and Gobichettipalayam in person, and remote clients across India and worldwide.
           </p>
         </div>
 
@@ -68,28 +68,28 @@ function ContactPage() {
                 Official NAP Ground Truth · Contact Directory
               </span>
               <h2 className="mt-2 font-display text-2xl font-semibold text-white">
-                Studio Headquarters & Global Client Channels
+                Coimbatore Studio &amp; Global Client Channels
               </h2>
             </div>
 
             <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 font-mono text-xs">
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-4">
                 <div className="text-[10px] text-[var(--text-muted)] uppercase">Business Entity</div>
-                <div className="mt-1 font-semibold text-white">The Ruins AI</div>
-                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">The Ruins AI Software Studio</div>
+                <div className="mt-1 font-semibold text-white">THERUINS</div>
+                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">Founder &amp; Director: Senthil</div>
               </div>
 
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-4">
-                <div className="text-[10px] text-[var(--text-muted)] uppercase">Physical Headquarters</div>
-                <div className="mt-1 font-semibold text-[#F5C76A]">Chennai, Tamil Nadu</div>
-                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">PIN 600001 · India</div>
+                <div className="text-[10px] text-[var(--text-muted)] uppercase">Primary Location</div>
+                <div className="mt-1 font-semibold text-[#F5C76A]">Coimbatore, Tamil Nadu</div>
+                <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">Erode · Gobichettipalayam · Remote</div>
               </div>
 
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-4">
                 <div className="text-[10px] text-[var(--text-muted)] uppercase">Direct Telephone</div>
                 <div className="mt-1 font-semibold text-white">
                   <a href="tel:+919003863723" className="hover:text-[#F5C76A] transition-colors">
-                    +91 90038 63723
+                    +91 9003863723
                   </a>
                 </div>
                 <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">Voice & WhatsApp Available</div>
@@ -98,8 +98,8 @@ function ContactPage() {
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-4">
                 <div className="text-[10px] text-[var(--text-muted)] uppercase">Official Email</div>
                 <div className="mt-1 font-semibold text-[#F5C76A]">
-                  <a href="mailto:hello@theruins.in" className="hover:underline">
-                    hello@theruins.in
+                  <a href="mailto:senthiln386@gmail.com" className="hover:underline">
+                    senthiln386@gmail.com
                   </a>
                 </div>
                 <div className="mt-0.5 text-[11px] text-[var(--text-secondary)]">Under 24h Response SLA</div>

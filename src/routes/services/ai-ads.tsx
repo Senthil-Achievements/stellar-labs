@@ -10,9 +10,9 @@ import {
 } from "@/lib/seo";
 import { Sparkles, CheckCircle2, TrendingUp, Target, ArrowLeft, Megaphone } from "lucide-react";
 
-const PAGE_TITLE = "AI Ads & Automated Funnels — Meta & Google | The Ruins AI";
+const PAGE_TITLE = "Performance Ads & Landing Pages — Meta & Google | THERUINS";
 const PAGE_DESC =
-  "Need AI ads that convert? The Ruins AI builds automated Meta & Google ad systems with 50+ AI copy/creative angles from $1,200–$3,000 in 7–10 days.";
+  "THERUINS builds Meta and Google performance ad campaigns with high-converting landing pages and tracking — fixed-scope launches from $1,200 in 7–10 days.";
 const PAGE_KEYWORDS =
   "I need AI ads, how to build ads, how to build an ad campaign, AI ads agency, Meta ads automation, Google ads creative automation, automated ad copywriting, Meta recruitment ads, lower CPA with AI ads, The Ruins AI ads";
 

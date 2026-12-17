@@ -10,9 +10,9 @@ import {
 } from "@/lib/seo";
 import { Workflow, CheckCircle2, ArrowLeft, ArrowRight, Server, Bot, GitBranch, ShieldCheck } from "lucide-react";
 
-const PAGE_TITLE = "n8n Automation Services & Custom Workflows | The Ruins AI";
+const PAGE_TITLE = "n8n Automation Services & Custom Workflows | THERUINS";
 const PAGE_DESC =
-  "Hire n8n experts to build self-hosted workflows, AI agents and API integrations — fixed-scope sprints from $800, delivered in 1–3 weeks with full ownership.";
+  "THERUINS builds self-hosted n8n workflows, AI agents and API integrations — fixed-scope sprints from $800, delivered in 1–3 weeks with full ownership.";
 const PAGE_KEYWORDS =
   "n8n automation, n8n workflow automation, n8n developer, n8n consultant, n8n agency, n8n services, hire n8n developer, n8n ai agent, n8n vs make vs zapier, n8n self-hosted, workflow automation services, n8n automation agency";
 

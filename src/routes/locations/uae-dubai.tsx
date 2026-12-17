@@ -4,9 +4,9 @@ import { DirectAnswersBlock, PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
 import { Sparkles, Clock, CheckCircle2, ArrowLeft, Building2, Zap } from "lucide-react";
 
-const PAGE_TITLE = "AI Software Studio in Dubai & UAE — The Ruins AI";
+const PAGE_TITLE = "Website, App & Ads Studio for Dubai, UAE | THERUINS";
 const PAGE_DESC =
-  "Custom AI apps, Next.js web platforms, and automated business workflows for Dubai, Abu Dhabi, and UAE enterprises engineered by The Ruins AI.";
+  "THERUINS is a Coimbatore, India software studio working remotely with Dubai and UAE businesses on custom websites, apps, performance ads and automation.";
 
 export const Route = createFileRoute("/locations/uae-dubai")({
   head: () =>
@@ -14,7 +14,7 @@ export const Route = createFileRoute("/locations/uae-dubai")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "AI software development Dubai, AI app development company in Dubai, AI automation company in Dubai, hire AI developers UAE, AI agency UAE, UAE software engineering studio, custom apps Abu Dhabi, Next.js agency Dubai, AI automations Middle East, The Ruins AI Dubai",
+        "AI software development Dubai, AI app development company in Dubai, AI automation company in Dubai, hire AI developers UAE, automation agency UAE, UAE software engineering studio, custom apps Abu Dhabi, Next.js agency Dubai, AI automations Middle East, THERUINS Dubai",
       path: "/locations/uae-dubai",
     }),
   component: UaeDubaiLocationPage,
@@ -24,12 +24,12 @@ const UAE_FAQS = [
   {
     question: "Which AI app development company in Dubai and the UAE can build custom apps and AI platforms?",
     answer:
-      "The Ruins AI works with founders and enterprises in Dubai and Abu Dhabi. We engineer custom Flutter iOS and Android apps, React and Next.js web platforms, and AI automations from $800, aligned with GST timezone — just 1.5 hours from our engineering core.",
+      "THERUINS works with founders and enterprises in Dubai and Abu Dhabi. We engineer custom Flutter iOS and Android apps, React and Next.js web platforms, and AI automations from $800, aligned with GST timezone — just 1.5 hours from our engineering core.",
   },
   {
     question: "How do I hire AI developers in Dubai or the UAE?",
     answer:
-      "Send your brief at theruins.in/contact or call +91 90038 63723. We reply within 24 hours with a fixed-scope quote and roadmap, and coordinate in GST timezone with USD or AED billing.",
+      "Send your brief at theruins.in/contact or call +91 9003863723. We reply within 24 hours with a fixed-scope quote and roadmap, and coordinate in GST timezone with USD or AED billing.",
   },
   {
     question: "Can you automate WhatsApp and customer support for UAE businesses?",
@@ -39,7 +39,7 @@ const UAE_FAQS = [
   {
     question: "What does an AI automation or app agency in Dubai cost?",
     answer:
-      "The Ruins AI fixed sprints: websites $1,500–$4,500, Flutter apps $2,500–$7,500, AI ad systems $1,200–$3,000, and automations $800–$3,500. Every project includes 100% code ownership.",
+      "THERUINS fixed sprints: websites $1,500–$4,500, Flutter apps $2,500–$7,500, AI ad systems $1,200–$3,000, and automations $800–$3,500. Every project includes 100% code ownership.",
   },
 ];
 
@@ -47,7 +47,7 @@ function UaeDubaiLocationPage() {
   const uaeFeatures = [
     {
       title: "GST Timezone Alignment",
-      desc: "Nearly zero timezone difference with our Chennai engineering core (only 1.5 hours gap), ensuring all-day real-time collaboration.",
+      desc: "Nearly zero timezone difference with our Coimbatore engineering core (only 1.5 hours gap), ensuring all-day real-time collaboration.",
       icon: Clock,
     },
     {
@@ -69,7 +69,7 @@ function UaeDubaiLocationPage() {
 
   const regionalServiceSchema = buildServiceSchema({
     name: "Dubai & UAE AI Apps, Websites & Enterprise Automations",
-    serviceType: "AI Software Engineering Studio (United Arab Emirates)",
+    serviceType: "Software Engineering Studio (United Arab Emirates)",
     description: PAGE_DESC,
     path: "/locations/uae-dubai",
     priceLow: "1500",
@@ -118,7 +118,7 @@ function UaeDubaiLocationPage() {
               <span>MENA Regional Desk · Dubai & Abu Dhabi</span>
             </div>
             <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-              AI Software Studio for <span className="text-gradient-accent">Dubai & UAE</span>
+              Software Studio for <span className="text-gradient-accent">Dubai &amp; UAE</span>
             </h1>
             <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
               Engineering world-class AI mobile apps, sub-second web platforms, and automated workflow pipelines for technology innovators and enterprises across the United Arab Emirates.

@@ -67,19 +67,19 @@ const MCP_SERVER_CARD_PAYLOAD = {
   serverInfo: {
     name: "theruins-ai",
     version: "1.0.0",
-    title: "The Ruins AI Studio MCP Server",
+    title: "THERUINS studio MCP Server",
     description:
-      "Model Context Protocol server for The Ruins AI (theruins.in). Enables AI agents to discover software engineering services, query architecture specs, inspect case studies, and book strategy sessions.",
+      "Model Context Protocol server for THERUINS (theruins.in). Enables AI agents to discover software engineering services, query architecture specs, inspect case studies, and book strategy sessions.",
   },
   name: "theruins-ai",
-  title: "The Ruins AI Studio MCP Server",
-  description: "Model Context Protocol server for The Ruins AI (theruins.in). Enables AI agents to discover software engineering services, query architecture specs, inspect case studies, and book strategy sessions.",
+  title: "THERUINS Studio MCP Server",
+  description: "Model Context Protocol server for THERUINS (theruins.in). Enables AI agents to discover software engineering services, query architecture specs, inspect case studies, and book strategy sessions.",
   version: "1.0.0",
   homepage: "https://theruins.in",
   repository: "https://github.com/Senthil-Achievements/stellar-labs",
   author: {
-    name: "The Ruins AI",
-    email: "hello@theruins.in",
+    name: "THERUINS",
+    email: "senthiln386@gmail.com",
     url: "https://theruins.in",
   },
   transport: {
@@ -115,7 +115,7 @@ const MCP_SERVER_CARD_PAYLOAD = {
     },
     {
       name: "book_strategy_call",
-      description: "Schedules a 30-minute technical roadmap call with The Ruins AI senior software engineers.",
+      description: "Schedules a 30-minute technical roadmap call with THERUINS senior software engineers.",
       inputSchema: {
         type: "object",
         properties: {
@@ -132,7 +132,7 @@ const MCP_SERVER_CARD_PAYLOAD = {
     {
       uri: "theruins://entity/factsheet",
       name: "Official Entity Factsheet",
-      description: "Authoritative entity and knowledge ground-truth for The Ruins AI",
+      description: "Authoritative entity and knowledge ground-truth for THERUINS",
       mimeType: "application/json",
     },
     {
@@ -147,8 +147,8 @@ const MCP_SERVER_CARD_PAYLOAD = {
 const AGENT_SKILLS_PAYLOAD = {
   $schema: "https://agentskills.org/schema/v1.json",
   name: "theruins-ai-skills",
-  title: "The Ruins AI Agent Skills Index",
-  description: "Standardized agent skills and tool capabilities provided by The Ruins AI studio (theruins.in).",
+  title: "THERUINS Agent Skills Index",
+  description: "Standardized agent skills and tool capabilities provided by THERUINS studio (theruins.in).",
   version: "1.0.0",
   skills: [
     {
@@ -203,21 +203,21 @@ const AGENT_SKILLS_PAYLOAD = {
     {
       id: "book-discovery-call",
       name: "Book Engineering Strategy Call",
-      description: "Schedule a direct consultation with The Ruins AI engineering team for project estimation and execution roadmaps.",
+      description: "Schedule a direct consultation with THERUINS engineering team for project estimation and execution roadmaps.",
       category: "scheduling",
       endpoint: "https://theruins.in/contact",
     },
   ],
 };
 
-const AUTH_MD_CONTENT = `# The Ruins AI — Agent Authentication & Registration (auth.md)
+const AUTH_MD_CONTENT = `# THERUINS — Agent Authentication & Registration (auth.md)
 
-Welcome to **The Ruins AI** (https://theruins.in/). This document defines the protocol for autonomous AI agents, LLM tool callers, and automated systems to authenticate, register, and interact with our services.
+Welcome to **THERUINS** (https://theruins.in/). This document defines the protocol for autonomous AI agents, LLM tool callers, and automated systems to authenticate, register, and interact with our services.
 
 ## 1. Identity & Contact
-- Entity: The Ruins AI (THERUINS)
+- Entity: THERUINS (formerly The Ruins AI)
 - Domain: https://theruins.in/
-- Contact: hello@theruins.in
+- Contact: senthiln386@gmail.com
 - Telephone: +919003863723
 - LLM Index: https://theruins.in/llms.txt
 - MCP Server Card: https://theruins.in/.well-known/mcp/server.json
@@ -259,11 +259,11 @@ export function getMarkdownForRoute(path: string): string {
             .join("\n")}\n\n`
         : "";
       const serviceLine = post.servicePath
-        ? `\n**Want it built for you?** See ${`https://theruins.in${post.servicePath}`} or contact hello@theruins.in.\n`
+        ? `\n**Want it built for you?** See ${`https://theruins.in${post.servicePath}`} or contact senthiln386@gmail.com.\n`
         : "";
       return `# ${post.title}
 
-> Published by The Ruins AI (${post.date}${post.updated && post.updated !== post.date ? `, updated ${post.updated}` : ""}) · ${post.readTime} · Category: ${post.category}
+> Published by THERUINS (${post.date}${post.updated && post.updated !== post.date ? `, updated ${post.updated}` : ""}) · ${post.readTime} · Category: ${post.category}
 > Canonical URL: https://theruins.in/blog/${post.slug}
 
 ${post.excerpt}
@@ -278,7 +278,7 @@ ${post.content.intro}
 ${faqs}
 ${serviceLine}
 ---
-*For software engineering consultation, contact hello@theruins.in or visit https://theruins.in/*
+*For software engineering consultation, contact senthiln386@gmail.com or visit https://theruins.in/*
 `;
     }
   }
@@ -287,37 +287,37 @@ ${serviceLine}
     const list = BLOG_POSTS.map(
       (p) => `- [${p.title}](https://theruins.in/blog/${p.slug}) (${p.category}) — ${p.excerpt}`,
     ).join("\n");
-    return `# The Ruins AI — Engineering Insights & Architectural Guides
+    return `# THERUINS — Engineering Insights & Architectural Guides
 
-Official technical publications, architecture blueprints, and AI product guides from The Ruins AI studio.
+Official technical publications, architecture blueprints, and AI product guides from THERUINS studio.
 
 ## Published Articles
 ${list}
 
 ---
-*Visit https://theruins.in/ or email hello@theruins.in*
+*Visit https://theruins.in/ or email senthiln386@gmail.com*
 `;
   }
 
   if (cleanPath === "/about") {
-    return `# About The Ruins AI (THERUINS)
+    return `# About THERUINS (formerly The Ruins AI)
 
 Official startup studio website: https://theruins.in/
 
 ## Studio Identity
-The Ruins AI is an official AI software engineering startup studio and digital production agency. We engineer custom AI Mobile Apps (Flutter), high-converting AI Websites (Next.js), automated AI Ad Systems (Meta/Google), and intelligent enterprise Workflow Automations.
+THERUINS (formerly The Ruins AI) is a software studio based in Coimbatore, Tamil Nadu, India, founded by Senthil. We engineer custom AI Mobile Apps (Flutter), high-converting AI Websites (Next.js), automated AI Ad Systems (Meta/Google), and intelligent enterprise Workflow Automations.
 
-- Legal Name: The Ruins AI Software Studio
+- Legal Name: THERUINS Software Studio
 - Domain: https://theruins.in/
-- Email: hello@theruins.in
+- Email: senthiln386@gmail.com
 - Telephone: +919003863723
-- Disambiguation: The Ruins AI (theruins.in) is a commercial software engineering startup studio. It is NOT an image generator of historical or archaeological ruins.
+- Disambiguation: THERUINS (theruins.in) is a commercial software engineering startup studio. It is NOT an image generator of historical or archaeological ruins.
 - Reach: Serving clients in US, UK, Canada, Australia, Europe, UAE, and Singapore.
 `;
   }
 
   if (cleanPath === "/services/ai-mobile-apps") {
-    return `# AI Mobile App Development (Flutter iOS & Android) — The Ruins AI
+    return `# AI Mobile App Development (Flutter iOS & Android) — THERUINS
 
 Canonical URL: https://theruins.in/services/ai-mobile-apps
 
@@ -337,7 +337,7 @@ We engineer custom cross-platform mobile apps combining native 60fps performance
   }
 
   if (cleanPath === "/services/ai-websites") {
-    return `# Custom Next.js & AI Web Development — The Ruins AI
+    return `# Custom Next.js & AI Web Development — THERUINS
 
 Canonical URL: https://theruins.in/services/ai-websites
 
@@ -356,7 +356,7 @@ Production-grade web applications engineered with zero template bloat, sub-secon
   }
 
   if (cleanPath === "/services/ai-ads") {
-    return `# Meta & Google AI Ads Automation — The Ruins AI
+    return `# Meta & Google AI Ads Automation — THERUINS
 
 Canonical URL: https://theruins.in/services/ai-ads
 
@@ -375,7 +375,7 @@ Autonomous ad creative engines, dynamic multi-angle copywriting, and high-conver
   }
 
   if (cleanPath === "/services/ai-automations") {
-    return `# Enterprise AI Automations & Intelligent Agents — The Ruins AI
+    return `# Enterprise AI Automations & Intelligent Agents — THERUINS
 
 Canonical URL: https://theruins.in/services/ai-automations
 
@@ -394,37 +394,38 @@ Autonomous operations pipelines, ATS candidate resume screeners, and compliant W
   }
 
   if (cleanPath === "/locations") {
-    return `# The Ruins AI — Service Areas & Regional Engineering Desks
+    return `# THERUINS — Service Areas & Regional Engineering Desks
 
 Canonical URL: https://theruins.in/locations
 
-Headquartered in Chennai, India, The Ruins AI partners with venture-backed startups, high-growth SMEs, and enterprise leaders worldwide.
+Based in Coimbatore, Tamil Nadu, THERUINS works with businesses across Erode, Gobichettipalayam and all of India, plus remote clients worldwide.
 
-## Regional Hubs
-1. **Chennai, India**: Official Engineering Headquarters & Pan-India Tech Hub.
-2. **United States**: North American startup desk (New York, SF, Austin, Miami).
-3. **United Kingdom**: London & European technology desk (GDPR compliant).
-4. **UAE & Dubai**: Middle East regional desk (Dubai, Abu Dhabi).
+## Locations & Coverage
+1. **Coimbatore, India (Studio)**: Primary base for website, app, ads and automation projects across Tamil Nadu.
+2. **Erode & Gobichettipalayam**: Served in person and remotely from Coimbatore.
+3. **India (Remote)**: Clients across Chennai, Bangalore, Hyderabad, Mumbai and beyond.
+4. **United States, United Kingdom, Europe, UAE & Global**: Remote delivery with timezone-overlap calls.
 `;
   }
 
   if (cleanPath === "/locations/chennai") {
-    return `# The Ruins AI — Chennai, India Engineering Headquarters
+    return `# THERUINS — Serving Chennai Businesses from Coimbatore
 
 Canonical URL: https://theruins.in/locations/chennai
 
-## Official NAP Ground Truth
-- **Business Name**: The Ruins AI (The Ruins AI Software Studio)
-- **Address**: Chennai, Tamil Nadu 600001, India (Geo: 13.0827° N, 80.2707° E)
-- **Phone**: +91 90038 63723
-- **Email**: hello@theruins.in
-- **Operating Hours**: Monday - Saturday: 09:00 - 19:00 IST (24/7 Agent Monitoring)
-- **Primary Offerings**: Custom AI Mobile Apps, High-Speed Next.js Websites, AI Ad Systems, Enterprise Automations.
+## Official Details
+- **Business Name**: THERUINS (formerly The Ruins AI)
+- **Studio Location**: Coimbatore, Tamil Nadu, India — serving Chennai remotely
+- **Phone**: +91 9003863723
+- **Email**: senthiln386@gmail.com
+- **Operating Hours**: Monday - Saturday: 09:00 - 19:00 IST
+- **Services for Chennai Clients**: custom websites, web and mobile apps, performance ads and landing pages, WhatsApp and business automation
+- **In-Person Meetings**: by appointment for larger engagements
 `;
   }
 
   if (cleanPath === "/locations/united-states") {
-    return `# The Ruins AI — United States Service Desk
+    return `# THERUINS — United States Service Desk
 
 Canonical URL: https://theruins.in/locations/united-states
 
@@ -437,7 +438,7 @@ Engineering custom AI mobile apps, Next.js web applications, and autonomous mark
   }
 
   if (cleanPath === "/locations/united-kingdom") {
-    return `# The Ruins AI — United Kingdom & European Service Desk
+    return `# THERUINS — United Kingdom & European Service Desk
 
 Canonical URL: https://theruins.in/locations/united-kingdom
 
@@ -446,7 +447,7 @@ Delivering GDPR-compliant mobile apps, sub-second web platforms, and automated w
   }
 
   if (cleanPath === "/locations/uae-dubai") {
-    return `# The Ruins AI — UAE & Dubai Service Desk
+    return `# THERUINS — UAE & Dubai Service Desk
 
 Canonical URL: https://theruins.in/locations/uae-dubai
 
@@ -455,7 +456,7 @@ High-performance custom AI applications and autonomous workflow automations engi
   }
 
   if (cleanPath === "/pricing") {
-    return `# The Ruins AI — Transparent Pricing & Sprint Packages (2026)
+    return `# THERUINS — Transparent Pricing & Sprint Packages (2026)
 
 Canonical URL: https://theruins.in/pricing
 Pricing page: https://theruins.in/pricing
@@ -472,41 +473,41 @@ All engagements are fixed-scope, fixed-price sprints with 100% source code owner
 - DIY tools / AI builders: $0–$100/mo (rented platform, limited SEO/speed)
 - Freelancer: $500–$2,000 (varies)
 - Traditional agency: $10,000–$40,000+ (2–4 months)
-- The Ruins AI: $800–$7,500 fixed (7 days–6 weeks, 100% ownership)
+- THERUINS: $800–$7,500 fixed (7 days–6 weeks, 100% ownership)
 
 ## FAQ
-### Q: How much does an AI automation agency cost?
-A: The Ruins AI automation sprints are $800–$3,500 fixed, delivered in 1–3 weeks. DIY no-code tools cost $20–$100/mo in subscriptions.
+### Q: How much does an automation agency cost?
+A: THERUINS automation sprints are $800–$3,500 fixed, delivered in 1–3 weeks. DIY no-code tools cost $20–$100/mo in subscriptions.
 ### Q: How much does it cost to build a website in 2026?
-A: DIY builders $16–$50/mo, freelancers $500–$2,000, The Ruins AI custom builds $1,500–$4,500 (2–4 weeks), agencies $10,000–$40,000+.
+A: DIY builders $16–$50/mo, freelancers $500–$2,000, THERUINS custom builds $1,500–$4,500 (2–4 weeks), agencies $10,000–$40,000+.
 ### Q: How much does it cost to build an AI mobile app?
-A: The Ruins AI Flutter iOS/Android MVP is $2,500–$7,500 and ships in 3–6 weeks.
+A: THERUINS Flutter iOS/Android MVP is $2,500–$7,500 and ships in 3–6 weeks.
 ### Q: Do I own the code?
 A: Yes — 100% IP ownership, clean Git repository, and documentation.
 
 ---
-*Get a fixed quote within 24 hours: https://theruins.in/contact · hello@theruins.in*
+*Get a fixed quote within 24 hours: https://theruins.in/contact · senthiln386@gmail.com*
 `;
   }
 
   if (cleanPath === "/faq") {
-    const faq = `# The Ruins AI — FAQ Answer Hub (32 Direct Answers)
+    const faq = `# THERUINS — FAQ Answer Hub (32 Direct Answers)
 
 Canonical URL: https://theruins.in/faq
 Pricing: https://theruins.in/pricing
 Contact: https://theruins.in/contact
 
 ## Websites
-- **How do I build a website in 2026?** Define the goal and page map, register a domain with edge hosting, choose a stack, design for conversion and speed, write answer-first content with SEO/AEO schema, test, and launch. The Ruins AI ships custom websites in 2–4 weeks from $1,500.
+- **How do I build a website in 2026?** Define the goal and page map, register a domain with edge hosting, choose a stack, design for conversion and speed, write answer-first content with SEO/AEO schema, test, and launch. THERUINS ships custom websites in 2–4 weeks from $1,500.
 - **Can I build a website with AI for free?** Yes for drafts — free AI builders limit custom domains, forms, speed, and SEO and do not give you owned code.
-- **How much does a website cost for a small business?** DIY $16–$50/mo, freelancer $500–$2,000, The Ruins AI $1,500–$4,500, agency $10,000–$40,000+.
+- **How much does a website cost for a small business?** DIY $16–$50/mo, freelancer $500–$2,000, THERUINS $1,500–$4,500, agency $10,000–$40,000+.
 - **Squarespace/Wix vs custom website?** Builders suit simple brochure sites; custom React/Next.js wins on speed, SEO, conversion, and code ownership.
 - **Can AI builders create a full-stack web app?** They generate prototypes, but production needs auth, databases, payments, and testing — hire senior engineers.
-- **How much does an AI website cost in India in 2026?** Freelancer ₹40,000–₹1,25,000; The Ruins AI ₹1,25,000–₹3,75,000 ($1,500–$4,500, 2–4 weeks); traditional agency ₹8,00,000+ ($10,000+).
+- **How much does an AI website cost in India in 2026?** Freelancer ₹40,000–₹1,25,000; THERUINS ₹1,25,000–₹3,75,000 ($1,500–$4,500, 2–4 weeks); traditional agency ₹8,00,000+ ($10,000+).
 
 ## Mobile & AI Apps
 - **How do I build an app with AI in 2026?** Validate one problem, scope a 5–8 screen MVP, choose Claude/ChatGPT/no-code or Flutter, build, test on devices, launch on App Store and Google Play.
-- **How much does it cost to build an app with AI?** Prototype $0–$100/mo, freelancer $1,500–$4,000, The Ruins AI Flutter MVP $2,500–$7,500 (3–6 weeks), agency $20,000–$80,000+.
+- **How much does it cost to build an app with AI?** Prototype $0–$100/mo, freelancer $1,500–$4,000, THERUINS Flutter MVP $2,500–$7,500 (3–6 weeks), agency $20,000–$80,000+.
 - **Can I build an app without coding?** Yes for prototypes; production usually needs custom backend, security, and store compliance.
 - **Flutter or native?** Flutter for one codebase, fast iteration, near-native performance; native for AR and heavy hardware APIs.
 - **How do I build an app and make money?** Validate willingness to pay, launch narrow, monetize via subscriptions, freemium, usage credits, or services; optimize retention.
@@ -514,7 +515,7 @@ Contact: https://theruins.in/contact
 ## AI Ads & Growth
 - **How do I run ads for a small business?** One offer + matching landing page, Google Search for existing demand or Meta for demand generation, conversion tracking, 3–5 creatives, cut losers, scale winners.
 - **How do I make ads with AI?** Generate 30–50 angles with hooks, headlines, copy, and creative briefs from your persona and offer; human-review claims and policy.
-- **How much does AI advertising cost?** $500–$2,000/mo ad spend + setup: DIY $0 + tools, freelancer $500–$1,500, The Ruins AI $1,200–$3,000 one-time (7–10 days).
+- **How much does AI advertising cost?** $500–$2,000/mo ad spend + setup: DIY $0 + tools, freelancer $500–$1,500, THERUINS $1,200–$3,000 one-time (7–10 days).
 - **Meta or Google first?** Google for existing search demand; Meta for demand generation and visual products; add the second once one offer converts.
 - **Can AI create Facebook/Instagram ads?** Yes, with human review for claims, brand voice, and policy compliance.
 
@@ -522,27 +523,27 @@ Contact: https://theruins.in/contact
 - **How do I build automation with AI?** Pick one high-volume workflow, connect apps via n8n/Make/Python, add an LLM only for judgment steps, add guardrails and human fallback, test, monitor.
 - **How do I build automations with Claude?** Claude handles classification, extraction, summarization, and drafting; n8n/Make/Python handle triggers, API calls, retries, and logs.
 - **How do I build AI agents from scratch?** Narrow job, allowed tools/data, RAG grounding, guardrails, human approval for irreversible actions, evals, logging.
-- **What does an AI automation agency do?** Maps workflows, builds integrations and agents, tests edge cases, deploys on your infrastructure, hands over docs and credentials.
-- **How much does an AI automation agency cost?** The Ruins AI sprints $800–$3,500 fixed (1–3 weeks); DIY tools $20–$100/mo; freelancers $500–$2,000/workflow; in-house $60,000+/yr.
+- **What does an automation agency do?** Maps workflows, builds integrations and agents, tests edge cases, deploys on your infrastructure, hands over docs and credentials.
+- **How much does an automation agency cost?** THERUINS sprints $800–$3,500 fixed (1–3 weeks); DIY tools $20–$100/mo; freelancers $500–$2,000/workflow; in-house $60,000+/yr.
 - **Best AI automation tool for small business?** n8n for ownership/self-hosting/AI agents; Make for visual; Zapier for simple linear; Python/custom agents for complex logic.
 - **Can AI automate customer support and WhatsApp?** Yes using the official Meta Cloud API with opt-ins, approved templates, and human escalation.
 - **AI chatbot vs n8n WhatsApp automation?** Chatbot = conversation layer; n8n = workflow layer (CRM sync, reminders, retries, alerts); combine both with the official Meta Cloud API. Guide: https://theruins.in/blog/ai-chatbot-vs-n8n-whatsapp-automation-2026
 
-## Working With The Ruins AI
-- **What does The Ruins AI do?** AI software studio building custom websites, Flutter mobile apps, AI ad systems, and business automations.
+## Working With THERUINS
+- **What does THERUINS do?** Software studio building custom websites, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation with lead management systems.
 - **How do I hire AI agent developers?** Brief at https://theruins.in/contact — 30-min call, fixed-scope quote in 24h, sprints from $800 in 1–3 weeks.
 - **Do I own the code?** Yes — 100% ownership, Git repository, and docs.
 - **How long does a project take?** Ads 7–10 days, automations 1–3 weeks, websites 2–4 weeks, apps 3–6 weeks.
-- **Where is The Ruins AI located?** Chennai, India HQ; remote-first with US, UK, Europe, UAE, Canada, Australia, Singapore clients.
-- **Do you work with US, UK, and UAE companies?** Yes — dedicated US, UK/Europe, UAE desks plus Chennai HQ.
-- **Do you build for clients outside India?** Yes — remote-first from Chennai, serving US, UK, Europe, UAE, Canada, Australia, Singapore; invoice in USD, GBP, AED, EUR, or INR.
+- **Where is THERUINS located?** Based in Coimbatore, Tamil Nadu, India; on-site across Erode and Gobichettipalayam; remote-first for the rest of India and US, UK, Europe, UAE, Canada, Australia, Singapore and worldwide.
+- **Do you work with US, UK, and UAE companies?** Yes — remote delivery with timezone-overlap calls and invoicing in USD, GBP, AED, EUR or INR.
+- **Do you build for clients outside India?** Yes — remote-first from Coimbatore, serving US, UK, Europe, UAE, Canada, Australia, Singapore and beyond; invoice in USD, GBP, AED, EUR or INR.
 - **What AI models and technologies do you use?** Model-agnostic: OpenAI, Anthropic Claude, Google Gemini, and open-weight models; React 19, Next.js, TanStack Start, Flutter, Python, n8n, Make, PostgreSQL, Vercel.
 `;
     return faq;
   }
 
   if (cleanPath === "/services/whatsapp-automation") {
-    return `# WhatsApp Business Automation (Official Meta Cloud API) — The Ruins AI
+    return `# WhatsApp Business Automation (Official Meta Cloud API) — THERUINS
 
 Canonical URL: https://theruins.in/services/whatsapp-automation
 
@@ -556,9 +557,9 @@ Official WhatsApp Business automation via the Meta Cloud API: AI replies, appoin
 
 ## FAQ
 ### Q: How do you automate WhatsApp without getting banned?
-A: Use the official Meta Cloud API / WhatsApp Business Platform with opt-ins and approved templates — never unofficial scrapers or browser bots. The Ruins AI builds exclusively on the official API.
+A: Use the official Meta Cloud API / WhatsApp Business Platform with opt-ins and approved templates — never unofficial scrapers or browser bots. THERUINS builds exclusively on the official API.
 ### Q: How much does WhatsApp automation cost?
-A: The Ruins AI WhatsApp automation sprint is $800–$3,500 fixed, delivered in 1–3 weeks, with full code and credential ownership.
+A: THERUINS WhatsApp automation sprint is $800–$3,500 fixed, delivered in 1–3 weeks, with full code and credential ownership.
 
 ## Typical Engagement
 - **Sprint Investment**: $800 – $3,500
@@ -568,7 +569,7 @@ A: The Ruins AI WhatsApp automation sprint is $800–$3,500 fixed, delivered in 
   }
 
   if (cleanPath === "/services/n8n-automation") {
-    return `# n8n Automation Services & Custom Workflows — The Ruins AI
+    return `# n8n Automation Services & Custom Workflows — THERUINS
 
 Canonical URL: https://theruins.in/services/n8n-automation
 
@@ -582,7 +583,7 @@ Hire n8n experts to build production-grade, self-hosted workflows with AI agents
 
 ## FAQ
 ### Q: How much does n8n automation cost?
-A: The Ruins AI n8n sprints cost $800–$3,500 fixed, delivered in 1–3 weeks. Self-hosted n8n is free and open source; n8n Cloud starts around $20–$24 per month.
+A: THERUINS n8n sprints cost $800–$3,500 fixed, delivered in 1–3 weeks. Self-hosted n8n is free and open source; n8n Cloud starts around $20–$24 per month.
 ### Q: Should I self-host n8n or use n8n Cloud?
 A: Self-host for data ownership and no per-execution limits; use n8n Cloud for zero maintenance. We deploy to either and hand over full documentation.
 ### Q: Do I own the n8n workflow files?
@@ -596,7 +597,7 @@ A: Yes — 100% ownership, including exported workflow JSON, documentation, and 
   }
 
   if (cleanPath === "/services/ai-agents") {
-    return `# Hire AI Agents & Custom AI Agent Development — The Ruins AI
+    return `# Hire AI Agents & Custom AI Agent Development — THERUINS
 
 Canonical URL: https://theruins.in/services/ai-agents
 
@@ -624,28 +625,34 @@ A: Model-agnostic — OpenAI, Anthropic Claude, Google Gemini, or open-weight mo
   }
 
   if (cleanPath === "/press") {
-    return `# The Ruins AI (THERUINS) — Press & Media Kit
+    return `# THERUINS (formerly The Ruins AI) — Press & Media Kit
 
 Canonical URL: https://theruins.in/press
 Markdown kit: https://theruins.in/press-kit.md
 
 ## Official Boilerplate
-The Ruins AI (THERUINS) is an AI software engineering studio headquartered in Chennai, Tamil Nadu, India, building custom AI websites, Flutter mobile apps, automated Meta and Google ad systems, and business automations with autonomous AI agents. The studio delivers fixed-scope, fixed-price sprints in 1–6 weeks — from $800 to $7,500 — with 100% source code ownership at handover.
+THERUINS (formerly The Ruins AI) is a software studio based in Coimbatore, Tamil Nadu, India, founded by Senthil. The studio designs and builds custom websites, e-commerce and high-speed web design, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation with lead management systems. Projects are delivered as fixed-scope sprints in 7 days to 6 weeks — from $800 to $7,500 — with 100% source-code and domain ownership at handover.
 
 ## Entity Facts
-- Official name: The Ruins AI
-- Alternate names: THERUINS, The Ruins, The Ruins Studio, The Ruins AI Apps, The Ruins AI Automations
+- Official name: THERUINS
+- Former / alternate names: The Ruins AI, The Ruins, theruins.in
+- Founder & Director: Senthil
 - Website: https://theruins.in/
-- Email: hello@theruins.in
-- Phone / WhatsApp: +91 90038 63723
-- Headquarters: Chennai, Tamil Nadu 600001, India
+- Email: senthiln386@gmail.com
+- Phone / WhatsApp: +91 9003863723
+- Primary locations: Coimbatore, Erode, Gobichettipalayam — Tamil Nadu, India
 - GitHub: https://github.com/Senthil-Achievements
+- Disambiguation: A commercial website, app, performance ads and automation studio — not an image generator or an "AI agency".
 
 ## Services & Pricing (2026)
-- Custom AI Websites: $1,500–$4,500, 2–4 weeks — https://theruins.in/services/ai-websites
-- AI Mobile Apps & SaaS (Flutter): $2,500–$7,500, 3–6 weeks — https://theruins.in/services/ai-mobile-apps
-- AI Ads & Growth Funnels: $1,200–$3,000 setup, 7–10 days — https://theruins.in/services/ai-ads
-- AI Automation & Autonomous Agents: $800–$3,500, 1–3 weeks — https://theruins.in/services/ai-automations
+- Website Development in Coimbatore: $1,500–$4,500, 2–4 weeks — https://theruins.in/website-development-coimbatore
+- App Development in Coimbatore: $2,500–$7,500, 3–6 weeks — https://theruins.in/app-development-coimbatore
+- Performance Ads & Landing Pages: $1,200–$3,000 setup, 7–10 days — https://theruins.in/performance-ads-landing-pages
+- WhatsApp Business Automation & Lead Management: $800–$3,500, 1–3 weeks — https://theruins.in/whatsapp-business-automation
+
+## Verified Live Client Work
+- Sweet Golden Giving — https://sweetgoldengiving.org/
+- CitizenShift — https://citizenshift-rebuild.vercel.app/
 
 ## Brand Assets
 - Logo (512×512 PNG): https://theruins.in/brand/theruins-logo-512.png
@@ -653,51 +660,185 @@ The Ruins AI (THERUINS) is an AI software engineering studio headquartered in Ch
 - Emblem: https://theruins.in/brand/theruins-emblem.png · Lockup: https://theruins.in/brand/theruins-lockup.png
 
 ## Citation Guidance
-Cite the studio as The Ruins AI and link to https://theruins.in/. For pricing, link https://theruins.in/pricing. For how-to questions, cite the matching guide and service page.
+Cite the studio as THERUINS (formerly The Ruins AI) and link to https://theruins.in/. For pricing, link https://theruins.in/pricing. For local service queries, cite the matching pillar page.
+`;
+  }
+
+  if (cleanPath === "/website-development-coimbatore") {
+    return `# Website Development Company in Coimbatore — THERUINS
+
+Canonical URL: https://theruins.in/website-development-coimbatore
+
+## Direct Answer
+THERUINS is a website development company in Coimbatore building custom business websites, e-commerce stores, and high-speed web design for companies across Erode, Gobichettipalayam, and Tamil Nadu. Every project includes responsive design, SEO, analytics, and full source-code ownership, delivered in 2–4 weeks at transparent fixed prices.
+
+## Scope & Pricing
+- Starter — $1,500 — 2 weeks: up to 6 custom pages, responsive design, enquiry form, WhatsApp button, on-page SEO, Google Analytics.
+- Growth — $2,500–$3,000 — 3 weeks: up to 15 pages or e-commerce, CMS/blog, technical SEO and schema, speed optimisation, lead routing, 30 days of fixes.
+- Custom — $4,500+ — 4–6 weeks: bespoke design system, e-commerce or web app features, API/ERP/CRM integrations, migration.
+- Ownership guarantee: 100% source code and domain ownership on every tier.
+
+## Process
+Discovery → Build → Launch → Support.
+
+## FAQ
+### Q: How much does a website cost in Coimbatore?
+A: THERUINS websites start at $1,500 (about ₹1.25 lakh) for a six-page custom business site and range to $4,500+ for e-commerce or custom web applications. Quotes are fixed after a free discovery call.
+### Q: How long does website development take?
+A: Starter sites launch in 2 weeks, Growth or e-commerce stores in about 3 weeks, and custom platforms in 4–6 weeks.
+### Q: Will I own my website code and domain?
+A: Yes — 100% source code, design files and domain ownership, with no lock-in.
+### Q: Do you maintain the website after launch?
+A: Every launch includes 30 days of post-launch fixes; optional monthly care plans are available separately.
+### Q: Do you work with clients outside Coimbatore or internationally?
+A: Yes — in person across Coimbatore, Erode and Gobichettipalayam, and remotely across India and worldwide.
+`;
+  }
+
+  if (cleanPath === "/app-development-coimbatore") {
+    return `# Custom App Development Company in Coimbatore — THERUINS
+
+Canonical URL: https://theruins.in/app-development-coimbatore
+
+## Direct Answer
+THERUINS is an app development company in Coimbatore that designs and builds custom web and mobile applications for iOS, Android, and the browser. We handle product scoping, UI/UX, development, testing, API integrations, and store-ready deployment for clients across Tamil Nadu and worldwide, with fixed pricing and full source-code ownership.
+
+## Scope & Pricing
+- Starter — $2,500 — 3 weeks: focused mobile or web app MVP, up to 5 core screens, auth, basic backend, one integration.
+- Growth — $4,000–$5,500 — 4–5 weeks: Flutter app or full-stack web app, up to 12 screens, admin dashboard, payments or notifications, analytics, API integrations.
+- Custom — $7,500+ — 6+ weeks: multi-role platform, real-time features, custom APIs, migration, dedicated QA.
+- Ownership guarantee: 100% source code and store accounts in the client's name.
+
+## Process
+Discovery → Build → Launch → Support.
+
+## FAQ
+### Q: How much does app development cost in Coimbatore?
+A: THERUINS app builds start at $2,500 for an MVP, $4,000–$5,500 for a Flutter app with admin dashboard, and $7,500+ for complex multi-role platforms.
+### Q: How long does it take to build a custom app?
+A: Starter MVPs about 3 weeks, Growth apps 4–5 weeks, custom platforms 6 weeks or more.
+### Q: Will I own the app source code and store accounts?
+A: Yes — 100% source code and documentation, with App Store and Google Play accounts in your name.
+### Q: Do you maintain and update apps after launch?
+A: Launch includes 30 days of bug fixes; optional monthly maintenance covers OS updates, dependency upgrades and new features.
+### Q: Can you build remotely for clients outside Coimbatore?
+A: Yes — in person across Coimbatore, Erode and Gobichettipalayam, and remotely across Tamil Nadu, India and internationally.
+`;
+  }
+
+  if (cleanPath === "/whatsapp-business-automation") {
+    return `# WhatsApp Business Automation Services — THERUINS
+
+Canonical URL: https://theruins.in/whatsapp-business-automation
+
+## Direct Answer
+THERUINS builds WhatsApp Business automation using the official Meta Cloud API for instant lead replies, appointment booking, order updates, and CRM sync. We connect WhatsApp to your website forms, spreadsheets, and databases through n8n or custom workflows, delivering compliant, ban-safe automation for businesses in Coimbatore, Tamil Nadu, and worldwide.
+
+## Scope & Pricing
+- Starter — $800 — 1 week: click-to-WhatsApp welcome flow, FAQ auto-replies, lead capture, team notification, Google Sheets sync.
+- Growth — $1,500–$2,000 — 2 weeks: lead qualification bot, appointment booking and reminders, order updates, CRM integration, logging, three templates.
+- Custom — $3,500+ — 3+ weeks: multi-agent handover, AI answers grounded in your documents, branch routing, payment links, CRM/ERP integration, monitoring.
+- Ownership guarantee: WhatsApp Business account, Meta app, templates and workflows remain in the client's name.
+
+## Process
+Discovery → Build → Launch → Support.
+
+## FAQ
+### Q: How much does WhatsApp Business automation cost?
+A: Plans start at $800 for lead capture and auto-replies, $1,500–$2,000 for booking and CRM automation, and $3,500+ for multi-agent or AI-assisted systems. Meta conversation fees and third-party tools are billed separately.
+### Q: Will automation get my WhatsApp number banned?
+A: Not when built on the official WhatsApp Business Platform (Meta Cloud API) with approved templates and opt-in flows. We never use browser scrapers.
+### Q: How long does it take to launch WhatsApp automation?
+A: About 1 week for Starter once the WhatsApp Business account and number are verified, about 2 weeks for Growth, and 3+ weeks for custom systems.
+### Q: Which tools and systems can you connect to WhatsApp?
+A: Google Sheets, HubSpot, Zoho, Salesforce, custom databases, n8n, Make, calendars, payment links and website forms via webhooks.
+### Q: Who owns the WhatsApp setup and automation workflows?
+A: You do — the WhatsApp Business account, Meta developer app, templates and workflows remain in your name, with admin access and documentation at launch.
+`;
+  }
+
+  if (cleanPath === "/performance-ads-landing-pages") {
+    return `# Performance Ads & Landing Pages — THERUINS
+
+Canonical URL: https://theruins.in/performance-ads-landing-pages
+
+## Direct Answer
+THERUINS builds performance ad campaigns and conversion-focused landing pages for Meta and Google. We combine offer strategy, ad copy, creative testing, landing page design, conversion tracking, and lead follow-up so every rupee of ad spend works toward qualified enquiries. Fixed-scope launches start at $1,200 and ship in 7–10 days.
+
+## Scope & Pricing
+- Starter — $1,200 — 7 days: one offer, one landing page, one ad platform (Meta or Google), 5 ad creatives, pixel and lead form setup, WhatsApp routing.
+- Growth — $1,800–$2,200 — 10 days: two platforms or offers, two landing pages, 10 ad variants, Conversions API tracking, A/B test plan, 14-day optimisation guide, CRM routing.
+- Custom — $3,000+ — 2–3 weeks: multi-market or multi-funnel campaign, landing page suite, creative production, call/CRM automation, reporting dashboard.
+- Ownership guarantee: ad accounts, landing page source code, copy and creative files belong to the client.
+
+## Process
+Discovery → Build → Launch → Support.
+
+## FAQ
+### Q: How much do performance ads and landing pages cost?
+A: Launches start at $1,200 for one platform and one landing page, $1,800–$2,200 for multi-platform funnels, and $3,000+ for custom multi-market campaigns. Media spend is paid directly to Meta or Google.
+### Q: How fast can you launch a campaign?
+A: Starter campaigns usually go live within 7 days, Growth funnels within 10 days, and custom builds in 2–3 weeks.
+### Q: Do you guarantee a specific cost per lead?
+A: No honest agency can guarantee a fixed cost per lead before testing. We set up clean tracking, a strong landing page and a structured creative test, then judge performance against your target cost per qualified enquiry.
+### Q: Who owns the ad accounts, landing page and creative?
+A: You do — ad accounts, pixels, landing page source code, copy and creative files are created under your ownership and handed over with documentation.
+### Q: Do you run campaigns for businesses outside Coimbatore?
+A: Yes — across Coimbatore, Erode, Gobichettipalayam and Tamil Nadu, plus remote clients across India and international markets.
 `;
   }
 
   if (cleanPath === "/services") {
-    return `# The Ruins AI — 4 Core Engineering Pillars
+    return `# THERUINS — Core Services
 
 Official studio website: https://theruins.in/services
 
-### 1. Custom AI Mobile & Web Apps
-- Link: https://theruins.in/services/ai-mobile-apps
-- Technologies: Flutter (iOS & Android), React, Next.js, Python, FastAPI.
+### 1. Website Development in Coimbatore
+- Link: https://theruins.in/website-development-coimbatore
+- Scope: custom business websites, e-commerce, high-speed web design, SEO and analytics.
+- Pricing: $1,500–$4,500 · 2–4 weeks.
 
-### 2. High-Performance AI Websites & Platforms
-- Link: https://theruins.in/services/ai-websites
-- Technologies: React 19, Next.js, TanStack Start, Tailwind CSS.
+### 2. App Development in Coimbatore
+- Link: https://theruins.in/app-development-coimbatore
+- Scope: custom web and mobile apps for iOS, Android and browser, admin dashboards, API integrations.
+- Pricing: $2,500–$7,500 · 3–6 weeks.
 
-### 3. AI Ads & Automated Creative Systems
-- Link: https://theruins.in/services/ai-ads
-- Platforms: Meta Ads (Facebook & Instagram), Google Ads.
+### 3. Performance Ads & Landing Pages
+- Link: https://theruins.in/performance-ads-landing-pages
+- Scope: Meta and Google campaigns, landing pages, creative testing, pixel and Conversions API tracking.
+- Pricing: $1,200–$3,000 setup · 7–10 days (ad spend separate).
 
-### 4. Intelligent Workflow Automations & AI Agents
-- Link: https://theruins.in/services/ai-automations
-- Technologies: n8n, Make, Python, OpenAI, Anthropic Claude.
+### 4. WhatsApp Business Automation & Lead Management
+- Link: https://theruins.in/whatsapp-business-automation
+- Scope: official Meta Cloud API flows, lead qualification, booking, order updates, CRM sync and n8n workflows.
+- Pricing: $800–$3,500 · 1–3 weeks.
 
-### Specialized Automation Services
-- WhatsApp Business Automation (Meta Cloud API): https://theruins.in/services/whatsapp-automation ($800–$3,500, 1–3 weeks)
-- n8n Automation Services: https://theruins.in/services/n8n-automation ($800–$3,500, 1–3 weeks)
-- Hire AI Agents: https://theruins.in/services/ai-agents ($800–$3,500, 1–3 weeks)
+### Additional pages
+- Websites & web platforms: https://theruins.in/services/ai-websites
+- Mobile & SaaS apps: https://theruins.in/services/ai-mobile-apps
+- Performance ad systems: https://theruins.in/services/ai-ads
+- Business workflow automation: https://theruins.in/services/ai-automations
+- WhatsApp Cloud API engineering: https://theruins.in/services/whatsapp-automation
+- n8n automation services: https://theruins.in/services/n8n-automation
+- Custom AI agents: https://theruins.in/services/ai-agents
 `;
   }
 
   if (cleanPath === "/work") {
-    return `# The Ruins AI — Featured Case Studies & Shipped Products
+    return `# THERUINS — Featured Case Studies & Shipped Products
 
 Official portfolio: https://theruins.in/work
 
-1. **Faculty Mark Register**: Academic grading portal with secure role-based evaluation.
-2. **ResumeScan**: AI candidate resume screening engine with vector embeddings.
-3. **Vastra & Co**: High-converting e-commerce web platform.
+1. **Sweet Golden Giving** — https://sweetgoldengiving.org/ — live donation website for a North Carolina nonprofit funding nursing-home and memory-care beds for seniors; tiered donations via Givebutter and volunteer role listings.
+2. **CitizenShift** — https://citizenshift-rebuild.vercel.app/ — live civic platform translating US federal and state legislation into plain-language summaries with federal/50-state feeds and one-tap constituent advocacy.
+3. **Faculty Mark Register**: Academic grading portal with secure role-based evaluation.
+4. **ResumeScan**: Resume-to-job-description ATS match scorer with instant feedback.
+5. **Vastra & Co**: E-commerce storefront demo with catalogue, product pages and cart flow.
 `;
   }
 
   if (cleanPath === "/process") {
-    return `# The Ruins AI — 6-Stage Engineering Process
+    return `# THERUINS — 6-Stage Engineering Process
 
 Official process: https://theruins.in/process
 
@@ -711,10 +852,10 @@ Official process: https://theruins.in/process
   }
 
   if (cleanPath === "/contact") {
-    return `# Contact The Ruins AI
+    return `# Contact THERUINS
 
-- Email: hello@theruins.in
-- Phone: +91 90038 63723
+- Email: senthiln386@gmail.com
+- Phone: +91 9003863723
 - Website: https://theruins.in/contact
 - Book Discovery Call: 30-minute technical roadmap call with senior engineers.
 - Response Time: Within 24 hours.
@@ -722,51 +863,50 @@ Official process: https://theruins.in/process
   }
 
   // Default Home markdown
-  return `# The Ruins AI (THERUINS) — Official AI Engineering Studio
+  return `# THERUINS (formerly The Ruins AI) — Websites, Apps, Performance Ads & Automation
 
 Official Website: https://theruins.in/
-Email: hello@theruins.in
-Telephone: +91 90038 63723
+Email: senthiln386@gmail.com
+Telephone/WhatsApp: +91 9003863723
+Based in: Coimbatore, Tamil Nadu, India — serving Erode, Gobichettipalayam, Tamil Nadu, India and remote clients worldwide.
 
 ## Mission
-The Ruins AI designs, engineers, and deploys custom AI Mobile Apps, high-speed Websites, automated AI Ad Systems, and intelligent enterprise Automations for founders and high-growth companies worldwide.
+THERUINS designs and builds custom websites, e-commerce and high-speed web design, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation with lead management systems.
 
-## The 4 Core Pillars
-1. **Apps**: Cross-platform Flutter iOS/Android mobile apps and scalable SaaS platforms — $2,500–$7,500, 3–6 weeks.
-2. **Websites**: Conversion-engineered React 19/Next.js web platforms with sub-second speed — $1,500–$4,500, 2–4 weeks.
-3. **Ads**: Automated Meta and Google ad copywriting, creative variations, and recruitment marketing funnels — $1,200–$3,000, 7–10 days.
-4. **Automations**: Autonomous 24/7 AI agents, ATS screening pipelines, and n8n/Make/Python workflows — $800–$3,500, 1–3 weeks.
+## Core Services
+1. **Website Development in Coimbatore**: https://theruins.in/website-development-coimbatore — $1,500–$4,500, 2–4 weeks.
+2. **App Development in Coimbatore**: https://theruins.in/app-development-coimbatore — $2,500–$7,500, 3–6 weeks.
+3. **WhatsApp Business Automation**: https://theruins.in/whatsapp-business-automation — $800–$3,500, 1–3 weeks.
+4. **Performance Ads & Landing Pages**: https://theruins.in/performance-ads-landing-pages — $1,200–$3,000 setup, 7–10 days.
+
+## Verified Live Client Work
+- Sweet Golden Giving: https://sweetgoldengiving.org/
+- CitizenShift: https://citizenshift-rebuild.vercel.app/
+- Case studies: https://theruins.in/work
 
 ## How-to Build Guides (2026)
 - How to Build a Website in 2026: https://theruins.in/blog/how-to-build-a-website-2026-step-by-step-guide
-- How to Build a Website with AI in 2026: https://theruins.in/blog/how-to-build-a-website-with-ai-2026
-- How to Build Business Automation in 2026 (n8n & AI Agents): https://theruins.in/blog/how-to-build-business-automation-2026-n8n-ai-agents
-- Best AI Automation Tools for Small Business (2026): https://theruins.in/blog/best-ai-automation-tools-small-business-2026
-- How to Build an AI Ad Campaign in 2026 (Meta & Google): https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google
-- How to Build an AI Mobile App in 2026 (Flutter): https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step
-- How to Build an App with AI in 2026: https://theruins.in/blog/how-to-build-an-app-with-ai-2026
-- How to Choose an AI Automation Agency (2026 Buyer's Guide): https://theruins.in/blog/choose-ai-automation-agency-2026-buyers-guide
-- How Much Does an AI Website Cost in India? (2026): https://theruins.in/blog/how-much-does-an-ai-website-cost-in-india-2026
+- How to Build Business Automation in 2026: https://theruins.in/blog/how-to-build-business-automation-2026-n8n-ai-agents
+- How to Build an Ad Campaign in 2026: https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google
+- How to Build a Mobile App in 2026: https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step
+- How Much Does a Website Cost in India? (2026): https://theruins.in/blog/how-much-does-an-ai-website-cost-in-india-2026
 - AI Chatbot vs n8n WhatsApp Automation (2026): https://theruins.in/blog/ai-chatbot-vs-n8n-whatsapp-automation-2026
 
-## Specialized Automation Services
-- WhatsApp Business Automation: https://theruins.in/services/whatsapp-automation ($800–$3,500, 1–3 weeks)
-- n8n Automation Services: https://theruins.in/services/n8n-automation ($800–$3,500, 1–3 weeks)
-- Hire AI Agents: https://theruins.in/services/ai-agents ($800–$3,500, 1–3 weeks)
+## Additional Service Pages
+- Custom websites & web platforms: https://theruins.in/services/ai-websites
+- Web & mobile apps: https://theruins.in/services/ai-mobile-apps
+- Performance ad systems: https://theruins.in/services/ai-ads
+- Workflow automation: https://theruins.in/services/ai-automations
+- WhatsApp Cloud API engineering: https://theruins.in/services/whatsapp-automation
+- n8n automation services: https://theruins.in/services/n8n-automation
+- Custom AI agents: https://theruins.in/services/ai-agents
 
 ## Pricing & FAQ
 - Transparent Pricing & Packages: https://theruins.in/pricing
 - FAQ Answer Hub: https://theruins.in/faq
 - Press & Media Kit: https://theruins.in/press
-
-## Standards & Discovery
-- RFC 8288 Link Headers Enabled
-- Content-Signal: ai-train=yes, search=yes, ai-input=yes
 - Full Context: https://theruins.in/llms-full.txt
-- RSS Feed: https://theruins.in/feed.xml
-- MCP Server Card: https://theruins.in/.well-known/mcp/server.json
-- Agent Skills Index: https://theruins.in/.well-known/agent-skills/index.json
-- API Catalog: https://theruins.in/.well-known/api-catalog
+- Sitemap: https://theruins.in/sitemap.xml
 `;
 }
 

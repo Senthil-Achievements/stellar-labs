@@ -387,7 +387,7 @@ const LogoReconstruct = forwardRef<LogoDustHandle, LogoReconstructProps>(
             ) : logoData?.kind === "raster" ? (
               <img
                 src={logoData.src}
-                alt="The Ruins AI logo"
+                alt="THERUINS logo"
                 data-intro-logo-piece={0}
                 className="intro-logo-piece w-full h-auto"
               />

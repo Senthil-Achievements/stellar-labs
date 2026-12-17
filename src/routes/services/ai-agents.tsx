@@ -10,9 +10,9 @@ import {
 } from "@/lib/seo";
 import { Bot, CheckCircle2, ArrowLeft, ArrowRight, Headphones, FileSearch, CalendarClock, ShieldCheck } from "lucide-react";
 
-const PAGE_TITLE = "Hire AI Agents & Custom AI Agent Development | The Ruins AI";
+const PAGE_TITLE = "Hire AI Agents & Custom AI Agent Development | THERUINS";
 const PAGE_DESC =
-  "Hire AI agent developers to build custom autonomous agents for support, sales, and operations — production-ready in 1–3 weeks from $800 with human guardrails.";
+  "THERUINS builds custom AI agents for customer support, sales qualification and back-office operations — production-ready in 1–3 weeks from $800.";
 const PAGE_KEYWORDS =
   "hire AI agents, AI agents for business, custom AI agent development, hire AI agent developer, AI agent development company, AI agent agency, build AI agents, AI agents for customer support, AI sales agent, autonomous agents for business, AI agent cost";
 

@@ -4,9 +4,9 @@ import { DirectAnswersBlock, PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
 import { Globe, DollarSign, Shield, Clock, CheckCircle2, ArrowLeft, ArrowRight } from "lucide-react";
 
-const PAGE_TITLE = "Custom AI Software Studio for US Startups — The Ruins AI";
+const PAGE_TITLE = "Remote Software Studio for US Startups | THERUINS Studio";
 const PAGE_DESC =
-  "Custom Flutter mobile apps, Next.js web platforms, and AI ad funnels for US founders in NYC, SF, Austin, and Miami engineered by The Ruins AI.";
+  "THERUINS is a Coimbatore, India software studio working remotely with US startups on custom websites, apps, performance ads and business automation.";
 
 export const Route = createFileRoute("/locations/united-states")({
   head: () =>
@@ -14,7 +14,7 @@ export const Route = createFileRoute("/locations/united-states")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "US startup software studio, AI app development company in USA, hire AI developers in USA, AI automation company for US startups, AI agency in USA, AI software engineering USA, Flutter development US, Next.js development agency New York, San Francisco AI studio, The Ruins AI USA",
+        "US startup software studio, AI app development company in USA, hire AI developers in USA, AI automation company for US startups, automation agency in USA, AI software engineering USA, Flutter development US, Next.js development agency New York, San Francisco software studio, THERUINS USA",
       path: "/locations/united-states",
     }),
   component: UnitedStatesLocationPage,
@@ -24,7 +24,7 @@ const US_FAQS = [
   {
     question: "Which AI app development company in the USA can build Flutter apps and AI SaaS platforms?",
     answer:
-      "The Ruins AI works with startups across New York, San Francisco, Austin, and Miami. We engineer cross-platform Flutter apps, AI SaaS platforms, and Next.js websites from $2,500, with USD invoicing and EST/PST overlap.",
+      "THERUINS works with startups across New York, San Francisco, Austin, and Miami. We engineer cross-platform Flutter apps, AI SaaS platforms, and Next.js websites from $2,500, with USD invoicing and EST/PST overlap.",
   },
   {
     question: "How do I hire AI developers in the USA?",
@@ -69,7 +69,7 @@ function UnitedStatesLocationPage() {
 
   const regionalServiceSchema = buildServiceSchema({
     name: "US Startup AI Apps, Websites & Automation Engineering",
-    serviceType: "AI Software Engineering Studio (United States)",
+    serviceType: "Software Engineering Studio (United States)",
     description: PAGE_DESC,
     path: "/locations/united-states",
     priceLow: "1500",
@@ -118,7 +118,7 @@ function UnitedStatesLocationPage() {
               <span>North America Service Desk · US Startups & Scaleups</span>
             </div>
             <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-              Custom AI Software Studio for <span className="text-gradient-accent">US Startups</span>
+              Software Studio for <span className="text-gradient-accent">US Startups</span>
             </h1>
             <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
               We partner with founders across New York, San Francisco, Austin, and Miami to engineer custom AI mobile apps, high-speed Next.js platforms, and autonomous marketing systems in 2 to 6 week sprints.

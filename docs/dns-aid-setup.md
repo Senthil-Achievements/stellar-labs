@@ -41,7 +41,7 @@ For DNS registrars that do not yet support HTTPS/SVCB records (e.g. GoDaddy, Nam
 ## 3. Bind Zone File Export (For Manual BIND or PowerDNS)
 
 ```zone
-; DNS-AID Records for The Ruins AI
+; DNS-AID Records for THERUINS
 _index._agents.theruins.in.   3600  IN  HTTPS 1 theruins.in. alpn="h2,h3" port=443 key65300="v=aid1;mcp=https://theruins.in/.well-known/mcp/server.json;skills=https://theruins.in/.well-known/agent-skills/index.json;catalog=https://theruins.in/.well-known/api-catalog"
 _index._agents.theruins.in.   3600  IN  TXT   "v=aid1;mcp=https://theruins.in/.well-known/mcp/server.json;skills=https://theruins.in/.well-known/agent-skills/index.json;catalog=https://theruins.in/.well-known/api-catalog;auth=https://theruins.in/auth.md"
 ```

@@ -340,7 +340,7 @@ function BlogHubPage() {
               The Ruins AI designs, engineers, and ships production software for businesses worldwide.
             </p>
             <div className="mt-6 flex justify-center">
-              <MagneticButton href="mailto:hello@theruins.in" primary>
+              <MagneticButton href="mailto:senthiln386@gmail.com" primary>
                 Talk to Our Engineering Team
               </MagneticButton>
             </div>

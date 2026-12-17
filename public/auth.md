@@ -1,14 +1,14 @@
-# The Ruins AI — Agent Authentication & Registration (auth.md)
+# THERUINS — Agent Authentication & Registration (auth.md)
 
-Welcome to **The Ruins AI** (`https://theruins.in/`). This document defines the protocol for autonomous AI agents, LLM tool callers, and automated systems to authenticate, register, and interact with our services.
+Welcome to **THERUINS** (`https://theruins.in/`). This document defines the protocol for autonomous AI agents, LLM tool callers, and automated systems to authenticate, register, and interact with our services.
 
 ---
 
 ## 1. Identity & Contact
 
-- **Entity**: The Ruins AI (THERUINS)
+- **Entity**: THERUINS (formerly The Ruins AI)
 - **Domain**: `https://theruins.in/`
-- **Contact**: `hello@theruins.in`
+- **Contact**: `senthiln386@gmail.com`
 - **Telephone**: `+919003863723`
 - **LLM Summary**: `https://theruins.in/llms.txt`
 - **MCP Server Card**: `https://theruins.in/.well-known/mcp/server.json`
@@ -18,7 +18,7 @@ Welcome to **The Ruins AI** (`https://theruins.in/`). This document defines the 
 
 ## 2. Agent Registration
 
-Autonomous agents wishing to interact with The Ruins AI studio services can request machine-readable registration via:
+Autonomous agents wishing to interact with THERUINS studio services can request machine-readable registration via:
 - **Registration Endpoint**: `https://theruins.in/api/agent/register`
 - **Method**: `POST`
 - **Payload**:

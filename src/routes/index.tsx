@@ -10,11 +10,11 @@ import {
   buildWebPageSchema,
 } from "@/lib/seo";
 
-const HOME_TITLE = "The Ruins AI | Custom AI Websites, Apps, Ads & Automation";
+const HOME_TITLE = "THERUINS | Custom Websites, Apps, Ads & Automation";
 const HOME_DESCRIPTION =
-  "Need a custom AI website, mobile app, AI ads, or business automation? The Ruins AI engineers production-grade systems with 100% code ownership.";
+  "THERUINS builds custom websites, apps, performance ads, landing pages and WhatsApp automation for businesses in Coimbatore, Tamil Nadu and worldwide.";
 const HOME_KEYWORDS =
-  "The Ruins AI, THERUINS, theruins.in, I need a website, how to build a website, how to build business automation, how to build AI ads, how to build an app, custom AI website, AI mobile app, AI ads agency, AI automation agency, n8n workflow automation, WhatsApp Cloud API automation, Flutter app development, Next.js web agency, autonomous AI agents";
+  "THERUINS, The Ruins AI, theruins.in, website development Coimbatore, website developer Coimbatore, app development Coimbatore, WhatsApp business automation, performance ads, landing pages, business automation Tamil Nadu, custom websites, web apps, mobile apps, lead management systems, Erode, Gobichettipalayam";
 
 export const Route = createFileRoute("/")({
   head: () =>

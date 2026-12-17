@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>The Ruins AI — Engineering Insights</title>
+    <title>THERUINS — Engineering Insights</title>
     <link>https://theruins.in/blog</link>
     <atom:link href="https://theruins.in/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Step-by-step guides on how to build websites, mobile apps, AI ad campaigns, and business automations — from The Ruins AI (theruins.in).</description>
+    <description>Step-by-step guides on how to build websites, mobile apps, AI ad campaigns, and business automations — from THERUINS (theruins.in).</description>
     <language>en</language>
     <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <image>
       <url>https://theruins.in/og-image.png</url>
-      <title>The Ruins AI — Engineering Insights</title>
+      <title>THERUINS — Engineering Insights</title>
       <link>https://theruins.in/</link>
     </image>
     <item>
@@ -43,7 +43,7 @@
       <guid isPermaLink="true">https://theruins.in/blog/choose-ai-automation-agency-2026-buyers-guide</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI &amp; Automation</category>
-      <description>How to choose an AI automation agency in 2026: pricing models, 10 vetting questions, red flags, contract checklist, timelines, and ownership terms explained.</description>
+      <description>How to choose an automation agency in 2026: pricing models, 10 vetting questions, red flags, contract checklist, timelines, and ownership terms explained.</description>
     </item>
     <item>
       <title>How Much Does an AI Website Cost in India in 2026? INR &amp; USD Pricing Breakdown</title>
@@ -51,7 +51,7 @@
       <guid isPermaLink="true">https://theruins.in/blog/how-much-does-an-ai-website-cost-in-india-2026</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <category>Web Development</category>
-      <description>AI website cost in India in 2026: freelancer vs agency vs The Ruins AI pricing in INR and USD, what&apos;s included, hidden costs, and how to budget.</description>
+      <description>AI website cost in India in 2026: freelancer vs agency vs THERUINS pricing in INR and USD, what&apos;s included, hidden costs, and how to budget.</description>
     </item>
     <item>
       <title>AI Chatbot vs n8n WhatsApp Automation: Which Does Your Business Need in 2026?</title>
@@ -102,12 +102,12 @@
       <description>The 2026 playbook to automate WhatsApp for business safely: Meta Cloud API, opt-ins, templates, n8n workflows, and zero-ban best practices.</description>
     </item>
     <item>
-      <title>Can You Actually Hire an AI Agent? Costs, Capabilities, and How to Choose the Right AI Agency</title>
+      <title>Can You Actually Hire an AI Agent? Costs, Capabilities, and How to Choose the Right Automation Partner</title>
       <link>https://theruins.in/blog/how-to-hire-ai-agent-costs-guide-2026</link>
       <guid isPermaLink="true">https://theruins.in/blog/how-to-hire-ai-agent-costs-guide-2026</guid>
       <pubDate>Sun, 06 Sep 2026 00:00:00 GMT</pubDate>
       <category>AI &amp; Automation</category>
-      <description>Can you hire an autonomous AI agent in 2026? Real costs, capabilities, ROI, and how to choose the right AI automation agency.</description>
+      <description>Can you hire an autonomous AI agent in 2026? Real costs, capabilities, ROI, and how to choose the right automation agency.</description>
     </item>
     <item>
       <title>Can AI Really Build a Website or Web App for You? 2026 Reality Check &amp; Production Limits</title>
@@ -126,12 +126,12 @@
       <description>How much should a website cost in 2026? Compare DIY builders, freelancers, and studios — real pricing, hidden fees, and what you get at each tier.</description>
     </item>
     <item>
-      <title>The Ruins AI (theruins.in): The Official 2026 Guide to Custom Apps, Websites, Ads &amp; Automations</title>
+      <title>THERUINS (theruins.in): The Official 2026 Guide to Custom Apps, Websites, Ads &amp; Automations</title>
       <link>https://theruins.in/blog/the-ruins-ai-apps-websites-ads-automations-guide</link>
       <guid isPermaLink="true">https://theruins.in/blog/the-ruins-ai-apps-websites-ads-automations-guide</guid>
       <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
-      <category>The Ruins AI &amp; Engineering</category>
-      <description>The official guide to The Ruins AI: how we engineer custom AI apps, high-converting websites, automated AI ads, and enterprise automations.</description>
+      <category>THERUINS &amp; Engineering</category>
+      <description>The official guide to THERUINS: how we engineer custom AI apps, high-converting websites, automated AI ads, and enterprise automations.</description>
     </item>
     <item>
       <title>Custom AI Apps in 2026: Why Startups Choose Flutter &amp; Next.js Over Nocode &amp; Templates</title>

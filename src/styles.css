@@ -1258,7 +1258,7 @@ html.light .text-gradient-live {
    `backwards` (not `both`) so no transform or stacking context lingers once
    the transition finishes. */
 .page-enter {
-  animation: page-enter 0.62s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  animation: page-enter 0.38s cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 
 /* Hero atmosphere — orbit rings, beams, dust motes */

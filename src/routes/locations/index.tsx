@@ -4,9 +4,9 @@ import { PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildItemListSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 import { MapPin, Globe, ArrowRight, ShieldCheck, Clock, Building2 } from "lucide-react";
 
-const PAGE_TITLE = "Service Areas & Regional Hubs — The Ruins AI";
+const PAGE_TITLE = "Service Areas & Global Coverage — THERUINS Software";
 const PAGE_DESC =
-  "Explore The Ruins AI global software engineering coverage: Headquarters in Chennai, India, and dedicated service delivery for US, UK, and UAE clients.";
+  "THERUINS is based in Coimbatore, Tamil Nadu, serving Erode, Gobichettipalayam and all of India, plus remote clients across the US, UK, UAE and worldwide.";
 
 export const Route = createFileRoute("/locations/")({
   head: () =>
@@ -14,7 +14,7 @@ export const Route = createFileRoute("/locations/")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "The Ruins AI service areas, AI software studio Chennai, AI software agency USA, UK AI development studio, UAE AI software engineering",
+        "THERUINS service areas, software studio Coimbatore, website development Coimbatore, website development Erode, app development Tamil Nadu, remote web development USA, remote app development UK, remote software studio UAE",
       path: "/locations",
     }),
   component: LocationsIndexPage,
@@ -22,11 +22,11 @@ export const Route = createFileRoute("/locations/")({
 
 const LOCATIONS = [
   {
-    city: "Chennai & India",
-    region: "Headquarters & Engineering Hub",
-    slug: "/locations/chennai",
-    focus: "Local delivery, rapid agile sprints, pan-India tech ecosystem.",
-    badge: "Official Headquarters",
+    city: "Coimbatore, Erode & Gobichettipalayam",
+    region: "Studio Base & Tamil Nadu Engineering Hub",
+    slug: "/website-development-coimbatore",
+    focus: "On-site and local delivery across Coimbatore, Erode, Gobichettipalayam and Tamil Nadu.",
+    badge: "Studio Headquarters",
     stats: "Tamil Nadu · IST Timezone · Direct Local Support",
   },
   {
@@ -67,7 +67,7 @@ function LocationsIndexPage() {
     type: "CollectionPage",
   });
   const itemListSchema = buildItemListSchema({
-    name: "The Ruins AI — Service Areas & Regional Engineering Desks",
+    name: "THERUINS — Service Areas & Regional Engineering Desks",
     description: PAGE_DESC,
     path: "/locations",
     items: LOCATIONS.map((l) => ({
@@ -93,7 +93,7 @@ function LocationsIndexPage() {
               Service Areas & <span className="text-gradient-accent">Regional Hubs</span>
             </h1>
             <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
-              Headquartered in Chennai, India, The Ruins AI partners with venture-backed startups, high-growth SMEs, and enterprise leaders across the United States, United Kingdom, and the UAE.
+              Based in Coimbatore, Tamil Nadu, THERUINS works with businesses across Erode, Gobichettipalayam and all of India, plus remote clients across the United States, United Kingdom, UAE and worldwide.
             </p>
           </div>
 

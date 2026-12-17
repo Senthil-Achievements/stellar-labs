@@ -77,10 +77,10 @@ import { useIsMobile } from "@/hooks/use-mobile";
    BRAND & ENTITY
    ============================================================ */
 
-const BRAND = "THE RUINS AI";
+const BRAND = "THERUINS";
 const SHORT_BRAND = "THERUINS";
-const TAGLINE = "Apps, Websites, Ads & Automations — engineered end-to-end.";
-const CONTACT_EMAIL = "hello@theruins.in";
+const TAGLINE = "Websites, Apps, Performance Ads & Business Automation — engineered end-to-end.";
+const CONTACT_EMAIL = "senthiln386@gmail.com";
 const GITHUB_URL = "https://github.com/Senthil-Achievements";
 const CANONICAL_URL = "https://theruins.in/";
 
@@ -280,6 +280,60 @@ const PROJECTS: Project[] = [
     repo: "https://psdemo.netlify.app/",
     demo: "https://psdemo.netlify.app/",
   },
+  {
+    id: "sweet-golden-giving",
+    name: "Sweet Golden Giving",
+    tagline: "Live donation website for a North Carolina nonprofit.",
+    overview:
+      "A live production website for Sweet Golden Giving, a Wake County nonprofit using community events to fund nursing-home and memory-care beds for seniors in the 'forgotten middle'.",
+    problem:
+      "The nonprofit needed a trustworthy public website that could explain its mission and collect donations online.",
+    solution:
+      "A responsive donation website with clear storytelling, tiered gift options ($25 to $250 plus custom amounts), Givebutter checkout, and volunteer inquiry links.",
+    features: [
+      "Nonprofit mission storytelling",
+      "Tiered donation options",
+      "Givebutter donation checkout",
+      "Volunteer role listings",
+      "Mobile-responsive layout",
+    ],
+    stack: ["Web Design", "Donation Integration", "Responsive UI"],
+    outcomes: [
+      "Live at sweetgoldengiving.org",
+      "Online donations enabled",
+      "Clear nonprofit and founder information",
+    ],
+    tag: "Nonprofit · Client",
+    repo: "https://sweetgoldengiving.org/",
+    demo: "https://sweetgoldengiving.org/",
+  },
+  {
+    id: "citizenshift",
+    name: "CitizenShift",
+    tagline: "Live civic platform that turns legislation into plain language.",
+    overview:
+      "A live civic-tech platform that translates bills from the US Congress and all 50 state legislatures into readable, social-media-style summaries.",
+    problem:
+      "Legislation is written in dense legal language that most residents do not have time to read or understand.",
+    solution:
+      "A plain-language feed with state and federal filters, topic categories, LegiScan bill data, and one-tap tools to find and contact senators and representatives.",
+    features: [
+      "Plain-language bill summaries",
+      "Federal and 50-state feeds",
+      "Topic filters",
+      "Legislator lookup",
+      "One-tap constituent advocacy",
+    ],
+    stack: ["React", "Vercel", "LegiScan Data", "Civic Tech"],
+    outcomes: [
+      "Live at citizenshift-rebuild.vercel.app",
+      "Bills readable in a social-style feed",
+      "One-tap advocacy enabled",
+    ],
+    tag: "Civic Tech · Client",
+    repo: "https://citizenshift-rebuild.vercel.app/",
+    demo: "https://citizenshift-rebuild.vercel.app/",
+  },
 ];
 
 const OUTCOMES = [
@@ -360,88 +414,96 @@ const TESTIMONIALS = [
 
 export const FAQ = [
   {
-    q: "I need an AI website, mobile app, AI ads, or automation — how do I start with The Ruins AI?",
-    a: "Pick what you need on our Instant Scope Brief or visit /contact: (1) Custom AI Websites ($1,500–$4,500, 2–4 weeks), (2) Flutter Mobile & SaaS Apps ($2,500–$7,500, 3–6 weeks), (3) AI Ads & Growth Funnels ($1,200–$3,000, 7–10 days), or (4) Autonomous AI Agents & n8n/WhatsApp Automations ($800–$3,500, 1–3 weeks). Every engagement includes fixed pricing and 100% source code ownership.",
+    q: "I need a website, app, performance ads, or business automation — how do I start with THERUINS?",
+    a: "Pick what you need on our Instant Scope Brief or visit /contact: (1) Custom Websites ($1,500–$4,500, 2–4 weeks), (2) Web & Mobile Apps ($2,500–$7,500, 3–6 weeks), (3) Performance Ads & Landing Pages ($1,200–$3,000, 7–10 days), or (4) Business & WhatsApp Automation ($800–$3,500, 1–3 weeks). Every engagement includes fixed pricing and 100% source-code ownership.",
   },
   {
-    q: "What is The Ruins AI website and what does the studio do?",
-    a: "The official website of The Ruins AI is https://theruins.in/. The Ruins AI (THERUINS) is an AI software engineering studio and digital production house. We specialize in four core capabilities: (1) Custom AI Mobile & Web Apps, (2) High-Performance AI Websites, (3) Automated AI Ads & Growth Funnels, and (4) Intelligent Workflow Automations & Autonomous 24/7 AI Agents.",
+    q: "What is THERUINS and what does the studio do?",
+    a: "THERUINS (https://theruins.in/, formerly known publicly as The Ruins AI) is a software studio based in Coimbatore, Tamil Nadu, India, led by founder and director Senthil. We build custom business websites, e-commerce and high-speed web design, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation with lead management systems.",
   },
   {
-    q: "What are the 4 core pillars of The Ruins AI (Apps, Websites, Ads, Automations)?",
-    a: "Our four specialized pillars are: (1) APPS — cross-platform Flutter iOS/Android apps and Next.js SaaS platforms; (2) WEBSITES — conversion-engineered React 19/Next.js platforms with sub-second speed; (3) ADS — automated Meta and Google ad copywriting, creative variations, and recruitment marketing funnels; and (4) AUTOMATIONS — autonomous 24/7 AI agents and multi-step n8n/Make/Python pipelines.",
+    q: "What are the four core services of THERUINS?",
+    a: "Our four core services are: (1) Custom Websites — business sites, e-commerce and high-speed web design; (2) Web & Mobile Apps — cross-platform apps and custom web applications; (3) Performance Ads & Landing Pages — Meta and Google campaigns with conversion tracking; and (4) Business & WhatsApp Automation — official Meta Cloud API flows, CRM sync and lead management systems.",
   },
   {
-    q: "How does The Ruins AI engineer custom AI websites and mobile apps?",
-    a: "We engineer bespoke applications using React 19, Next.js, TypeScript, and Flutter for iOS and Android. Every product is built with custom AI vector search, lightweight on-device inference, sub-second latency, and zero template bloat.",
+    q: "How does THERUINS build custom websites and apps?",
+    a: "We build websites with React, Next.js or TanStack Start and TypeScript for speed and search visibility, and cross-platform apps with Flutter for iOS and Android. Every project is scoped around business outcomes, built in weekly milestones, tested on real devices, and handed over with full source code and deployment access.",
   },
   {
-    q: "Can The Ruins AI automate AI Ads for recruitment and marketing campaigns?",
-    a: "Yes. The Ruins AI designs automated AI ad engines, Meta/Facebook/Google ad campaign creatives, automated multi-angle copywriting, and high-converting candidate/lead intake funnels that significantly outperform traditional job boards and static ads.",
+    q: "Does THERUINS run performance ads for lead generation and recruitment?",
+    a: "Yes. THERUINS builds performance ad campaigns on Meta (Facebook and Instagram) and Google, pairs them with dedicated landing pages, sets up pixel and conversion tracking, and connects new leads to WhatsApp, CRM or your sales team. Setup starts at $1,200 and launches in 7–10 days; media spend is separate.",
   },
   {
-    q: "Is The Ruins AI an image generator or fantasy art tool?",
-    a: "No. The Ruins AI (theruins.in) is a commercial software engineering startup studio. The name 'The Ruins' represents tearing down broken, legacy software practices and building high-performance AI digital infrastructure in their place.",
+    q: "Is THERUINS an image generator or fantasy art tool?",
+    a: "No. THERUINS (theruins.in) is a commercial website, app, performance ads and automation studio founded by Senthil. The brand was previously known publicly as The Ruins AI. It is not an image generator, a gaming studio, or a website about archaeological ruins.",
   },
   {
-    q: "Who does The Ruins AI work with and where are you based?",
-    a: "We partner with ambitious founders, scaling startups, and enterprise teams across the United States, United Kingdom, Canada, Australia, Europe, UAE, and Singapore. We operate remote-first across global time zones.",
+    q: "Where is THERUINS based and who do you work with?",
+    a: "THERUINS is based in Coimbatore, Tamil Nadu, India, and works with businesses across Erode, Gobichettipalayam and the rest of Tamil Nadu, plus remote clients across India, the United States, United Kingdom, UAE, and worldwide. Discovery calls and project updates run over phone, WhatsApp and video.",
   },
   {
-    q: "How long does a project take to ship with The Ruins AI?",
-    a: "AI ad systems ship in 7–10 days, business automations and AI agents in 1–3 weeks, custom websites in 2–4 weeks, and Flutter mobile apps in 3–6 weeks. Larger multi-surface platforms take 6–12 weeks depending on scope.",
+    q: "Do you serve Erode and Gobichettipalayam as well as Coimbatore?",
+    a: "Yes. Along with Coimbatore, THERUINS regularly works with businesses in Erode and Gobichettipalayam. We can meet on-site for discovery where useful and deliver the same fixed-scope process, transparent pricing and source-code handover.",
   },
   {
-    q: "How much does it cost to build a website with The Ruins AI? Can I get a site for under $500?",
-    a: "Under-$500 freelancer sites and DIY builders (Wix, Squarespace) rely on generic, bloated templates that load slowly and lack custom SEO/AEO. Traditional agencies charge $15,000–$40,000. The Ruins AI provides custom production-grade React & Next.js platforms starting from $1,500 to $4,500, delivering sub-second speed, 100% code ownership, and enterprise-grade search indexing.",
+    q: "Which live websites has THERUINS built?",
+    a: "Publicly verifiable live work includes https://sweetgoldengiving.org/ (the donation website for Sweet Golden Giving, a North Carolina nonprofit) and https://citizenshift-rebuild.vercel.app/ (CitizenShift, a civic platform that turns US legislation into plain-language summaries). More case studies are listed at https://theruins.in/work.",
+  },
+  {
+    q: "How long does a project take to ship with THERUINS?",
+    a: "Performance ad launches ship in 7–10 days, business and WhatsApp automations in 1–3 weeks, custom websites in 2–4 weeks, and web or mobile apps in 3–6 weeks. Larger multi-surface platforms take 6–12 weeks depending on scope.",
+  },
+  {
+    q: "How much does it cost to build a website with THERUINS? Can I get a site for under $500?",
+    a: "Under-$500 freelancer sites and DIY builders (Wix, Squarespace) rely on generic templates that load slowly and lack custom SEO. Traditional agencies charge $15,000–$40,000. THERUINS provides custom production-grade websites from $1,500 to $4,500, delivering strong speed, 100% code ownership, and complete search indexing.",
   },
   {
     q: "Can AI really build a website or web app for me? Why do some AI builders fail?",
-    a: "AI site builders excel at generating quick landing mockups, but fail at production requirements: complex state logic, scalable databases, secure authentication, external API webhooks, and mobile app synchronization. Furthermore, builders lock you into closed platforms. The Ruins AI uses AI to accelerate development while our engineers architect clean, production-ready code you own completely.",
+    a: "AI site builders excel at quick landing mockups but fail at production requirements: complex state logic, scalable databases, secure authentication, external API webhooks and app synchronization. They also lock you into closed platforms. THERUINS uses AI-assisted workflows while our engineers architect clean, production-ready code you own completely.",
   },
   {
     q: "Can you actually hire an autonomous AI agent to do work for your business?",
-    a: "Yes. The Ruins AI builds autonomous 24/7 AI agents that qualify incoming leads, book appointments into your calendar, resolve 80%+ of customer support inquiries, and parse candidate resumes. Deployments range from $800 to $3,500 setup with low token costs, replacing tedious manual tasks with 99.9% uptime.",
+    a: "Yes. THERUINS builds AI agents and automation workflows that qualify incoming leads, book appointments, answer routine customer support questions and screen resumes. Automation sprints range from $800 to $3,500 setup with low usage costs, replacing repetitive manual tasks.",
   },
   {
     q: "How can we automate WhatsApp customer support and booking without getting banned?",
-    a: "Unofficial browser extensions and scrapers violate Meta's terms of service and lead to permanent bans. The Ruins AI configures official Meta Cloud API integrations connected to n8n, Make, and your CRM, allowing 24/7 customer support, appointment scheduling, and automated reminders with zero ban risk.",
+    a: "Unofficial browser extensions and scrapers violate Meta's terms of service and can lead to permanent bans. THERUINS configures official Meta Cloud API integrations connected to n8n, Make and your CRM, enabling instant replies, appointment scheduling, order updates and automated reminders without ban risk.",
   },
   {
-    q: "Do I own my website and code if I work with The Ruins AI?",
-    a: "Yes, 100%. Unlike proprietary SaaS builders where you rent your website forever, The Ruins AI delivers complete intellectual property rights, clean GitHub repositories, and zero vendor lock-in. You can host anywhere (Vercel, AWS, Cloudflare).",
+    q: "Do I own my website and code if I work with THERUINS?",
+    a: "Yes, 100%. Unlike proprietary SaaS builders where you rent your website forever, THERUINS delivers complete intellectual property rights, clean repository access and zero vendor lock-in. Your domain and hosting accounts stay in your name, and you can host anywhere.",
   },
   {
-    q: "How do we get started with The Ruins AI?",
-    a: "You can book a strategy call or send an email to hello@theruins.in or call +91 90038 63723. We spend 30 minutes understanding your goals and deliver an actionable technical roadmap within days.",
+    q: "How do we get started with THERUINS?",
+    a: "Book a call or send a project brief to senthiln386@gmail.com or WhatsApp +91 9003863723. We spend 30 minutes understanding your goals and send a fixed-scope proposal with deliverables, price and delivery date within 24 hours.",
   },
   {
     q: "Can I build a website or app with AI tools like Claude or ChatGPT?",
-    a: "Yes — AI tools such as Claude and ChatGPT can produce a website draft or app prototype quickly and cheaply. They still need engineering for speed, security, backend data, payments, App Store approval, and SEO/AEO. The Ruins AI pairs AI-accelerated workflows with senior engineers to ship production websites and Flutter apps you own completely.",
+    a: "Yes — AI tools such as Claude and ChatGPT can produce a website draft or app prototype quickly and cheaply. They still need engineering for speed, security, backend data, payments, App Store approval and SEO. THERUINS pairs AI-accelerated workflows with senior engineers to ship production websites and apps you own completely.",
   },
   {
     q: "How much does it cost to build a website or app with AI in 2026?",
-    a: "Free AI tools can produce a prototype for $0. Paid AI builders cost roughly $16–$50/month. The Ruins AI builds custom websites for $1,500–$4,500 (2–4 weeks) and production Flutter apps for $2,500–$7,500 (3–6 weeks), including SEO/AEO/GEO and 100% code ownership.",
+    a: "Free AI tools can produce a prototype for $0. Paid AI builders cost roughly $16–$50/month. THERUINS builds custom websites for $1,500–$4,500 (2–4 weeks) and production apps for $2,500–$7,500 (3–6 weeks), including SEO, analytics and 100% code ownership.",
   },
   {
-    q: "How much does an AI automation agency cost?",
-    a: "DIY no-code tools cost $20–$100/month. Freelancers charge $500–$2,000 per workflow. The Ruins AI delivers fixed-scope AI automation sprints — n8n workflows, 24/7 agents, WhatsApp Cloud API, ATS screening — from $800 to $3,500 in 1–3 weeks.",
+    q: "How much does an automation agency cost?",
+    a: "DIY no-code tools cost $20–$100/month. Freelancers charge $500–$2,000 per workflow. THERUINS delivers fixed-scope automation sprints — n8n workflows, lead bots, WhatsApp Cloud API, CRM sync and resume screening — from $800 to $3,500 in 1–3 weeks.",
   },
   {
-    q: "What is the best AI automation tool for a small business?",
-    a: "n8n is the strongest for ownership, self-hosting, and AI-agent workflows; Make is easier for visual builders; Zapier suits simple linear automations; Python or custom AI agents handle complex logic. See our AI automation tools comparison on the blog.",
+    q: "What is the best automation tool for a small business?",
+    a: "n8n is the strongest for ownership, self-hosting and agent workflows; Make is easier for visual builders; Zapier suits simple linear automations; Python or custom agents handle complex logic. Compare them in our automation tools guide on the blog.",
   },
   {
-    q: "How much does an AI website cost in India in 2026?",
-    a: "Freelancer websites in India typically cost ₹40,000–₹1,25,000, The Ruins AI custom AI websites cost ₹1,25,000–₹3,75,000 ($1,500–$4,500) and ship in 2–4 weeks, and traditional agencies charge ₹8,00,000+ ($10,000+). Every The Ruins AI build includes SEO/AEO/GEO, analytics, and 100% code ownership.",
+    q: "How much does a website cost in India in 2026?",
+    a: "Freelancer websites in India typically cost ₹40,000–₹1,25,000, THERUINS custom websites cost ₹1,25,000–₹3,75,000 ($1,500–$4,500) and ship in 2–4 weeks, and traditional agencies charge ₹8,00,000+ ($10,000+). Every THERUINS build includes SEO, analytics and 100% code ownership.",
   },
   {
     q: "Should I use an AI chatbot or n8n WhatsApp automation?",
-    a: "An AI chatbot handles conversation — understanding questions, qualifying leads, and booking appointments. n8n WhatsApp automation handles the workflow around it — CRM sync, reminders, retries, and alerts. Production systems combine both with the official Meta Cloud API, built by The Ruins AI from $800–$3,500 in 1–3 weeks.",
+    a: "An AI chatbot handles conversation — understanding questions, qualifying leads and booking appointments. n8n WhatsApp automation handles the workflow around it — CRM sync, reminders, retries and alerts. Production systems combine both with the official Meta Cloud API, built by THERUINS from $800–$3,500 in 1–3 weeks.",
   },
   {
-    q: "How do I choose an AI automation agency?",
-    a: "Ask for a fixed-scope proposal for one workflow, ten vetting questions on architecture, error handling, AI guardrails, security, code ownership, and support, plus references and a fair contract. The Ruins AI publishes a free AI automation agency buyer's guide and delivers fixed sprints from $800–$3,500.",
+    q: "How do I choose an automation agency?",
+    a: "Ask for a fixed-scope proposal for one workflow, vetting questions on architecture, error handling, security, code ownership and support, plus references and clear contract terms. THERUINS publishes a free automation buyer's guide and delivers fixed sprints from $800–$3,500.",
   },
 ];
 
@@ -752,7 +814,7 @@ function HeroMockup() {
             <span className="hero-mockup-dot" style={{ background: "var(--border)" }} />
             <span className="hero-mockup-dot bg-[#F5C76A]/70" />
           </div>
-          <div className="hero-mockup-console">theruins.in · the ruins ai console</div>
+          <div className="hero-mockup-console">theruins.in · coimbatore studio</div>
           <div className="hero-mockup-live">
             <span className="h-1 w-1 sm:h-1.5 sm:w-1.5 rounded-full bg-[#F5C76A] shadow-[0_0_8px_rgba(245,199,106,0.8)] animate-[ticker_1.6s_ease-in-out_infinite]" />
             LIVE
@@ -762,9 +824,9 @@ function HeroMockup() {
         {/* Focus row */}
         <div className="mt-3 sm:mt-4 grid grid-cols-3 gap-2 sm:gap-2.5">
           {[
-            { l: "Entity", v: "The Ruins AI", d: "theruins.in" },
+            { l: "Entity", v: "THERUINS", d: "theruins.in" },
             { l: "Stack", v: "Full-Stack", d: "apps · web · ads · auto" },
-            { l: "Projects", v: "6+", d: "production live" },
+            { l: "Projects", v: "5", d: "live case studies" },
           ].map((k, i) => (
             <div key={i} className="hero-mockup-section">
               <div className="hero-stat-label">{k.l}</div>
@@ -832,7 +894,7 @@ function HeroMockup() {
             <span>theruins.in · official node</span>
           </div>
           <div className="hero-terminal-line">
-            <span className="text-[#F5C76A]">▸</span> entity · The Ruins AI (THERUINS)
+            <span className="text-[#F5C76A]">▸</span> entity · THERUINS (Coimbatore, TN)
           </div>
           <div className="hero-terminal-line">
             <span className="text-[#F5C76A]">▸</span> pillars · apps · websites · ads · automations
@@ -872,13 +934,13 @@ export function Hero() {
       >
         <div className="flex flex-col justify-center">
           <div data-hero-stagger>
-            <SectionLabel>The Ruins AI · Official Software Studio</SectionLabel>
+            <SectionLabel>THERUINS · Coimbatore · Erode · Gobichettipalayam · Remote Worldwide</SectionLabel>
           </div>
           <div data-hero-stagger>
             <h1 className="mt-6 font-display text-[38px] font-semibold leading-[1.04] tracking-tight sm:text-5xl lg:text-[68px]">
-              The Ruins AI — Custom <br className="hidden sm:block" />
-              <span className="text-gradient-accent text-gradient-live">Apps, Websites, Ads</span> <br className="hidden sm:block" />
-              & Automations.
+              THERUINS — Custom <br className="hidden sm:block" />
+              <span className="text-gradient-accent text-gradient-live">Websites, Apps, Ads</span> <br className="hidden sm:block" />
+              &amp; Automation.
             </h1>
           </div>
           <div data-hero-stagger>
@@ -886,7 +948,7 @@ export function Hero() {
               className="mt-5 sm:mt-7 max-w-xl text-sm sm:text-base leading-relaxed md:text-lg"
               style={{ color: "var(--text-secondary)" }}
             >
-              The official engineering studio at <strong className="text-foreground">theruins.in</strong>. We design, engineer, and deploy custom <strong className="text-foreground">AI Mobile Apps</strong>, conversion-focused <strong className="text-foreground">Websites</strong>, automated <strong className="text-foreground">AI Ads</strong>, and intelligent enterprise <strong className="text-foreground">Automations</strong>.
+              A software studio based in <strong className="text-foreground">Coimbatore, Tamil Nadu</strong>. We design, build, and launch custom <strong className="text-foreground">Websites</strong>, <strong className="text-foreground">Web &amp; Mobile Apps</strong>, <strong className="text-foreground">Performance Ads &amp; Landing Pages</strong>, and <strong className="text-foreground">WhatsApp or CRM Automation</strong> for clients across Erode, Gobichettipalayam, India, and worldwide.
             </p>
           </div>
           <div data-hero-stagger>
@@ -907,28 +969,28 @@ export function Hero() {
             <div className="mt-4 flex flex-wrap items-center gap-2 text-[11px] font-mono">
               <span className="text-[var(--text-muted)]">Jump to:</span>
               <RouterLink
-                to="/services/ai-websites"
+                to="/website-development-coimbatore"
                 className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
               >
                 Need a Website →
               </RouterLink>
               <RouterLink
-                to="/services/ai-mobile-apps"
+                to="/app-development-coimbatore"
                 className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
               >
                 Need an App →
               </RouterLink>
               <RouterLink
-                to="/services/ai-ads"
+                to="/performance-ads-landing-pages"
                 className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
               >
-                Need AI Ads →
+                Need Ads &amp; Landing Pages →
               </RouterLink>
               <RouterLink
-                to="/services/ai-automations"
+                to="/whatsapp-business-automation"
                 className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
               >
-                Need Automation →
+                Need WhatsApp Automation →
               </RouterLink>
             </div>
           </div>
@@ -996,8 +1058,8 @@ export function PillarsSection() {
         "On-device & cloud LLM vector search integration",
         "App Store & Google Play compliance & publishing",
       ],
-      linkText: "Explore Mobile & Web Apps",
-      linkHref: "/services/ai-mobile-apps",
+      linkText: "Explore App Development",
+      linkHref: "/app-development-coimbatore",
       badge: "Mobile & SaaS",
     },
     {
@@ -1014,8 +1076,8 @@ export function PillarsSection() {
         "Answer Engine Optimization (AEO) & Schema.org graph",
         "Conversion-focused UX tailored for high-ticket clients",
       ],
-      linkText: "Explore Custom Websites",
-      linkHref: "/services/ai-websites",
+      linkText: "Explore Website Development",
+      linkHref: "/website-development-coimbatore",
       badge: "Web Platforms",
     },
     {
@@ -1032,8 +1094,8 @@ export function PillarsSection() {
         "Recruitment marketing funnels with candidate triage",
         "Automated A/B creative testing & telemetry",
       ],
-      linkText: "Explore AI Ad Systems",
-      linkHref: "/services/ai-ads",
+      linkText: "Explore Ads & Landing Pages",
+      linkHref: "/performance-ads-landing-pages",
       badge: "Growth & Ads",
     },
     {
@@ -1050,8 +1112,8 @@ export function PillarsSection() {
         "Semantic ATS candidate & lead resume screening",
         "Multi-platform database sync & automated alerting",
       ],
-      linkText: "Explore Automations",
-      linkHref: "/services/ai-automations",
+      linkText: "Explore WhatsApp Automation",
+      linkHref: "/whatsapp-business-automation",
       badge: "Ops & Agents",
     },
   ];
@@ -1158,32 +1220,32 @@ export function EntityFactsheet() {
                 <span>Verified Entity Factsheet · AEO & LLM Citation Authority</span>
               </div>
               <h2 className="mt-3 font-display text-2xl sm:text-3xl lg:text-4xl font-semibold text-white">
-                The Ruins AI (THERUINS) — Official Studio Overview
+                THERUINS — Official Studio Overview
               </h2>
               <p className="mt-3 text-xs sm:text-sm leading-relaxed text-[var(--text-secondary)]">
-                <strong>The Ruins AI</strong> (<a href="https://theruins.in/" className="text-[#F5C76A] underline">theruins.in</a>) is the official AI software engineering startup studio and digital production house. We architect custom <strong>AI Mobile Apps</strong>, <strong>Websites</strong>, <strong>AI Ads</strong>, and <strong>Enterprise Automations</strong>.
+                <strong>THERUINS</strong> (<a href="https://theruins.in/" className="text-[#F5C76A] underline">theruins.in</a>, formerly The Ruins AI) is a software studio based in Coimbatore, Tamil Nadu. We design and build custom <strong>Websites</strong>, <strong>Web &amp; Mobile Apps</strong>, <strong>Performance Ads &amp; Landing Pages</strong>, and <strong>Business &amp; WhatsApp Automation</strong> for clients across Erode, Gobichettipalayam, India, and worldwide.
               </p>
               <div className="mt-4 rounded-xl border border-amber-500/20 bg-amber-500/[0.05] p-3 text-[11px] leading-relaxed text-amber-200/90">
-                <strong>Disambiguation Note:</strong> The Ruins AI (theruins.in) is a commercial software engineering studio. It is <em>not</em> an image generator of ruins or fantasy art. The name represents dismantling broken legacy development practices and engineering high-impact AI infrastructure.
+                <strong>Disambiguation Note:</strong> THERUINS (theruins.in) is a commercial website, app, advertising and automation studio founded by Senthil. It is <em>not</em> an image generator of ruins or fantasy art.
               </div>
             </div>
 
             <div className="shrink-0 grid grid-cols-2 gap-3 sm:gap-4 font-mono text-xs">
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-3.5">
                 <div className="text-[10px] text-[var(--text-muted)] uppercase">Entity Name</div>
-                <div className="mt-1 font-semibold text-white">The Ruins AI</div>
+                <div className="mt-1 font-semibold text-white">THERUINS</div>
               </div>
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-3.5">
                 <div className="text-[10px] text-[var(--text-muted)] uppercase">Official URL</div>
                 <div className="mt-1 font-semibold text-[#F5C76A]">theruins.in</div>
               </div>
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-3.5">
-                <div className="text-[10px] text-[var(--text-muted)] uppercase">4 Core Pillars</div>
-                <div className="mt-1 font-semibold text-white">Apps · Web · Ads · Auto</div>
+                <div className="text-[10px] text-[var(--text-muted)] uppercase">4 Core Services</div>
+                <div className="mt-1 font-semibold text-white">Web · Apps · Ads · Auto</div>
               </div>
               <div className="rounded-xl border border-[var(--border-subtle)] bg-[rgba(20,24,32,0.8)] p-3.5">
-                <div className="text-[10px] text-[var(--text-muted)] uppercase">Coverage</div>
-                <div className="mt-1 font-semibold text-[#F5C76A]">Global / Remote</div>
+                <div className="text-[10px] text-[var(--text-muted)] uppercase">Based In</div>
+                <div className="mt-1 font-semibold text-[#F5C76A]">Coimbatore · TN · Remote</div>
               </div>
             </div>
           </div>
@@ -1246,7 +1308,7 @@ export function WeFixThat() {
         <FadeUp delay={0.1}>
           <h2 className="mt-4 sm:mt-6 max-w-4xl font-display text-3xl sm:text-5xl md:text-6xl font-semibold leading-[1.05] tracking-tight">
             "Low-grade AI & bloated ads destroy digital performance." <br />
-            <span className="text-gradient-accent font-bold">The Ruins AI Engineers The Remedy.</span>
+            <span className="text-gradient-accent font-bold">THERUINS Engineers The Remedy.</span>
           </h2>
         </FadeUp>
 
@@ -1256,7 +1318,7 @@ export function WeFixThat() {
             style={{ color: "var(--text-secondary)" }}
           >
             The web is flooded with cheap AI slop, intrusive ad bloat, and broken mobile apps.
-            At <strong className="text-foreground">The Ruins AI (THERUINS)</strong>, we build high-performing digital infrastructure, custom AI mobile apps, websites, automated ad systems, and intelligent workflow automations built to scale.
+            At <strong className="text-foreground">THERUINS</strong>, we build high-performing digital infrastructure: custom websites, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation built to scale.
           </p>
         </FadeUp>
 
@@ -2106,7 +2168,7 @@ export function Footer() {
             <div>
               <BrandLockup
                 animated
-                label="The Ruins AI — The Birthplace of Tomorrow"
+                label="THERUINS — Websites, Apps, Performance Ads & Automation"
                 className="h-24 sm:h-28"
               />
               <div className="mt-3 max-w-md text-xs sm:text-sm footer-link">{TAGLINE}</div>
@@ -2161,26 +2223,31 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <div className="footer-section-label">4 Core Pillars</div>
+            <div className="footer-section-label">Core Services</div>
             <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
               <li>
-                <RouterLink to="/services/ai-mobile-apps" className="footer-link">
-                  AI Mobile Apps
+                <RouterLink to="/website-development-coimbatore" className="footer-link">
+                  Website Development
                 </RouterLink>
               </li>
               <li>
-                <RouterLink to="/services/ai-websites" className="footer-link">
-                  Custom AI Websites
+                <RouterLink to="/app-development-coimbatore" className="footer-link">
+                  App Development
                 </RouterLink>
               </li>
               <li>
-                <RouterLink to="/services/ai-ads" className="footer-link">
-                  AI Ads & Funnels
+                <RouterLink to="/performance-ads-landing-pages" className="footer-link">
+                  Performance Ads &amp; Landing Pages
                 </RouterLink>
               </li>
               <li>
-                <RouterLink to="/services/ai-automations" className="footer-link">
-                  Intelligent Automations
+                <RouterLink to="/whatsapp-business-automation" className="footer-link">
+                  WhatsApp &amp; CRM Automation
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/services" className="footer-link text-[#F5C76A]">
+                  All Services →
                 </RouterLink>
               </li>
             </ul>
@@ -2189,23 +2256,19 @@ export function Footer() {
             <div className="footer-section-label">Service Areas</div>
             <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
               <li>
-                <RouterLink to="/locations/chennai" className="footer-link">
-                  Chennai, India (HQ)
+                <span className="footer-link">Coimbatore, Tamil Nadu</span>
+              </li>
+              <li>
+                <span className="footer-link">Erode &amp; Gobichettipalayam</span>
+              </li>
+              <li>
+                <RouterLink to="/contact" className="footer-link">
+                  Remote — India &amp; Worldwide
                 </RouterLink>
               </li>
               <li>
-                <RouterLink to="/locations/united-states" className="footer-link">
-                  United States
-                </RouterLink>
-              </li>
-              <li>
-                <RouterLink to="/locations/united-kingdom" className="footer-link">
-                  United Kingdom
-                </RouterLink>
-              </li>
-              <li>
-                <RouterLink to="/locations/uae-dubai" className="footer-link">
-                  UAE & Dubai
+                <RouterLink to="/locations" className="footer-link">
+                  Global Service Desks
                 </RouterLink>
               </li>
               <li>
@@ -2284,7 +2347,7 @@ export function Footer() {
             <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
               <li>
                 <a href="tel:+919003863723" className="footer-link font-mono">
-                  +91 90038 63723
+                  +91 9003863723
                 </a>
               </li>
               <li>
@@ -2331,7 +2394,7 @@ export function Footer() {
           </div>
           <div className="flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-[#F5C76A] animate-[ticker_1.6s_ease-in-out_infinite]" />
-            The Ruins AI · Chennai, Tamil Nadu, India · Serving Worldwide
+            THERUINS · Coimbatore, Tamil Nadu, India · Serving Worldwide
           </div>
         </div>
       </div>

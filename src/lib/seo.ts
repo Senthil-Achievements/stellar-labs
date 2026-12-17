@@ -7,12 +7,17 @@ export const LOGO_URL = `${SITE_URL}/brand/theruins-logo-512.png`;
 export const RSS_FEED_URL = `${SITE_URL}/feed.xml`;
 
 export const STUDIO_INFO = {
-  name: "The Ruins AI",
+  name: "THERUINS",
   shortName: "THERUINS",
-  legalName: "The Ruins AI Software Studio",
-  email: "hello@theruins.in",
+  legalName: "THERUINS",
+  alternateName: "The Ruins AI",
+  tagline: "Custom Websites, Apps, Performance Ads & Business Automation",
+  locality: "Coimbatore",
+  region: "Tamil Nadu",
+  country: "India",
+  email: "senthiln386@gmail.com",
   telephone: "+919003863723",
-  displayPhone: "+91 90038 63723",
+  displayPhone: "+91 9003863723",
   whatsappNumber: "919003863723",
   url: `${SITE_URL}/`,
   ogImage: OG_IMAGE_URL,
@@ -72,7 +77,7 @@ export function buildPageHead({
         name: "robots",
         content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       },
-      { property: "og:site_name", content: `${STUDIO_INFO.name} (${STUDIO_INFO.shortName})` },
+      { property: "og:site_name", content: `${STUDIO_INFO.name} — ${STUDIO_INFO.tagline}` },
       { property: "og:locale", content: "en_US" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
@@ -137,7 +142,17 @@ export function buildServiceSchema({
   priceHigh,
   deliveryWindow,
   features,
-  areaServed = ["Worldwide", "United States", "United Kingdom", "United Arab Emirates", "India"],
+  areaServed = [
+    "Coimbatore",
+    "Erode",
+    "Gobichettipalayam",
+    "Tamil Nadu",
+    "India",
+    "Worldwide",
+    "United States",
+    "United Kingdom",
+    "United Arab Emirates",
+  ],
 }: {
   name: string;
   serviceType: string;

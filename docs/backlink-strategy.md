@@ -1,6 +1,6 @@
 # High-Authority Backlink & Organic Domain Authority Strategy for `theruins.in`
 
-This playbook outlines actionable steps to build high-authority (DA 50–95), spam-free backlinks and entity citations for **The Ruins AI** (`https://theruins.in/`).
+This playbook outlines actionable steps to build high-authority (DA 50–95), spam-free backlinks and entity citations for **THERUINS** (`https://theruins.in/`).
 
 ---
 
@@ -29,13 +29,13 @@ Because `theruins.in` now exposes standardized MCP server cards, Agent Skills, a
 ## 2. High-Authority Tech Directories & Startup Profiles
 
 1. **Product Hunt**:
-   - Action: Launch `The Ruins AI 2.0` (with MCP and Agent Readiness).
+   - Action: Launch `THERUINS 2.0` (with MCP and Agent Readiness).
    - Backlink: Do-follow profile link and launch page link (DA 91).
 2. **Crunchbase**:
-   - Action: Create an official company profile for "The Ruins AI" with founding year, location (Remote / Chennai), founders, and official URL.
+   - Action: Create an official company profile for "THERUINS" with founding year, location (Remote / Coimbatore), founders, and official URL.
    - Backlink: DA 91 entity authority.
 3. **Clutch.co & GoodFirms**:
-   - Action: Create verified profiles for "The Ruins AI" under AI Development, Flutter Mobile Apps, and Next.js Web Development.
+   - Action: Create verified profiles for "THERUINS" under AI Development, Flutter Mobile Apps, and Next.js Web Development.
    - Backlink: High-intent B2B search traffic (DA 87).
 4. **BetaList & SaaSHub**:
    - Action: Submit as early-stage AI engineering studio.
@@ -49,7 +49,7 @@ Because `theruins.in` now exposes standardized MCP server cards, Agent Skills, a
 2. **Awesome-MCP & Awesome-AI-Agents Repositories**:
    - Submit PRs to curated awesome-lists (`awesome-mcp-servers`, `awesome-agents`) linking to `theruins.in`.
 3. **README Links & Case Studies**:
-   - In public repositories and the profile repo (`https://github.com/Senthil-Achievements/Senthil-Achievements`), link back to `[The Ruins AI](https://theruins.in/)`, the relevant service page, and the matching how-to guide. Do not link retired or private repositories (e.g., old BloodLink / MeetingStack / ResumeScan repos) unless they are public and actively maintained.
+   - In public repositories and the profile repo (`https://github.com/Senthil-Achievements/Senthil-Achievements`), link back to `[THERUINS](https://theruins.in/)`, the relevant service page, and the matching how-to guide. Do not link retired or private repositories (e.g., old BloodLink / MeetingStack / ResumeScan repos) unless they are public and actively maintained.
 4. **Press Kit & Citation Assets**:
    - Directories and journalists can cite `https://theruins.in/press` (HTML) or `https://theruins.in/press-kit.md` (Markdown) for boilerplate, entity facts, logos, and pricing.
    - LLM and AI-directory listings should point to `https://theruins.in/llms.txt` and `https://theruins.in/llms-full.txt`.

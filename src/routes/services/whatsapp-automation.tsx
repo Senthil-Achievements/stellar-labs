@@ -10,7 +10,7 @@ import {
 } from "@/lib/seo";
 import { MessageSquare, CheckCircle2, ShieldCheck, Bot, CalendarCheck, ArrowLeft, ArrowRight } from "lucide-react";
 
-const PAGE_TITLE = "WhatsApp Business Automation — Meta Cloud API | The Ruins AI";
+const PAGE_TITLE = "WhatsApp Business Automation — Meta Cloud API | THERUINS";
 const PAGE_DESC =
   "Official WhatsApp Business automation via Meta Cloud API: AI replies, appointment booking, order updates and CRM sync — built in 1–3 weeks from $800.";
 const PAGE_KEYWORDS =

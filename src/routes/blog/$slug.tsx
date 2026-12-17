@@ -34,7 +34,7 @@ const SERVICE_CTA: Record<
     price: "$800 – $7,500",
     timeline: "1–6 weeks",
     blurb:
-      "Compare custom AI websites, mobile apps, AI ad systems, and automations from The Ruins AI.",
+      "Compare custom AI websites, mobile apps, AI ad systems, and automations from THERUINS.",
   },
   "/services/ai-websites": {
     label: "Custom AI Website Sprint",
@@ -102,13 +102,13 @@ export const Route = createFileRoute("/blog/$slug")({
     const post = getBlogPostBySlug(params.slug);
     const title = post
       ? (post.metaTitle ?? post.title)
-      : "Engineering Insights — The Ruins AI (THERUINS)";
+      : "Engineering Insights — THERUINS (THERUINS)";
     const description = post
       ? (post.metaDescription ?? post.excerpt)
-      : "Read engineering insights, mobile app guides, website speed architectures, and automation blueprints from The Ruins AI (theruins.in).";
+      : "Read engineering insights, mobile app guides, website speed architectures, and automation blueprints from THERUINS (theruins.in).";
     const keywords = post
-      ? `${post.keywords.join(", ")}, The Ruins AI, The Ruins, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, intelligent automations`
-      : "The Ruins AI, THERUINS, AI apps, custom websites, AI ads, automation, engineering";
+      ? `${post.keywords.join(", ")}, THERUINS, The Ruins, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, intelligent automations`
+      : "THERUINS, THERUINS, AI apps, custom websites, AI ads, automation, engineering";
 
     const head = buildPageHead({
       title,
@@ -116,7 +116,7 @@ export const Route = createFileRoute("/blog/$slug")({
       keywords,
       path: `/blog/${params.slug}`,
       type: "article",
-      imageAlt: post ? `${post.title} — The Ruins AI` : undefined,
+      imageAlt: post ? `${post.title} — THERUINS` : undefined,
       publishedTime: post?.date,
       modifiedTime: post?.updated ?? post?.date,
     });
@@ -125,8 +125,8 @@ export const Route = createFileRoute("/blog/$slug")({
       ...head,
       meta: [
         ...head.meta,
-        { name: "author", content: post?.author ?? "The Ruins AI Engineering Group" },
-        { name: "publisher", content: "The Ruins AI" },
+        { name: "author", content: post?.author ?? "THERUINS Engineering Group" },
+        { name: "publisher", content: "THERUINS" },
       ],
     };
   },
@@ -193,8 +193,8 @@ function BlogPostDetailPage() {
     "publisher": {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
-      "name": "The Ruins AI",
-      "legalName": "The Ruins AI Software Studio",
+      "name": "THERUINS",
+      "legalName": "THERUINS Software Studio",
       "url": `${SITE_URL}/`,
       "logo": {
         "@type": "ImageObject",
@@ -215,7 +215,7 @@ function BlogPostDetailPage() {
     "isPartOf": {
       "@type": "Blog",
       "@id": `${SITE_URL}/blog#blog`,
-      "name": "The Ruins AI — Engineering Insights",
+      "name": "THERUINS — Engineering Insights",
       "url": `${SITE_URL}/blog`,
     },
     "about": { "@id": `${SITE_URL}/#organization` },
@@ -303,7 +303,7 @@ function BlogPostDetailPage() {
             <div className="flex items-center gap-2 text-xs font-mono text-[#F5C76A]">
               <span>{post.category}</span>
               <span>•</span>
-              <span>The Ruins AI Engineering</span>
+              <span>THERUINS Engineering</span>
             </div>
             <h1 className="mt-3 font-display text-2xl sm:text-4xl lg:text-5xl font-semibold leading-tight text-white">
               {post.title}
@@ -610,7 +610,7 @@ function BlogPostDetailPage() {
               Want Custom AI Apps, Websites, Ads, or Automations Built?
             </h3>
             <p className="mt-2 text-xs sm:text-sm text-[var(--text-secondary)]">
-              The Ruins AI (theruins.in) engineers production-grade mobile apps, high-performance web platforms, and automated operations pipelines.
+              THERUINS (theruins.in) engineers production-grade mobile apps, high-performance web platforms, and automated operations pipelines.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <RouterLink
