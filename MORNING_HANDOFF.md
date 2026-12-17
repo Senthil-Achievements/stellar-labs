@@ -13,8 +13,8 @@
 | Item | Value |
 | --- | --- |
 | Repository | `Senthil-Achievements/stellar-labs` |
-| Feature branch | `feat/seo-aeo-geo-aio-sxo` at `14bd09f` (pushed) |
-| Merge commit | `93a6400` on `main` — `Merge feat/seo-aeo-geo-aio-sxo: THERUINS pillar pages, schema, llms.txt and GEO outreach` (pushed) |
+| Feature branch | `feat/seo-aeo-geo-aio-sxo` at `a11b369` (pushed); core feature commit `14bd09f` |
+| Merge commits | `93a6400` — merge of core feature (`14bd09f`); `125b94a` — merge of handoff + CSV cleanup (`a11b369`), pushed to `main` |
 | Vercel deployment | Both `Vercel – portfolio` and `Vercel – stellar-labs` reported **success** for `93a6400` |
 | Production check | `200 OK` on `/`, all 4 new pillar URLs, `/sitemap.xml`, `/llms.txt`, and `/robots.txt` (checked live 2026-12-17) |
 | Production build | `npm run build` — **PASS**, zero errors |
