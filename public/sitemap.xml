@@ -62,6 +62,43 @@
     <changefreq>weekly</changefreq>
     <priority>0.98</priority>
   </url>
+  <!-- Specialist / Wedge Service Pages & Case Studies -->
+  <url>
+    <loc>https://theruins.in/nonprofit-website-development</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://theruins.in/whatsapp-automation-for-real-estate-uae</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://theruins.in/nextjs-website-rebuild-agency</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://theruins.in/n8n-workflow-automation-agency</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://theruins.in/case-studies/sweet-golden-giving</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://theruins.in/case-studies/citizenshift</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
   <!-- Dedicated Service Pillars -->
   <url>
     <loc>https://theruins.in/services/ai-mobile-apps</loc>

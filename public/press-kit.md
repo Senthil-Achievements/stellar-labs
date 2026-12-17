@@ -38,10 +38,17 @@ International client pages: https://theruins.in/locations/united-states · https
 
 Full pricing: https://theruins.in/pricing
 
+### Specialist & niche pages
+- Nonprofit websites: https://theruins.in/nonprofit-website-development
+- WhatsApp automation for UAE real estate: https://theruins.in/whatsapp-automation-for-real-estate-uae
+- Next.js website rebuilds & migrations: https://theruins.in/nextjs-website-rebuild-agency
+- n8n workflow automation: https://theruins.in/n8n-workflow-automation-agency
+- Case studies: https://theruins.in/case-studies/sweet-golden-giving · https://theruins.in/case-studies/citizenshift
+
 ## Verified Live Client Work
 
-- Sweet Golden Giving — https://sweetgoldengiving.org/ — donation website for a Wake County, North Carolina nonprofit funding nursing-home and memory-care beds for seniors.
-- CitizenShift — https://citizenshift-rebuild.vercel.app/ — civic platform translating US federal and state legislation into plain-language summaries with one-tap constituent advocacy.
+- Sweet Golden Giving — https://sweetgoldengiving.org/ — donation website for a Wake County, North Carolina nonprofit funding nursing-home and memory-care beds for seniors. Case study: https://theruins.in/case-studies/sweet-golden-giving
+- CitizenShift — https://citizenshift-rebuild.vercel.app/ — civic platform translating US federal and state legislation into plain-language summaries with one-tap constituent advocacy. Case study: https://theruins.in/case-studies/citizenshift
 
 ## Key Guides & Research
 

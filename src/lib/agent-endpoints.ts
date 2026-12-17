@@ -808,6 +808,106 @@ A: You do — accounts, templates, workflows, credentials and customer data rema
 `;
   }
 
+  if (cleanPath === "/nonprofit-website-development") {
+    return `# Nonprofit Website Development — THERUINS
+
+Canonical URL: https://theruins.in/nonprofit-website-development
+
+## Direct Answer
+THERUINS builds donation-focused websites for nonprofits in the US, UK, Canada, Australia, Singapore and beyond, combining mission storytelling, tiered giving options, secure donation checkout, volunteer forms and mobile-first performance. Fixed-scope projects start at $1,500 and launch in 2–4 weeks.
+
+## Scope & Pricing
+- Starter — $1,500 — 2 weeks: up to 6 custom pages, donation checkout integration, volunteer/contact form, SEO and analytics.
+- Growth — $2,500–$3,000 — 3 weeks: up to 15 pages, campaign/event pages, tiered giving, volunteer listings, technical SEO.
+- Custom — $4,500+ — 4–6 weeks: multilingual content, portal features, payment/CRM integrations and migration.
+- Ownership: domain, source code, content and project accounts belong to the nonprofit.
+
+## Related Case Study
+Sweet Golden Giving — https://theruins.in/case-studies/sweet-golden-giving — live donation website for a Wake County, North Carolina nonprofit.
+`;
+  }
+
+  if (cleanPath === "/whatsapp-automation-for-real-estate-uae") {
+    return `# WhatsApp Automation for Real Estate Teams in the UAE — THERUINS
+
+Canonical URL: https://theruins.in/whatsapp-automation-for-real-estate-uae
+
+## Direct Answer
+THERUINS builds official WhatsApp Cloud API automation for real estate teams in Dubai, Abu Dhabi and across the UAE: instant lead replies, property enquiry qualification, viewing bookings, reminders, agent routing and CRM sync. Fixed-scope projects start at $800 and launch in 1–3 weeks.
+
+## Scope & Pricing
+- Starter — $800 — 1 week: one lead-capture workflow, welcome/FAQ replies, agent notification, Sheets or email sync.
+- Growth — $1,500–$2,000 — 2 weeks: lead qualification, viewing booking and reminders, CRM integration, agent routing, three templates.
+- Custom — $3,500+ — 3+ weeks: multi-agent routing, bilingual English/Arabic flow content, portal/CRM integrations, AI-assisted replies and reporting.
+- Compliance: official Meta Cloud API with opt-in contacts and approved templates; no browser scrapers.
+`;
+  }
+
+  if (cleanPath === "/nextjs-website-rebuild-agency") {
+    return `# Next.js Website Rebuilds & Migrations — THERUINS
+
+Canonical URL: https://theruins.in/nextjs-website-rebuild-agency
+
+## Direct Answer
+THERUINS rebuilds slow WordPress, Wix and legacy websites as custom Next.js and React sites built for speed, search visibility and conversions. We handle content migration, redirects, analytics, CRM forms and launch QA. Fixed-scope rebuilds start at $1,500 and go live in 2–4 weeks.
+
+## Scope & Pricing
+- Starter — $1,500 — 2 weeks: up to 6 rebuilt pages, content migration, redirect map, responsive Next.js build and SEO basics.
+- Growth — $2,500–$3,000 — 3 weeks: up to 15 pages or blog/CMS, full redirect map, technical SEO and schema, performance optimisation.
+- Custom — $4,500+ — 4–6 weeks: bespoke design system, e-commerce or integrations, multilingual setup and migration QA.
+`;
+  }
+
+  if (cleanPath === "/n8n-workflow-automation-agency") {
+    return `# n8n Workflow Automation for Growing Teams — THERUINS
+
+Canonical URL: https://theruins.in/n8n-workflow-automation-agency
+
+## Direct Answer
+THERUINS builds production n8n workflows that connect forms, CRM, email, WhatsApp, spreadsheets and internal APIs. We handle workflow design, self-hosted deployment, error handling, monitoring, documentation and team handover. Fixed-scope automation projects start at $800 and go live in 1–3 weeks.
+
+## Scope & Pricing
+- Starter — $800 — 1 week: one n8n workflow, two or three integrations, error alerts and documentation.
+- Growth — $1,500–$2,000 — 2 weeks: two or three connected workflows, CRM and Sheets sync, branching, retries, logging and training.
+- Custom — $3,500+ — 3+ weeks: multi-workflow systems, custom APIs, AI-assisted nodes where useful, dashboards and team handover.
+- Ownership: workflows, credentials and n8n deployment remain with the client.
+`;
+  }
+
+  if (cleanPath === "/case-studies/sweet-golden-giving") {
+    return `# Sweet Golden Giving: Nonprofit Donation Website Case Study — THERUINS
+
+Canonical URL: https://theruins.in/case-studies/sweet-golden-giving
+Live website: https://sweetgoldengiving.org/
+
+## Direct Answer
+THERUINS designed and built the live Sweet Golden Giving website for a Wake County, North Carolina nonprofit. The responsive donation site explains the mission, presents tiered giving options from $25 to $250 plus custom amounts, connects to Givebutter checkout and lists volunteer roles.
+
+## Services
+- Custom website development: https://theruins.in/website-development
+- Nonprofit website development: https://theruins.in/nonprofit-website-development
+- US client desk: https://theruins.in/locations/united-states
+
+No traffic, revenue or conversion figures are claimed; only publicly visible features and live status are described.
+`;
+  }
+
+  if (cleanPath === "/case-studies/citizenshift") {
+    return `# CitizenShift: Civic Tech Legislation Platform Case Study — THERUINS
+
+Canonical URL: https://theruins.in/case-studies/citizenshift
+Live platform: https://citizenshift-rebuild.vercel.app/
+
+## Direct Answer
+THERUINS built CitizenShift, a live civic-tech web platform that translates US federal and state legislation into plain-language, social-style summaries. The platform includes federal and 50-state feeds, topic filters, legislator lookup and one-tap constituent advocacy.
+
+## Services
+- Custom app development: https://theruins.in/app-development
+- Custom website development: https://theruins.in/website-development
+- US client desk: https://theruins.in/locations/united-states
+`;
+  }
+
   if (cleanPath === "/website-development-coimbatore") {
     return `# Website Development Company in Coimbatore — THERUINS
 

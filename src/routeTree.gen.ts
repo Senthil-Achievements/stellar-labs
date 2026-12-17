@@ -16,6 +16,9 @@ import { Route as AppDevelopmentCoimbatoreRouteImport } from './routes/app-devel
 import { Route as BusinessAutomationRouteImport } from './routes/business-automation'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaqRouteImport } from './routes/faq'
+import { Route as N8nWorkflowAutomationAgencyRouteImport } from './routes/n8n-workflow-automation-agency'
+import { Route as NextjsWebsiteRebuildAgencyRouteImport } from './routes/nextjs-website-rebuild-agency'
+import { Route as NonprofitWebsiteDevelopmentRouteImport } from './routes/nonprofit-website-development'
 import { Route as PerformanceAdsRouteImport } from './routes/performance-ads'
 import { Route as PerformanceAdsLandingPagesRouteImport } from './routes/performance-ads-landing-pages'
 import { Route as PressRouteImport } from './routes/press'
@@ -23,10 +26,13 @@ import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as ProcessRouteImport } from './routes/process'
 import { Route as WebsiteDevelopmentRouteImport } from './routes/website-development'
 import { Route as WebsiteDevelopmentCoimbatoreRouteImport } from './routes/website-development-coimbatore'
+import { Route as WhatsappAutomationForRealEstateUaeRouteImport } from './routes/whatsapp-automation-for-real-estate-uae'
 import { Route as WhatsappBusinessAutomationRouteImport } from './routes/whatsapp-business-automation'
 import { Route as WorkRouteImport } from './routes/work'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
+import { Route as CaseStudiesCitizenshiftRouteImport } from './routes/case-studies/citizenshift'
+import { Route as CaseStudiesSweetGoldenGivingRouteImport } from './routes/case-studies/sweet-golden-giving'
 import { Route as LocationsIndexRouteImport } from './routes/locations/index'
 import { Route as LocationsChennaiRouteImport } from './routes/locations/chennai'
 import { Route as LocationsUaeDubaiRouteImport } from './routes/locations/uae-dubai'
@@ -77,6 +83,24 @@ const FaqRoute = FaqRouteImport.update({
   path: '/faq',
   getParentRoute: () => rootRouteImport,
 } as any)
+const N8nWorkflowAutomationAgencyRoute =
+  N8nWorkflowAutomationAgencyRouteImport.update({
+    id: '/n8n-workflow-automation-agency',
+    path: '/n8n-workflow-automation-agency',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NextjsWebsiteRebuildAgencyRoute =
+  NextjsWebsiteRebuildAgencyRouteImport.update({
+    id: '/nextjs-website-rebuild-agency',
+    path: '/nextjs-website-rebuild-agency',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NonprofitWebsiteDevelopmentRoute =
+  NonprofitWebsiteDevelopmentRouteImport.update({
+    id: '/nonprofit-website-development',
+    path: '/nonprofit-website-development',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PerformanceAdsRoute = PerformanceAdsRouteImport.update({
   id: '/performance-ads',
   path: '/performance-ads',
@@ -114,6 +138,12 @@ const WebsiteDevelopmentCoimbatoreRoute =
     path: '/website-development-coimbatore',
     getParentRoute: () => rootRouteImport,
   } as any)
+const WhatsappAutomationForRealEstateUaeRoute =
+  WhatsappAutomationForRealEstateUaeRouteImport.update({
+    id: '/whatsapp-automation-for-real-estate-uae',
+    path: '/whatsapp-automation-for-real-estate-uae',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const WhatsappBusinessAutomationRoute =
   WhatsappBusinessAutomationRouteImport.update({
     id: '/whatsapp-business-automation',
@@ -135,6 +165,17 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
   path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CaseStudiesCitizenshiftRoute = CaseStudiesCitizenshiftRouteImport.update({
+  id: '/case-studies/citizenshift',
+  path: '/case-studies/citizenshift',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CaseStudiesSweetGoldenGivingRoute =
+  CaseStudiesSweetGoldenGivingRouteImport.update({
+    id: '/case-studies/sweet-golden-giving',
+    path: '/case-studies/sweet-golden-giving',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const LocationsIndexRoute = LocationsIndexRouteImport.update({
   id: '/locations/',
   path: '/locations/',
@@ -210,6 +251,9 @@ export interface FileRoutesByFullPath {
   '/business-automation': typeof BusinessAutomationRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/n8n-workflow-automation-agency': typeof N8nWorkflowAutomationAgencyRoute
+  '/nextjs-website-rebuild-agency': typeof NextjsWebsiteRebuildAgencyRoute
+  '/nonprofit-website-development': typeof NonprofitWebsiteDevelopmentRoute
   '/performance-ads': typeof PerformanceAdsRoute
   '/performance-ads-landing-pages': typeof PerformanceAdsLandingPagesRoute
   '/press': typeof PressRoute
@@ -217,9 +261,12 @@ export interface FileRoutesByFullPath {
   '/process': typeof ProcessRoute
   '/website-development': typeof WebsiteDevelopmentRoute
   '/website-development-coimbatore': typeof WebsiteDevelopmentCoimbatoreRoute
+  '/whatsapp-automation-for-real-estate-uae': typeof WhatsappAutomationForRealEstateUaeRoute
   '/whatsapp-business-automation': typeof WhatsappBusinessAutomationRoute
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/case-studies/citizenshift': typeof CaseStudiesCitizenshiftRoute
+  '/case-studies/sweet-golden-giving': typeof CaseStudiesSweetGoldenGivingRoute
   '/locations/chennai': typeof LocationsChennaiRoute
   '/locations/uae-dubai': typeof LocationsUaeDubaiRoute
   '/locations/united-kingdom': typeof LocationsUnitedKingdomRoute
@@ -243,6 +290,9 @@ export interface FileRoutesByTo {
   '/business-automation': typeof BusinessAutomationRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/n8n-workflow-automation-agency': typeof N8nWorkflowAutomationAgencyRoute
+  '/nextjs-website-rebuild-agency': typeof NextjsWebsiteRebuildAgencyRoute
+  '/nonprofit-website-development': typeof NonprofitWebsiteDevelopmentRoute
   '/performance-ads': typeof PerformanceAdsRoute
   '/performance-ads-landing-pages': typeof PerformanceAdsLandingPagesRoute
   '/press': typeof PressRoute
@@ -250,9 +300,12 @@ export interface FileRoutesByTo {
   '/process': typeof ProcessRoute
   '/website-development': typeof WebsiteDevelopmentRoute
   '/website-development-coimbatore': typeof WebsiteDevelopmentCoimbatoreRoute
+  '/whatsapp-automation-for-real-estate-uae': typeof WhatsappAutomationForRealEstateUaeRoute
   '/whatsapp-business-automation': typeof WhatsappBusinessAutomationRoute
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/case-studies/citizenshift': typeof CaseStudiesCitizenshiftRoute
+  '/case-studies/sweet-golden-giving': typeof CaseStudiesSweetGoldenGivingRoute
   '/locations/chennai': typeof LocationsChennaiRoute
   '/locations/uae-dubai': typeof LocationsUaeDubaiRoute
   '/locations/united-kingdom': typeof LocationsUnitedKingdomRoute
@@ -277,6 +330,9 @@ export interface FileRoutesById {
   '/business-automation': typeof BusinessAutomationRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/n8n-workflow-automation-agency': typeof N8nWorkflowAutomationAgencyRoute
+  '/nextjs-website-rebuild-agency': typeof NextjsWebsiteRebuildAgencyRoute
+  '/nonprofit-website-development': typeof NonprofitWebsiteDevelopmentRoute
   '/performance-ads': typeof PerformanceAdsRoute
   '/performance-ads-landing-pages': typeof PerformanceAdsLandingPagesRoute
   '/press': typeof PressRoute
@@ -284,9 +340,12 @@ export interface FileRoutesById {
   '/process': typeof ProcessRoute
   '/website-development': typeof WebsiteDevelopmentRoute
   '/website-development-coimbatore': typeof WebsiteDevelopmentCoimbatoreRoute
+  '/whatsapp-automation-for-real-estate-uae': typeof WhatsappAutomationForRealEstateUaeRoute
   '/whatsapp-business-automation': typeof WhatsappBusinessAutomationRoute
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/case-studies/citizenshift': typeof CaseStudiesCitizenshiftRoute
+  '/case-studies/sweet-golden-giving': typeof CaseStudiesSweetGoldenGivingRoute
   '/locations/chennai': typeof LocationsChennaiRoute
   '/locations/uae-dubai': typeof LocationsUaeDubaiRoute
   '/locations/united-kingdom': typeof LocationsUnitedKingdomRoute
@@ -312,6 +371,9 @@ export interface FileRouteTypes {
     | '/business-automation'
     | '/contact'
     | '/faq'
+    | '/n8n-workflow-automation-agency'
+    | '/nextjs-website-rebuild-agency'
+    | '/nonprofit-website-development'
     | '/performance-ads'
     | '/performance-ads-landing-pages'
     | '/press'
@@ -319,9 +381,12 @@ export interface FileRouteTypes {
     | '/process'
     | '/website-development'
     | '/website-development-coimbatore'
+    | '/whatsapp-automation-for-real-estate-uae'
     | '/whatsapp-business-automation'
     | '/work'
     | '/blog/$slug'
+    | '/case-studies/citizenshift'
+    | '/case-studies/sweet-golden-giving'
     | '/locations/chennai'
     | '/locations/uae-dubai'
     | '/locations/united-kingdom'
@@ -345,6 +410,9 @@ export interface FileRouteTypes {
     | '/business-automation'
     | '/contact'
     | '/faq'
+    | '/n8n-workflow-automation-agency'
+    | '/nextjs-website-rebuild-agency'
+    | '/nonprofit-website-development'
     | '/performance-ads'
     | '/performance-ads-landing-pages'
     | '/press'
@@ -352,9 +420,12 @@ export interface FileRouteTypes {
     | '/process'
     | '/website-development'
     | '/website-development-coimbatore'
+    | '/whatsapp-automation-for-real-estate-uae'
     | '/whatsapp-business-automation'
     | '/work'
     | '/blog/$slug'
+    | '/case-studies/citizenshift'
+    | '/case-studies/sweet-golden-giving'
     | '/locations/chennai'
     | '/locations/uae-dubai'
     | '/locations/united-kingdom'
@@ -378,6 +449,9 @@ export interface FileRouteTypes {
     | '/business-automation'
     | '/contact'
     | '/faq'
+    | '/n8n-workflow-automation-agency'
+    | '/nextjs-website-rebuild-agency'
+    | '/nonprofit-website-development'
     | '/performance-ads'
     | '/performance-ads-landing-pages'
     | '/press'
@@ -385,9 +459,12 @@ export interface FileRouteTypes {
     | '/process'
     | '/website-development'
     | '/website-development-coimbatore'
+    | '/whatsapp-automation-for-real-estate-uae'
     | '/whatsapp-business-automation'
     | '/work'
     | '/blog/$slug'
+    | '/case-studies/citizenshift'
+    | '/case-studies/sweet-golden-giving'
     | '/locations/chennai'
     | '/locations/uae-dubai'
     | '/locations/united-kingdom'
@@ -412,6 +489,9 @@ export interface RootRouteChildren {
   BusinessAutomationRoute: typeof BusinessAutomationRoute
   ContactRoute: typeof ContactRoute
   FaqRoute: typeof FaqRoute
+  N8nWorkflowAutomationAgencyRoute: typeof N8nWorkflowAutomationAgencyRoute
+  NextjsWebsiteRebuildAgencyRoute: typeof NextjsWebsiteRebuildAgencyRoute
+  NonprofitWebsiteDevelopmentRoute: typeof NonprofitWebsiteDevelopmentRoute
   PerformanceAdsRoute: typeof PerformanceAdsRoute
   PerformanceAdsLandingPagesRoute: typeof PerformanceAdsLandingPagesRoute
   PressRoute: typeof PressRoute
@@ -419,9 +499,12 @@ export interface RootRouteChildren {
   ProcessRoute: typeof ProcessRoute
   WebsiteDevelopmentRoute: typeof WebsiteDevelopmentRoute
   WebsiteDevelopmentCoimbatoreRoute: typeof WebsiteDevelopmentCoimbatoreRoute
+  WhatsappAutomationForRealEstateUaeRoute: typeof WhatsappAutomationForRealEstateUaeRoute
   WhatsappBusinessAutomationRoute: typeof WhatsappBusinessAutomationRoute
   WorkRoute: typeof WorkRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  CaseStudiesCitizenshiftRoute: typeof CaseStudiesCitizenshiftRoute
+  CaseStudiesSweetGoldenGivingRoute: typeof CaseStudiesSweetGoldenGivingRoute
   LocationsChennaiRoute: typeof LocationsChennaiRoute
   LocationsUaeDubaiRoute: typeof LocationsUaeDubaiRoute
   LocationsUnitedKingdomRoute: typeof LocationsUnitedKingdomRoute
@@ -489,6 +572,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FaqRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/n8n-workflow-automation-agency': {
+      id: '/n8n-workflow-automation-agency'
+      path: '/n8n-workflow-automation-agency'
+      fullPath: '/n8n-workflow-automation-agency'
+      preLoaderRoute: typeof N8nWorkflowAutomationAgencyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nextjs-website-rebuild-agency': {
+      id: '/nextjs-website-rebuild-agency'
+      path: '/nextjs-website-rebuild-agency'
+      fullPath: '/nextjs-website-rebuild-agency'
+      preLoaderRoute: typeof NextjsWebsiteRebuildAgencyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nonprofit-website-development': {
+      id: '/nonprofit-website-development'
+      path: '/nonprofit-website-development'
+      fullPath: '/nonprofit-website-development'
+      preLoaderRoute: typeof NonprofitWebsiteDevelopmentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/performance-ads': {
       id: '/performance-ads'
       path: '/performance-ads'
@@ -538,6 +642,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WebsiteDevelopmentCoimbatoreRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/whatsapp-automation-for-real-estate-uae': {
+      id: '/whatsapp-automation-for-real-estate-uae'
+      path: '/whatsapp-automation-for-real-estate-uae'
+      fullPath: '/whatsapp-automation-for-real-estate-uae'
+      preLoaderRoute: typeof WhatsappAutomationForRealEstateUaeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/whatsapp-business-automation': {
       id: '/whatsapp-business-automation'
       path: '/whatsapp-business-automation'
@@ -564,6 +675,20 @@ declare module '@tanstack/react-router' {
       path: '/blog/$slug'
       fullPath: '/blog/$slug'
       preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/case-studies/citizenshift': {
+      id: '/case-studies/citizenshift'
+      path: '/case-studies/citizenshift'
+      fullPath: '/case-studies/citizenshift'
+      preLoaderRoute: typeof CaseStudiesCitizenshiftRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/case-studies/sweet-golden-giving': {
+      id: '/case-studies/sweet-golden-giving'
+      path: '/case-studies/sweet-golden-giving'
+      fullPath: '/case-studies/sweet-golden-giving'
+      preLoaderRoute: typeof CaseStudiesSweetGoldenGivingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/locations/': {
@@ -668,6 +793,9 @@ const rootRouteChildren: RootRouteChildren = {
   BusinessAutomationRoute: BusinessAutomationRoute,
   ContactRoute: ContactRoute,
   FaqRoute: FaqRoute,
+  N8nWorkflowAutomationAgencyRoute: N8nWorkflowAutomationAgencyRoute,
+  NextjsWebsiteRebuildAgencyRoute: NextjsWebsiteRebuildAgencyRoute,
+  NonprofitWebsiteDevelopmentRoute: NonprofitWebsiteDevelopmentRoute,
   PerformanceAdsRoute: PerformanceAdsRoute,
   PerformanceAdsLandingPagesRoute: PerformanceAdsLandingPagesRoute,
   PressRoute: PressRoute,
@@ -675,9 +803,13 @@ const rootRouteChildren: RootRouteChildren = {
   ProcessRoute: ProcessRoute,
   WebsiteDevelopmentRoute: WebsiteDevelopmentRoute,
   WebsiteDevelopmentCoimbatoreRoute: WebsiteDevelopmentCoimbatoreRoute,
+  WhatsappAutomationForRealEstateUaeRoute:
+    WhatsappAutomationForRealEstateUaeRoute,
   WhatsappBusinessAutomationRoute: WhatsappBusinessAutomationRoute,
   WorkRoute: WorkRoute,
   BlogSlugRoute: BlogSlugRoute,
+  CaseStudiesCitizenshiftRoute: CaseStudiesCitizenshiftRoute,
+  CaseStudiesSweetGoldenGivingRoute: CaseStudiesSweetGoldenGivingRoute,
   LocationsChennaiRoute: LocationsChennaiRoute,
   LocationsUaeDubaiRoute: LocationsUaeDubaiRoute,
   LocationsUnitedKingdomRoute: LocationsUnitedKingdomRoute,
