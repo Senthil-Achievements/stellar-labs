@@ -1,191 +1,82 @@
-import { createFileRoute, Link as RouterLink } from "@tanstack/react-router";
-import { SiteChrome, FadeUp, SectionLabel, MagneticButton } from "@/components/Portfolio";
-import { DirectAnswersBlock, PageBreadcrumb } from "@/components/GrowthBlocks";
-import { buildBreadcrumbSchema, buildFaqSchema, buildPageHead, buildServiceSchema, buildWebPageSchema } from "@/lib/seo";
-import { Globe, DollarSign, Shield, Clock, CheckCircle2, ArrowLeft, ArrowRight } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import {
+  InternationalLocationPage,
+  internationalLocationHead,
+  type InternationalLocationConfig,
+} from "@/components/InternationalLocationPage";
 
-const PAGE_TITLE = "Remote Software Studio for US Startups | THERUINS Studio";
-const PAGE_DESC =
-  "THERUINS is a Coimbatore, India software studio working remotely with US startups on custom websites, apps, performance ads and business automation.";
-
-export const Route = createFileRoute("/locations/united-states")({
-  head: () =>
-    buildPageHead({
-      title: PAGE_TITLE,
-      description: PAGE_DESC,
-      keywords:
-        "US startup software studio, AI app development company in USA, hire AI developers in USA, AI automation company for US startups, automation agency in USA, AI software engineering USA, Flutter development US, Next.js development agency New York, San Francisco software studio, THERUINS USA",
-      path: "/locations/united-states",
-    }),
-  component: UnitedStatesLocationPage,
-});
-
-const US_FAQS = [
-  {
-    question: "Which AI app development company in the USA can build Flutter apps and AI SaaS platforms?",
-    answer:
-      "THERUINS works with startups across New York, San Francisco, Austin, and Miami. We engineer cross-platform Flutter apps, AI SaaS platforms, and Next.js websites from $2,500, with USD invoicing and EST/PST overlap.",
-  },
-  {
-    question: "How do I hire AI developers in the USA?",
-    answer:
-      "Send your brief at theruins.in/contact and we reply within 24 hours with a fixed-scope proposal and roadmap. You collaborate directly with senior engineers during US business hours; sprints start at $800 and include full IP transfer to your US entity.",
-  },
-  {
-    question: "Do you build AI automation for US small businesses?",
-    answer:
-      "Yes. We build 24/7 AI agents, n8n, Make and Python workflows, lead qualification, support triage, ATS screening, and CRM sync starting at $800 in 1–3 weeks, with data staying in infrastructure you control.",
-  },
-  {
-    question: "What does a US startup website or app sprint cost?",
-    answer:
-      "Custom websites are $1,500–$4,500 (2–4 weeks), Flutter apps $2,500–$7,500 (3–6 weeks), AI ad systems $1,200–$3,000 (7–10 days), and automations $800–$3,500 (1–3 weeks). All prices are fixed in USD.",
-  },
-];
-
-function UnitedStatesLocationPage() {
-  const usFeatures = [
+const CONFIG: InternationalLocationConfig = {
+  path: "/locations/united-states",
+  breadcrumbLabel: "United States",
+  metaTitle: "Websites, Apps, Ads & Automation for US Teams | THERUINS",
+  metaDescription:
+    "THERUINS partners remotely with US startups and businesses on custom websites, apps, performance ads and automation. Fixed-scope projects start at $1,500.",
+  keywords:
+    "remote software studio for US businesses, website development company for US startups, app development agency United States, Flutter app developers USA, performance ads agency USA, business automation company for US teams, hire remote developers India for US, fixed scope web development USA, THERUINS United States",
+  badge: "North America Client Desk · US Startups & Businesses",
+  h1: "Websites, Apps, Ads & Automation for US Businesses",
+  directAnswer:
+    "THERUINS is a remote software studio in Coimbatore, India working with US startups and businesses on custom websites, iOS and Android apps, performance ads and business automation. We provide USD invoicing, US business-hours overlap, fixed-scope pricing from $1,500 and 100% source-code ownership.",
+  intro:
+    "Our team works directly with founders and marketing leads across New York, San Francisco, Austin, Miami and remote US teams. Discovery calls are scheduled in EST/PST, progress is shared asynchronously, and every project is quoted in USD with fixed milestones.",
+  features: [
     {
-      title: "EST & PST Timezone Overlap",
-      desc: "Daily morning standups and real-time Slack coordination aligned with North American business hours.",
-      icon: Clock,
+      title: "US Business-Hours Overlap",
+      desc: "Scheduled calls across EST and PST, plus async updates on Slack, email or WhatsApp so decisions do not wait for a time-zone window.",
     },
     {
-      title: "USD Billing & Clear Invoicing",
-      desc: "Transparent fixed-scope sprints billed in USD via Stripe or standard US domestic wire with zero currency friction.",
-      icon: DollarSign,
+      title: "USD Invoicing & Fixed Scope",
+      desc: "Every proposal is quoted in USD with clear deliverables, milestones and delivery dates. No hourly surprises or scope creep.",
     },
     {
       title: "100% US IP Ownership",
-      desc: "All source code, design assets, and intellectual property transfer automatically to your US entity upon milestone sign-off.",
-      icon: Shield,
+      desc: "Source code, design files and project accounts are handed over to your US entity at milestone sign-off, with no vendor lock-in.",
     },
     {
-      title: "Silicon Valley Engineering Standard",
-      desc: "Sub-second Core Web Vitals, modular Clean Architecture, and enterprise-grade security ready for seed & Series A due diligence.",
-      icon: Globe,
+      title: "Senior Delivery, No Middle Layer",
+      desc: "You work directly with the people building your product. Weekly staging previews keep feedback early and launch predictable.",
     },
-  ];
+  ],
+  faqs: [
+    {
+      question: "How much does a website or app cost for US clients?",
+      answer:
+        "THERUINS projects are priced in USD: websites $1,500–$4,500 (2–4 weeks), mobile and web apps $2,500–$7,500 (3–6 weeks), performance ads and landing pages $1,200–$3,000 setup (7–10 days), and business automation $800–$3,500 (1–3 weeks). Every quote is fixed after discovery.",
+    },
+    {
+      question: "Do you work in US time zones?",
+      answer:
+        "Yes. We schedule discovery, reviews and training calls in EST or PST, share progress asynchronously, and deliver weekly staging previews. Our studio is in Coimbatore, India, which gives us an overlapping morning window with US teams.",
+    },
+    {
+      question: "Who owns the source code and project accounts?",
+      answer:
+        "You do. Source code, design assets, documentation and credentials are handed over in your repository and accounts. App Store, Google Play, ad accounts and WhatsApp or CRM setups stay in your name.",
+    },
+    {
+      question: "Do you sign NDAs and work with early-stage startups?",
+      answer:
+        "Yes. We can sign an NDA before discussing product details, and we regularly scope focused MVPs for startups. If a full build is not the right next step, we will say so and propose a smaller fixed-scope phase.",
+    },
+    {
+      question: "What happens after launch?",
+      answer:
+        "Every project includes 30 days of post-launch fixes, a handover walkthrough and documentation. Ongoing maintenance or marketing support is optional and never locked into a mandatory retainer.",
+    },
+  ],
+  areaServed: ["United States", "New York", "San Francisco", "Austin", "Miami"],
+  schemaName: "Websites, Apps, Performance Ads & Business Automation for US Clients",
+  schemaServiceType: "Remote Website, App, Performance Ads and Business Automation Services (United States)",
+  priceLow: "1500",
+  priceHigh: "7500",
+  ctaHeading: "Scope your project with a US-focused fixed-price proposal",
+  ctaText:
+    "Share your goal, timeline and budget. You will receive a fixed-scope plan with deliverables, price and delivery date within 24 hours.",
+  chatPrompt:
+    "Hi THERUINS, I am based in the US and need help with a website, app, ads or automation project. Can you share scope and pricing?",
+};
 
-  const regionalServiceSchema = buildServiceSchema({
-    name: "US Startup AI Apps, Websites & Automation Engineering",
-    serviceType: "Software Engineering Studio (United States)",
-    description: PAGE_DESC,
-    path: "/locations/united-states",
-    priceLow: "1500",
-    priceHigh: "7500",
-    deliveryWindow: "2 to 6 week",
-    features: usFeatures.map((f) => f.title),
-    areaServed: ["United States", "New York", "San Francisco", "Austin", "Miami"],
-  });
-  const breadcrumbSchema = buildBreadcrumbSchema([
-    { name: "Home", path: "/" },
-    { name: "Locations", path: "/locations" },
-    { name: "United States", path: "/locations/united-states" },
-  ]);
-  const webPageSchema = buildWebPageSchema({
-    title: PAGE_TITLE,
-    description: PAGE_DESC,
-    path: "/locations/united-states",
-  });
-  const faqSchema = buildFaqSchema(US_FAQS, "/locations/united-states");
-
-  return (
-    <SiteChrome>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(regionalServiceSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <div className="pt-24 sm:pt-32 pb-24">
-        <div className="mx-auto max-w-6xl px-5 sm:px-6">
-          <PageBreadcrumb
-            items={[
-              { label: "Home", to: "/" },
-              { label: "Locations", to: "/locations" },
-              { label: "United States" },
-            ]}
-          />
-          <RouterLink
-            to="/locations"
-            className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"
-          >
-            <ArrowLeft className="h-4 w-4" />
-            Back to Service Areas
-          </RouterLink>
-
-          <div className="mt-6 max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
-              <span>North America Service Desk · US Startups & Scaleups</span>
-            </div>
-            <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-              Software Studio for <span className="text-gradient-accent">US Startups</span>
-            </h1>
-            <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
-              We partner with founders across New York, San Francisco, Austin, and Miami to engineer custom AI mobile apps, high-speed Next.js platforms, and autonomous marketing systems in 2 to 6 week sprints.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <MagneticButton href="/contact" primary>
-                Schedule US Discovery Call
-              </MagneticButton>
-              <MagneticButton href="/work">
-                View Shipped Work
-              </MagneticButton>
-            </div>
-          </div>
-
-          <div className="mt-16 sm:mt-24">
-            <FadeUp>
-              <SectionLabel>US Client Experience</SectionLabel>
-              <h2 className="mt-3 font-display text-2xl sm:text-4xl font-semibold text-white">
-                Engineered for American venture speed and quality
-              </h2>
-            </FadeUp>
-
-            <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
-              {usFeatures.map((feat, i) => {
-                const Icon = feat.icon;
-                return (
-                  <div
-                    key={i}
-                    className="glass-card relative rounded-2xl border border-[var(--border-subtle)] p-6 sm:p-8"
-                  >
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/10 text-[#F5C76A]">
-                      <Icon className="h-6 w-6" />
-                    </div>
-                    <h3 className="mt-5 font-display text-xl font-semibold text-white">
-                      {feat.title}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-                      {feat.desc}
-                    </p>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
-          <DirectAnswersBlock
-            eyebrow="US Client FAQ · AEO"
-            title="Hiring AI Developers in the USA — Direct Answers"
-            subtitle="Direct answers for US founders on AI app development, automation, pricing, and working with our team."
-            faqs={US_FAQS}
-          />
-
-          <div className="mt-16 rounded-3xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.8)] p-8 sm:p-12 text-center">
-            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white">
-              Launch your next digital product with high velocity
-            </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm text-[var(--text-secondary)]">
-              Talk directly with senior software engineers. Get a comprehensive technical proposal and sprint breakdown within 24 hours.
-            </p>
-            <div className="mt-6 flex justify-center gap-4">
-              <MagneticButton href="/contact" primary>
-                Get Started Today
-              </MagneticButton>
-            </div>
-          </div>
-        </div>
-      </div>
-    </SiteChrome>
-  );
-}
+export const Route = createFileRoute("/locations/united-states")({
+  head: () => internationalLocationHead(CONFIG),
+  component: () => <InternationalLocationPage config={CONFIG} />,
+});

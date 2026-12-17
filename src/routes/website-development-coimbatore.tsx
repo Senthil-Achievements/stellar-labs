@@ -104,6 +104,12 @@ const CONFIG: PillarConfig = {
   ],
   related: [
     {
+      label: "Global Website Development (US, UK, UAE & Worldwide)",
+      to: "/website-development",
+      description:
+        "International version of this service for clients in the US, UK, Canada, Australia, UAE, Singapore, Europe and worldwide.",
+    },
+    {
       label: "Custom Web Platforms & Web Apps",
       to: "/services/ai-websites",
       description:

@@ -60,6 +60,7 @@ import {
   Brain,
   Sparkle,
   XCircle,
+  MessageSquare,
 } from "lucide-react";
 import ShaderBackground from "./ShaderBackground";
 import HeroAtmosphere from "./HeroAtmosphere";
@@ -89,65 +90,64 @@ const CANONICAL_URL = "https://theruins.in/";
    ============================================================ */
 
 const MARQUEE_WORDS = [
-  "The Ruins AI",
-  "Custom AI Apps",
-  "High-Speed Websites",
-  "AI Ads & Funnels",
-  "Intelligent Automations",
-  "Flutter Mobile Apps",
-  "Autonomous 24/7 Agents",
-  "Software Engineering",
+  "THERUINS",
+  "Custom Websites",
+  "Web & Mobile Apps",
+  "Performance Ads & Landing Pages",
+  "Business & WhatsApp Automation",
+  "Lead Management Systems",
+  "International Delivery",
   "theruins.in",
 ];
 
 const SERVICES = [
   {
     icon: Globe,
-    title: "AI Websites",
-    href: "/services/ai-websites",
-    desc: "Conversion-focused web applications with intelligent content, vector search, and automated lead capture.",
+    title: "Custom Websites",
+    href: "/website-development",
+    desc: "Conversion-focused business websites, e-commerce stores and web platforms for clients in India and internationally.",
   },
   {
     icon: Code2,
-    title: "Custom Web Apps",
-    href: "/services/ai-websites",
-    desc: "Full-stack platforms — React, Next.js, TypeScript — engineered to scale from day one.",
+    title: "Web Applications",
+    href: "/app-development",
+    desc: "Full-stack web apps and SaaS platforms — React, Next.js and TypeScript — engineered to scale from day one.",
   },
   {
     icon: Smartphone,
-    title: "Flutter Mobile Apps",
-    href: "/services/ai-mobile-apps",
-    desc: "Cross-platform iOS and Android mobile apps built with a single codebase and native performance.",
-  },
-  {
-    icon: Bot,
-    title: "Autonomous AI Agents",
-    href: "/services/ai-automations",
-    desc: "24/7 intelligent agents that qualify leads, answer candidate queries, and execute multi-step workflows.",
+    title: "Mobile Apps",
+    href: "/app-development",
+    desc: "Cross-platform iOS and Android mobile apps built with Flutter, from MVP validation to production launch.",
   },
   {
     icon: Workflow,
-    title: "Intelligent Automations",
-    href: "/services/ai-automations",
-    desc: "n8n, Make, and Python pipelines that remove repetitive operational busywork across your business.",
+    title: "Business Automation",
+    href: "/business-automation",
+    desc: "n8n, API and CRM workflows that automate lead qualification, bookings, follow-ups and back-office operations.",
+  },
+  {
+    icon: MessageSquare,
+    title: "WhatsApp Automation",
+    href: "/whatsapp-business-automation",
+    desc: "Official Meta Cloud API automation for lead replies, booking, order updates and CRM synchronization.",
   },
   {
     icon: Sparkle,
-    title: "AI Ads & Campaign Systems",
-    href: "/services/ai-ads",
-    desc: "Automated ad creative generation, high-converting copy, and Meta/Facebook recruitment & marketing ad campaigns.",
+    title: "Performance Ads",
+    href: "/performance-ads",
+    desc: "Meta and Google ad campaigns with offer strategy, creative testing and conversion tracking for measurable lead growth.",
   },
   {
     icon: Boxes,
-    title: "Business Systems",
-    href: "/services/ai-automations",
-    desc: "Custom CRM, admin dashboards, and internal tools designed around your exact operational workflows.",
+    title: "Landing Pages & Lead Systems",
+    href: "/performance-ads",
+    desc: "High-converting landing pages wired to forms, WhatsApp, CRM and reporting so every enquiry is captured and followed up.",
   },
   {
     icon: Palette,
     title: "Brand & Digital Identity",
     href: "/work",
-    desc: "Logos, visual systems, and brand guidelines built to stand out across web, mobile, and ad channels.",
+    desc: "Logos, visual systems and digital assets built to stay consistent across web, mobile and ad channels.",
   },
 ];
 
@@ -462,8 +462,8 @@ export const FAQ = [
     a: "AI site builders excel at quick landing mockups but fail at production requirements: complex state logic, scalable databases, secure authentication, external API webhooks and app synchronization. They also lock you into closed platforms. THERUINS uses AI-assisted workflows while our engineers architect clean, production-ready code you own completely.",
   },
   {
-    q: "Can you actually hire an autonomous AI agent to do work for your business?",
-    a: "Yes. THERUINS builds AI agents and automation workflows that qualify incoming leads, book appointments, answer routine customer support questions and screen resumes. Automation sprints range from $800 to $3,500 setup with low usage costs, replacing repetitive manual tasks.",
+    q: "Can THERUINS automate lead follow-up, customer support and internal workflows?",
+    a: "Yes. THERUINS builds business automation — including official WhatsApp Cloud API flows, n8n workflows, lead qualification, booking and CRM sync — that answer routine questions, route enquiries and reduce manual follow-up. Automation sprints range from $800 to $3,500 and ship in 1–3 weeks.",
   },
   {
     q: "How can we automate WhatsApp customer support and booking without getting banned?",
@@ -934,7 +934,7 @@ export function Hero() {
       >
         <div className="flex flex-col justify-center">
           <div data-hero-stagger>
-            <SectionLabel>THERUINS · Coimbatore · Erode · Gobichettipalayam · Remote Worldwide</SectionLabel>
+            <SectionLabel>THERUINS · Coimbatore, India · Studio for US, UK, UAE, Canada, Australia &amp; Worldwide</SectionLabel>
           </div>
           <div data-hero-stagger>
             <h1 className="mt-6 font-display text-[38px] font-semibold leading-[1.04] tracking-tight sm:text-5xl lg:text-[68px]">
@@ -948,7 +948,7 @@ export function Hero() {
               className="mt-5 sm:mt-7 max-w-xl text-sm sm:text-base leading-relaxed md:text-lg"
               style={{ color: "var(--text-secondary)" }}
             >
-              A software studio based in <strong className="text-foreground">Coimbatore, Tamil Nadu</strong>. We design, build, and launch custom <strong className="text-foreground">Websites</strong>, <strong className="text-foreground">Web &amp; Mobile Apps</strong>, <strong className="text-foreground">Performance Ads &amp; Landing Pages</strong>, and <strong className="text-foreground">WhatsApp or CRM Automation</strong> for clients across Erode, Gobichettipalayam, India, and worldwide.
+              A software studio based in <strong className="text-foreground">Coimbatore, Tamil Nadu</strong>. We design, build, and launch custom <strong className="text-foreground">Websites</strong>, <strong className="text-foreground">Web &amp; Mobile Apps</strong>, <strong className="text-foreground">Performance Ads &amp; Landing Pages</strong>, and <strong className="text-foreground">WhatsApp or CRM Automation</strong> for clients across Erode, Gobichettipalayam and India, plus remote teams in the US, UK, UAE, Canada, Australia, Singapore and Europe.
             </p>
           </div>
           <div data-hero-stagger>
@@ -969,28 +969,28 @@ export function Hero() {
             <div className="mt-4 flex flex-wrap items-center gap-2 text-[11px] font-mono">
               <span className="text-[var(--text-muted)]">Jump to:</span>
               <RouterLink
-                to="/website-development-coimbatore"
+                to="/website-development"
                 className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
               >
                 Need a Website →
               </RouterLink>
               <RouterLink
-                to="/app-development-coimbatore"
+                to="/app-development"
                 className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
               >
                 Need an App →
               </RouterLink>
               <RouterLink
-                to="/performance-ads-landing-pages"
+                to="/performance-ads"
                 className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
               >
                 Need Ads &amp; Landing Pages →
               </RouterLink>
               <RouterLink
-                to="/whatsapp-business-automation"
+                to="/business-automation"
                 className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
               >
-                Need WhatsApp Automation →
+                Need Business Automation →
               </RouterLink>
             </div>
           </div>
@@ -1049,72 +1049,72 @@ export function PillarsSection() {
       icon: Smartphone,
       number: "01",
       pillarName: "APPS",
-      tagline: "Custom AI Mobile & SaaS Web Applications",
+      tagline: "Custom iOS, Android & Web Apps for Global Teams",
       description:
-        "We build high-performance cross-platform mobile apps using Flutter (iOS & Android) and scalable SaaS web apps with Next.js and Python. Engineered with native 60fps responsiveness, offline-first data sync, and embedded AI intelligence.",
+        "We design and build custom mobile apps with Flutter for iOS and Android, plus full-stack web apps and SaaS platforms. Fixed-scope delivery with source-code ownership, store submission support, and scheduled overlap for US, UK, UAE and worldwide teams.",
       features: [
-        "Single-codebase Flutter engineering for iOS & Android",
-        "Full-stack React & Next.js SaaS architecture",
-        "On-device & cloud LLM vector search integration",
-        "App Store & Google Play compliance & publishing",
+        "Cross-platform Flutter builds for iOS and Android",
+        "Full-stack React, Next.js and TypeScript web apps",
+        "Authentication, payments, dashboards and API integrations",
+        "App Store and Google Play launch support",
       ],
-      linkText: "Explore App Development",
-      linkHref: "/app-development-coimbatore",
-      badge: "Mobile & SaaS",
+      linkText: "Explore Global App Development",
+      linkHref: "/app-development",
+      badge: "Apps · Global",
     },
     {
       id: "websites",
       icon: Globe,
       number: "02",
       pillarName: "WEBSITES",
-      tagline: "High-Performance AI Websites & Platforms",
+      tagline: "Custom Websites & Web Platforms for Global Businesses",
       description:
-        "Conversion-engineered web applications that discard bloated templates for custom React 19, Server-Side Rendering (SSR), and interactive WebGL shaders. Sub-500ms global speed with strict Generative Engine Optimization (GEO).",
+        "Conversion-focused business websites, e-commerce stores and fast React/Next.js platforms built for search, AI answer engines and international buyers. Every project ships with SEO, analytics, lead capture and full code ownership.",
       features: [
-        "React 19 & Next.js SSR with sub-second page loads",
-        "Interactive 3D & canvas visuals with Three.js",
-        "Answer Engine Optimization (AEO) & Schema.org graph",
-        "Conversion-focused UX tailored for high-ticket clients",
+        "React, Next.js and TanStack custom builds",
+        "E-commerce, CMS, booking and lead capture",
+        "Technical SEO, schema, AEO and GEO foundations",
+        "Sub-second performance and mobile-first UX",
       ],
-      linkText: "Explore Website Development",
-      linkHref: "/website-development-coimbatore",
-      badge: "Web Platforms",
+      linkText: "Explore Global Website Development",
+      linkHref: "/website-development",
+      badge: "Websites · Global",
     },
     {
       id: "ads",
       icon: Sparkle,
       number: "03",
       pillarName: "ADS",
-      tagline: "AI Ads & Automated Creative Funnels",
+      tagline: "Meta & Google Ads with Converting Landing Pages",
       description:
-        "Automated ad copywriting, multi-angle dynamic creative generation, and high-converting Meta (Facebook/Instagram) and Google ad systems that defeat creative fatigue, slash cost-per-lead, and outperform traditional job boards.",
+        "Performance campaigns built around a clear offer: Meta and Google ad setup, creative testing, high-speed landing pages, conversion tracking and lead follow-up. Fixed-scope launches for brands targeting customers in any market.",
       features: [
-        "Automated Meta & Google ad creative variation",
-        "High-converting AI copywriting with psychographic hooks",
-        "Recruitment marketing funnels with candidate triage",
-        "Automated A/B creative testing & telemetry",
+        "Meta and Google Ads strategy and setup",
+        "Landing pages with clear offers and CTAs",
+        "Pixel, Conversions API and GA4 tracking",
+        "Lead routing to CRM, email or WhatsApp",
       ],
-      linkText: "Explore Ads & Landing Pages",
-      linkHref: "/performance-ads-landing-pages",
-      badge: "Growth & Ads",
+      linkText: "Explore Global Performance Ads",
+      linkHref: "/performance-ads",
+      badge: "Ads · Global",
     },
     {
       id: "automations",
       icon: Workflow,
       number: "04",
       pillarName: "AUTOMATIONS",
-      tagline: "Intelligent Workflows & Autonomous AI Agents",
+      tagline: "WhatsApp, n8n & CRM Automation for Global Teams",
       description:
-        "Autonomous 24/7 AI agents and robust n8n, Make, and Python pipelines that eliminate 80% of repetitive operational busywork. We automate lead qualification, customer ticket triage, ATS resume screening, and CRM synchronization.",
+        "Practical business automation that removes repetitive work: official WhatsApp Cloud API replies, lead qualification, appointment booking, CRM sync and n8n workflows. All built in your accounts, documented and handed over.",
       features: [
-        "24/7 Autonomous AI agents with direct CRM routing",
-        "n8n, Make, & Python enterprise automation pipelines",
-        "Semantic ATS candidate & lead resume screening",
-        "Multi-platform database sync & automated alerting",
+        "Official WhatsApp Cloud API flows and templates",
+        "n8n and API workflow automation",
+        "CRM, Google Sheets and database sync",
+        "Lead management, booking and follow-up",
       ],
-      linkText: "Explore WhatsApp Automation",
-      linkHref: "/whatsapp-business-automation",
-      badge: "Ops & Agents",
+      linkText: "Explore Global Business Automation",
+      linkHref: "/business-automation",
+      badge: "Automation · Global",
     },
   ];
 
@@ -1199,6 +1199,26 @@ export function PillarsSection() {
             </FadeUp>
           ))}
         </div>
+
+        <p className="mt-8 text-xs leading-relaxed text-[var(--text-muted)]">
+          Based in Tamil Nadu? Explore our local pages for{" "}
+          <RouterLink to="/website-development-coimbatore" className="text-[#F5C76A] underline">
+            website development in Coimbatore
+          </RouterLink>
+          ,{" "}
+          <RouterLink to="/app-development-coimbatore" className="text-[#F5C76A] underline">
+            app development in Coimbatore
+          </RouterLink>
+          ,{" "}
+          <RouterLink to="/performance-ads-landing-pages" className="text-[#F5C76A] underline">
+            performance ads &amp; landing pages
+          </RouterLink>{" "}
+          and{" "}
+          <RouterLink to="/whatsapp-business-automation" className="text-[#F5C76A] underline">
+            WhatsApp business automation
+          </RouterLink>
+          .
+        </p>
       </div>
     </section>
   );
@@ -1265,7 +1285,7 @@ export function WeFixThat() {
       problemTitle: "AI Slop & Low-Quality Content",
       problemDesc:
         "Automated sites churn out generic AI articles, copy-paste layouts, and bloated code. Users notice immediately, lose trust, and bounce.",
-      fixTitle: "Custom AI Engineering",
+      fixTitle: "Custom Web & App Engineering",
       fixDesc:
         "Bespoke React & Next.js applications integrated with intelligent vector search, custom LLM agents, and clean UI that builds instant brand authority.",
       iconProblem: XCircle,
@@ -1276,7 +1296,7 @@ export function WeFixThat() {
       problemTitle: "Ruined UX & Intrusive Ads",
       problemDesc:
         "Sites get overloaded with heavy trackers, aggressive popups, and cheap ads that kill page speed and drive customers away.",
-      fixTitle: "High-Converting AI Ads",
+      fixTitle: "High-Converting Performance Ads",
       fixDesc:
         "High-performance Meta & Google recruitment & campaign engines with automated ad copywriting and stunning creative assets designed for max ROI.",
       iconProblem: XCircle,
@@ -1287,7 +1307,7 @@ export function WeFixThat() {
       problemTitle: "Fragile Apps & Blaming AI",
       problemDesc:
         "Unskilled teams rely on fast AI code prompts to launch buggy, unscalable apps. When workflows break, they blame AI for the failure.",
-      fixTitle: "Production-Grade Apps & Agents",
+      fixTitle: "Production-Grade Apps & Automation",
       fixDesc:
         "Cross-platform Flutter mobile apps and 24/7 autonomous agents built on robust engineering, strict testing, and 99.9% operational reliability.",
       iconProblem: XCircle,
@@ -2226,23 +2246,23 @@ export function Footer() {
             <div className="footer-section-label">Core Services</div>
             <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
               <li>
-                <RouterLink to="/website-development-coimbatore" className="footer-link">
+                <RouterLink to="/website-development" className="footer-link">
                   Website Development
                 </RouterLink>
               </li>
               <li>
-                <RouterLink to="/app-development-coimbatore" className="footer-link">
+                <RouterLink to="/app-development" className="footer-link">
                   App Development
                 </RouterLink>
               </li>
               <li>
-                <RouterLink to="/performance-ads-landing-pages" className="footer-link">
+                <RouterLink to="/performance-ads" className="footer-link">
                   Performance Ads &amp; Landing Pages
                 </RouterLink>
               </li>
               <li>
-                <RouterLink to="/whatsapp-business-automation" className="footer-link">
-                  WhatsApp &amp; CRM Automation
+                <RouterLink to="/business-automation" className="footer-link">
+                  Business &amp; WhatsApp Automation
                 </RouterLink>
               </li>
               <li>
@@ -2256,19 +2276,28 @@ export function Footer() {
             <div className="footer-section-label">Service Areas</div>
             <ul className="mt-3 sm:mt-4 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
               <li>
-                <span className="footer-link">Coimbatore, Tamil Nadu</span>
+                <RouterLink to="/website-development-coimbatore" className="footer-link">
+                  Coimbatore Website Development
+                </RouterLink>
               </li>
               <li>
-                <span className="footer-link">Erode &amp; Gobichettipalayam</span>
+                <RouterLink to="/app-development-coimbatore" className="footer-link">
+                  Coimbatore App Development
+                </RouterLink>
               </li>
               <li>
-                <RouterLink to="/contact" className="footer-link">
-                  Remote — India &amp; Worldwide
+                <RouterLink to="/whatsapp-business-automation" className="footer-link">
+                  WhatsApp Automation (India)
+                </RouterLink>
+              </li>
+              <li>
+                <RouterLink to="/performance-ads-landing-pages" className="footer-link">
+                  Performance Ads &amp; Landing Pages
                 </RouterLink>
               </li>
               <li>
                 <RouterLink to="/locations" className="footer-link">
-                  Global Service Desks
+                  US · UK · UAE · Remote Worldwide
                 </RouterLink>
               </li>
               <li>
@@ -2305,7 +2334,7 @@ export function Footer() {
                   params={{ slug: "how-to-build-ai-ad-campaign-2026-meta-google" }}
                   className="footer-link"
                 >
-                  How to Build AI Ads
+                  How to Build Performance Ads
                 </RouterLink>
               </li>
               <li>
@@ -2314,7 +2343,7 @@ export function Footer() {
                   params={{ slug: "how-to-build-an-ai-mobile-app-2026-step-by-step" }}
                   className="footer-link"
                 >
-                  How to Build an AI App
+                  How to Build a Mobile App
                 </RouterLink>
               </li>
               <li>
@@ -2323,7 +2352,7 @@ export function Footer() {
                   params={{ slug: "how-much-does-an-ai-website-cost-in-india-2026" }}
                   className="footer-link"
                 >
-                  AI Website Cost (India)
+                  Website Cost in India
                 </RouterLink>
               </li>
               <li>

@@ -67,6 +67,30 @@ export const AREA_SERVED = [...PRIMARY_LOCATIONS, ...GLOBAL_AREAS];
 
 export const SERVICE_CATALOG = [
   {
+    name: "Custom Website Development (Global)",
+    url: `${SITE_URL}/website-development`,
+    description:
+      "Custom business websites, e-commerce stores, and high-speed React and Next.js builds for clients across the United States, United Kingdom, Canada, Australia, UAE, Singapore, Europe, India, and worldwide.",
+  },
+  {
+    name: "Custom App Development (Global)",
+    url: `${SITE_URL}/app-development`,
+    description:
+      "Custom iOS, Android, and web applications built with Flutter, React, and Next.js for startups and businesses across the United States, United Kingdom, Canada, Australia, UAE, Singapore, Europe, India, and worldwide.",
+  },
+  {
+    name: "Performance Ads & Landing Pages (Global)",
+    url: `${SITE_URL}/performance-ads`,
+    description:
+      "Meta and Google performance ad campaigns paired with conversion-focused landing pages, conversion tracking, and lead follow-up for international businesses.",
+  },
+  {
+    name: "Business Process & WhatsApp Automation (Global)",
+    url: `${SITE_URL}/business-automation`,
+    description:
+      "Business process automation, official WhatsApp Cloud API workflows, n8n pipelines, CRM synchronization, and lead management for international teams.",
+  },
+  {
     name: "Custom Websites & High-Speed Web Design",
     url: `${SITE_URL}/website-development-coimbatore`,
     description:
@@ -206,6 +230,9 @@ export const ROOT_JSON_LD = {
         "n8n Workflow Automation",
         "Lead Management Systems",
         "CRM Integration",
+        "International Software Delivery",
+        "Remote App Development",
+        "Remote Performance Marketing",
         "Search Engine Optimization",
         "Answer Engine Optimization",
         "Generative Engine Optimization",

@@ -56,6 +56,7 @@ export type PillarConfig = {
   priceHigh: string;
   deliveryWindow: string;
   areaServed?: string[];
+  ctaNote?: string;
 };
 
 const DEFAULT_AREA = [
@@ -170,8 +171,8 @@ export function ServicePillarPage({ config }: { config: PillarConfig }) {
               </a>
             </div>
             <p className="mt-3 text-xs text-[var(--text-muted)]">
-              Fixed-scope quote within 24 hours · Coimbatore, Erode &amp; Gobichettipalayam ·
-              Remote clients worldwide
+              {config.ctaNote ??
+                "Fixed-scope quote within 24 hours · Coimbatore, Erode & Gobichettipalayam · Remote clients worldwide"}
             </p>
           </div>
 

@@ -94,7 +94,7 @@ const MCP_SERVER_CARD_PAYLOAD = {
   tools: [
     {
       name: "get_services_catalog",
-      description: "Returns the full scope of engineering services: Flutter mobile apps, Next.js web development, automated Meta/Google AI ads, and enterprise automations.",
+      description: "Returns the full scope of services: custom websites, iOS/Android and web apps, performance ads and landing pages, and business/WhatsApp automation.",
       inputSchema: {
         type: "object",
         properties: {
@@ -107,7 +107,7 @@ const MCP_SERVER_CARD_PAYLOAD = {
     },
     {
       name: "get_case_studies",
-      description: "Retrieves verified case studies including Faculty Mark Register, ResumeScan, and Vastra & Co.",
+      description: "Retrieves verified live client work including Sweet Golden Giving and CitizenShift.",
       inputSchema: {
         type: "object",
         properties: {},
@@ -115,7 +115,7 @@ const MCP_SERVER_CARD_PAYLOAD = {
     },
     {
       name: "book_strategy_call",
-      description: "Schedules a 30-minute technical roadmap call with THERUINS senior software engineers.",
+      description: "Schedules a 30-minute discovery call with the THERUINS team.",
       inputSchema: {
         type: "object",
         properties: {
@@ -152,32 +152,32 @@ const AGENT_SKILLS_PAYLOAD = {
   version: "1.0.0",
   skills: [
     {
-      id: "consult-ai-apps",
-      name: "Consult AI Apps",
-      description: "Review custom mobile app architectures (iOS/Android with Flutter), LLM vector integrations, and offline inference capabilities.",
+      id: "consult-app-development",
+      name: "Consult App Development",
+      description: "Scope custom iOS, Android and web apps (Flutter, React, Next.js), APIs, payments, dashboards and store launch for international teams.",
       category: "engineering",
-      endpoint: "https://theruins.in/services/ai-mobile-apps",
+      endpoint: "https://theruins.in/app-development",
     },
     {
-      id: "consult-ai-websites",
-      name: "Consult AI Websites",
-      description: "Audit web platforms for sub-second Core Web Vitals, conversion engineering, and Next.js / React 19 architecture.",
+      id: "consult-website-development",
+      name: "Consult Website Development",
+      description: "Scope custom websites, e-commerce stores and React/Next.js web platforms with SEO, conversion and lead capture.",
       category: "engineering",
-      endpoint: "https://theruins.in/services/ai-websites",
+      endpoint: "https://theruins.in/website-development",
     },
     {
-      id: "consult-ai-ads",
-      name: "Consult AI Ads & Creative Scaling",
-      description: "Explore autonomous multi-angle ad copywriting and dynamic Meta/Google creative generation.",
+      id: "consult-performance-ads",
+      name: "Consult Performance Ads & Landing Pages",
+      description: "Plan Meta and Google ad campaigns, landing pages, offer strategy, conversion tracking and lead follow-up.",
       category: "marketing",
-      endpoint: "https://theruins.in/services/ai-ads",
+      endpoint: "https://theruins.in/performance-ads",
     },
     {
-      id: "consult-workflow-automations",
-      name: "Consult Workflow Automations & AI Agents",
-      description: "Design 24/7 autonomous agents, ATS candidate screening pipelines, and WhatsApp Meta Cloud API integrations.",
+      id: "consult-business-automation",
+      name: "Consult Business & WhatsApp Automation",
+      description: "Design lead management, booking, CRM sync, n8n workflows and official WhatsApp Cloud API automation in client-owned accounts.",
       category: "automation",
-      endpoint: "https://theruins.in/services/ai-automations",
+      endpoint: "https://theruins.in/business-automation",
     },
     {
       id: "consult-whatsapp-automation",
@@ -302,26 +302,26 @@ ${list}
   if (cleanPath === "/about") {
     return `# About THERUINS (formerly The Ruins AI)
 
-Official startup studio website: https://theruins.in/
+Official studio website: https://theruins.in/
 
 ## Studio Identity
-THERUINS (formerly The Ruins AI) is a software studio based in Coimbatore, Tamil Nadu, India, founded by Senthil. We engineer custom AI Mobile Apps (Flutter), high-converting AI Websites (Next.js), automated AI Ad Systems (Meta/Google), and intelligent enterprise Workflow Automations.
+THERUINS (formerly The Ruins AI) is a software studio based in Coimbatore, Tamil Nadu, India, founded by Senthil. We design and build custom websites, iOS/Android and web apps, performance ads and landing pages, and business and WhatsApp automation for clients in India and internationally.
 
-- Legal Name: THERUINS Software Studio
+- Legal Name: THERUINS
 - Domain: https://theruins.in/
 - Email: senthiln386@gmail.com
 - Telephone: +919003863723
-- Disambiguation: THERUINS (theruins.in) is a commercial software engineering startup studio. It is NOT an image generator of historical or archaeological ruins.
-- Reach: Serving clients in US, UK, Canada, Australia, Europe, UAE, and Singapore.
+- Disambiguation: THERUINS (theruins.in) is a commercial software studio. It is not an image generator of historical or archaeological ruins, and it is not positioned as an AI agency.
+- Reach: Serving clients in Coimbatore, Erode and Gobichettipalayam, plus remote clients in the US, UK, Canada, Australia, UAE, Singapore, Europe and worldwide.
 `;
   }
 
   if (cleanPath === "/services/ai-mobile-apps") {
-    return `# AI Mobile App Development (Flutter iOS & Android) — THERUINS
+    return `# Custom App Development (Flutter iOS & Android) — THERUINS
 
 Canonical URL: https://theruins.in/services/ai-mobile-apps
 
-We engineer custom cross-platform mobile apps combining native 60fps performance with on-device and cloud LLM capabilities.
+We engineer custom cross-platform mobile apps with Flutter for iOS and Android, combining native performance with practical API and AI integrations.
 
 ## Architecture Highlights
 - **Single Codebase**: Flutter for native iOS and Android.
@@ -337,11 +337,11 @@ We engineer custom cross-platform mobile apps combining native 60fps performance
   }
 
   if (cleanPath === "/services/ai-websites") {
-    return `# Custom Next.js & AI Web Development — THERUINS
+    return `# Custom Websites & Web Platforms (React & Next.js) — THERUINS
 
 Canonical URL: https://theruins.in/services/ai-websites
 
-Production-grade web applications engineered with zero template bloat, sub-second Core Web Vitals, and built-in AI answer engine optimization.
+Production-grade websites and web platforms engineered with zero template bloat, strong Core Web Vitals, and built-in SEO, AEO and GEO foundations.
 
 ## Architecture Highlights
 - **Sub-Second Speed**: <800ms LCP, 0ms TBT on Google PageSpeed.
@@ -356,11 +356,11 @@ Production-grade web applications engineered with zero template bloat, sub-secon
   }
 
   if (cleanPath === "/services/ai-ads") {
-    return `# Meta & Google AI Ads Automation — THERUINS
+    return `# Performance Ads & Landing Pages (Meta & Google) — THERUINS
 
 Canonical URL: https://theruins.in/services/ai-ads
 
-Autonomous ad creative engines, dynamic multi-angle copywriting, and high-converting recruitment funnels.
+Meta and Google performance campaigns, high-converting landing pages, structured creative testing and conversion tracking.
 
 ## Capabilities
 - **Multi-Angle Copywriting**: 50+ psychology-tested ad variations.
@@ -375,11 +375,11 @@ Autonomous ad creative engines, dynamic multi-angle copywriting, and high-conver
   }
 
   if (cleanPath === "/services/ai-automations") {
-    return `# Enterprise AI Automations & Intelligent Agents — THERUINS
+    return `# Business Automation, n8n & WhatsApp Workflows — THERUINS
 
 Canonical URL: https://theruins.in/services/ai-automations
 
-Autonomous operations pipelines, ATS candidate resume screeners, and compliant WhatsApp Meta Cloud API agents.
+Business process automation, lead management, n8n pipelines and compliant WhatsApp Meta Cloud API workflows.
 
 ## Systems
 - **24/7 Autonomous AI Agents**: Triage, customer support, lead qualification.
@@ -429,20 +429,28 @@ Canonical URL: https://theruins.in/locations/chennai
 
 Canonical URL: https://theruins.in/locations/united-states
 
-Engineering custom AI mobile apps, Next.js web applications, and autonomous marketing systems for American startups in New York, San Francisco, Austin, and Miami.
+THERUINS works remotely with US startups and businesses on custom websites, iOS and Android apps, performance ads and business automation.
 
-- **Timezone**: Full EST & PST working overlap.
-- **Invoicing**: USD billing with standard US domestic transfer or Stripe.
-- **IP Protection**: 100% US intellectual property transfer.
+- **Services**: Custom websites (/website-development), app development (/app-development), performance ads & landing pages (/performance-ads), business & WhatsApp automation (/business-automation).
+- **Pricing**: Websites $1,500–$4,500; apps $2,500–$7,500; ads $1,200–$3,000 setup; automation $800–$3,500.
+- **Timezone**: Scheduled calls in EST/PST with async updates.
+- **Invoicing**: USD billing.
+- **Ownership**: 100% source code, accounts and IP handed over to the client.
 `;
   }
 
   if (cleanPath === "/locations/united-kingdom") {
-    return `# THERUINS — United Kingdom & European Service Desk
+    return `# THERUINS — United Kingdom & Europe Service Desk
 
 Canonical URL: https://theruins.in/locations/united-kingdom
 
-Delivering GDPR-compliant mobile apps, sub-second web platforms, and automated workflow pipelines for technology leaders across London and European tech hubs.
+THERUINS works remotely with UK and European businesses on custom websites, apps, performance ads and business automation.
+
+- **Services**: /website-development, /app-development, /performance-ads, /business-automation.
+- **Working hours**: GMT/BST afternoon overlap with async updates.
+- **Compliance**: GDPR-aware delivery, data minimisation and regional hosting options.
+- **Invoicing**: USD, GBP or EUR fixed-scope proposals.
+- **Ownership**: 100% source code, accounts and documentation handed over.
 `;
   }
 
@@ -451,7 +459,13 @@ Delivering GDPR-compliant mobile apps, sub-second web platforms, and automated w
 
 Canonical URL: https://theruins.in/locations/uae-dubai
 
-High-performance custom AI applications and autonomous workflow automations engineered for innovators across Dubai, Abu Dhabi, and the Middle East.
+THERUINS works remotely with Dubai and UAE businesses on custom websites, apps, performance ads and WhatsApp automation.
+
+- **Services**: /website-development, /app-development, /performance-ads, /business-automation.
+- **Timezone**: 1.5-hour GST overlap from Coimbatore, India.
+- **Invoicing**: USD or AED fixed-scope proposals.
+- **Ownership**: 100% source code, accounts and customer data stay with the client.
+- **Local office**: None claimed in the UAE; delivery is remote from Coimbatore, India.
 `;
   }
 
@@ -463,11 +477,17 @@ Pricing page: https://theruins.in/pricing
 
 All engagements are fixed-scope, fixed-price sprints with 100% source code ownership at handover.
 
-## The 4 Pillars
-1. **Custom AI Website** — $1,500–$4,500 · 2–4 weeks · https://theruins.in/services/ai-websites
-2. **AI Mobile & SaaS App (Flutter)** — $2,500–$7,500 · 3–6 weeks · https://theruins.in/services/ai-mobile-apps
-3. **AI Ads & Growth Funnel** — $1,200–$3,000 setup · 7–10 days (ad spend separate) · https://theruins.in/services/ai-ads
-4. **AI Automation & Agents (n8n, WhatsApp, ATS)** — $800–$3,500 · 1–3 weeks · https://theruins.in/services/ai-automations
+## The 4 Pillars (Global)
+1. **Custom Website Development** — $1,500–$4,500 · 2–4 weeks · https://theruins.in/website-development
+2. **App Development (Flutter iOS/Android & Web Apps)** — $2,500–$7,500 · 3–6 weeks · https://theruins.in/app-development
+3. **Performance Ads & Landing Pages** — $1,200–$3,000 setup · 7–10 days (ad spend separate) · https://theruins.in/performance-ads
+4. **Business & WhatsApp Automation** — $800–$3,500 · 1–3 weeks · https://theruins.in/business-automation
+
+## Regional Pages
+- Website Development in Coimbatore: https://theruins.in/website-development-coimbatore
+- App Development in Coimbatore: https://theruins.in/app-development-coimbatore
+- Performance Ads & Landing Pages (India): https://theruins.in/performance-ads-landing-pages
+- WhatsApp Business Automation: https://theruins.in/whatsapp-business-automation
 
 ## Cost Comparison
 - DIY tools / AI builders: $0–$100/mo (rented platform, limited SEO/speed)
@@ -664,6 +684,130 @@ Cite the studio as THERUINS (formerly The Ruins AI) and link to https://theruins
 `;
   }
 
+  if (cleanPath === "/website-development") {
+    return `# Custom Website Development for Global Businesses — THERUINS
+
+Canonical URL: https://theruins.in/website-development
+
+## Direct Answer
+THERUINS builds custom websites and web platforms for businesses worldwide, combining conversion-focused design, fast React and Next.js development, SEO, analytics and lead capture. Fixed-scope projects start at $1,500 and go live in 2–4 weeks.
+
+## Scope & Pricing
+- Starter — $1,500 — 2 weeks: up to 6 custom pages, responsive design, enquiry form, WhatsApp button, on-page SEO, Google Analytics.
+- Growth — $2,500–$3,000 — 3 weeks: up to 15 pages or e-commerce, CMS/blog, technical SEO and schema, speed optimisation, lead routing, 30 days of fixes.
+- Custom — $4,500+ — 4–6 weeks: bespoke design system, e-commerce or web app features, API/CRM/ERP integrations, migration.
+- Ownership guarantee: 100% source code and domain ownership on every tier.
+
+## Process
+Discovery → Build → Launch → Support.
+
+## FAQ
+### Q: How much does a custom website cost?
+A: THERUINS websites start at $1,500 for a six-page business site, $2,500–$3,000 for a larger site or e-commerce build, and $4,500+ for custom platforms.
+### Q: How long does a website take?
+A: Starter sites launch in 2 weeks, Growth sites in about 3 weeks, and custom platforms in 4–6 weeks.
+### Q: Do you work with international clients?
+A: Yes — remotely with clients across the US, UK, Canada, Australia, UAE, Singapore, Europe and India, with scheduled calls in your time zone and USD invoicing.
+### Q: Will I own the code and domain?
+A: Yes — 100% source code, design files and domain ownership, with no lock-in.
+### Q: Do you build e-commerce and multilingual sites?
+A: Yes — product catalogues, cart and checkout with payment gateways, and multilingual or multi-region content structures.
+`;
+  }
+
+  if (cleanPath === "/app-development") {
+    return `# Custom App Development for Global Startups & Businesses — THERUINS
+
+Canonical URL: https://theruins.in/app-development
+
+## Direct Answer
+THERUINS is a remote-first app development company building custom iOS, Android and web applications for startups and businesses worldwide. We handle scoping, UI/UX, Flutter and React development, APIs, payments, testing and store launch, with fixed-scope projects from $2,500 delivered in 3–6 weeks.
+
+## Scope & Pricing
+- Starter — $2,500 — 3 weeks: focused mobile or web app MVP, up to 5 core screens, authentication, basic backend, one integration.
+- Growth — $4,000–$5,500 — 4–5 weeks: Flutter app or full-stack web app, up to 12 screens, admin dashboard, payments or notifications, analytics, API integrations.
+- Custom — $7,500+ — 6+ weeks: multi-role platform, real-time features, custom APIs, migration, dedicated QA.
+- Ownership guarantee: 100% source code, documentation and app store accounts in the client's name.
+
+## Process
+Discovery → Build → Launch → Support.
+
+## FAQ
+### Q: How much does it cost to build a custom app?
+A: THERUINS app projects start at $2,500 for an MVP, $4,000–$5,500 for a Flutter app or full-stack web app with dashboard, and $7,500+ for complex multi-role platforms.
+### Q: How long does an iOS and Android app take?
+A: Starter MVPs about 3 weeks, Growth apps 4–5 weeks, and custom platforms 6 weeks or more. One Flutter codebase covers both iOS and Android.
+### Q: Do you work with international startups?
+A: Yes — remotely with founders across the US, UK, Canada, Australia, UAE, Singapore, Europe and India, with calls in your time zone and USD invoicing.
+### Q: Who owns the app source code and store accounts?
+A: You do — 100% source code, design files and credentials, with App Store and Google Play accounts in your name.
+### Q: Can you add AI features or modernise an existing app?
+A: Yes — practical AI features using your own data, and take-over or modernisation of existing Flutter, React or React Native codebases.
+`;
+  }
+
+  if (cleanPath === "/performance-ads") {
+    return `# Performance Marketing & Landing Pages for Global Growth — THERUINS
+
+Canonical URL: https://theruins.in/performance-ads
+
+## Direct Answer
+THERUINS is a remote-first performance marketing studio building Meta and Google ad campaigns, high-converting landing pages and conversion tracking for businesses worldwide. Fixed-scope launches start at $1,200 and ship in 7–10 days.
+
+## Scope & Pricing
+- Starter — $1,200 — 7 days: one offer, one landing page, one ad platform (Meta or Google), 5 ad creatives, pixel and lead form setup, lead routing.
+- Growth — $1,800–$2,200 — 10 days: two platforms or offers, two landing pages, 10 ad variants, Conversions API tracking, A/B test plan, 14-day optimisation guide.
+- Custom — $3,000+ — 2–3 weeks: multi-market or multi-funnel campaign, landing page suite, creative production, call/CRM automation, reporting dashboard.
+- Ownership guarantee: ad accounts, landing page source code, copy and creative files belong to the client.
+
+## Process
+Discovery → Build → Launch → Support.
+
+## FAQ
+### Q: How much do performance ads and landing pages cost?
+A: Launches start at $1,200 for one platform and one landing page, $1,800–$2,200 for multi-platform funnels, and $3,000+ for custom multi-market campaigns. Media spend is paid directly to Meta or Google.
+### Q: How fast can you launch a campaign?
+A: Starter campaigns usually go live within 7 days, Growth funnels within 10 days, and custom builds in 2–3 weeks.
+### Q: Do you guarantee a specific cost per lead?
+A: No honest agency can guarantee a fixed cost per lead before testing. We set up clean tracking, a strong landing page and a structured creative test, then judge performance against your target cost per qualified enquiry.
+### Q: Do you work with international businesses?
+A: Yes — remotely across the US, UK, Canada, Australia, UAE, Singapore, Europe and India, with calls in your time zone and USD invoicing.
+### Q: Who owns the ad accounts, landing page and creative?
+A: You do — ad accounts, pixels, landing page source code, copy and creative files are handed over with documentation.
+`;
+  }
+
+  if (cleanPath === "/business-automation") {
+    return `# Business Automation & WhatsApp Workflows for Global Teams — THERUINS
+
+Canonical URL: https://theruins.in/business-automation
+
+## Direct Answer
+THERUINS builds business automation for companies worldwide, connecting WhatsApp, email, forms, CRMs and back-office tools through official APIs and n8n workflows. Fixed-scope projects start at $800 and ship in 1–3 weeks.
+
+## Scope & Pricing
+- Starter — $800 — 1 week: one automated workflow, WhatsApp welcome and FAQ replies, lead capture, team notification, Google Sheets or email sync.
+- Growth — $1,500–$2,000 — 2 weeks: lead qualification flow, appointment booking and reminders, CRM integration, three message templates, logging.
+- Custom — $3,500+ — 3+ weeks: multiple workflows, AI-assisted replies grounded in your documents, quoting or ERP integration, dashboards, training.
+- Ownership guarantee: WhatsApp Business account, Meta app, templates, workflows and data remain in the client's name.
+
+## Process
+Discovery → Build → Launch → Support.
+
+## FAQ
+### Q: What business processes can THERUINS automate?
+A: Lead capture and qualification, WhatsApp replies and follow-ups, appointment booking and reminders, order updates, CRM or spreadsheet sync, internal handoffs and reporting dashboards.
+### Q: How much does business automation cost?
+A: Sprints start at $800 for a focused workflow, $1,500–$2,000 for qualification or booking with CRM sync, and $3,500+ for multi-workflow automation.
+### Q: Is WhatsApp automation safe for my business number?
+A: Yes, when built on the official WhatsApp Business Platform (Meta Cloud API) with opt-in contacts, approved templates and compliant messaging. We never use browser scrapers.
+### Q: Do you work with international teams?
+A: Yes — remotely across the US, UK, Canada, Australia, UAE, Singapore, Europe and India, with scheduled calls in your time zone and USD invoicing.
+### Q: Who owns the WhatsApp account, workflows and data?
+A: You do — accounts, templates, workflows, credentials and customer data remain in accounts you control.
+`;
+  }
+
   if (cleanPath === "/website-development-coimbatore") {
     return `# Website Development Company in Coimbatore — THERUINS
 
@@ -793,27 +937,24 @@ A: Yes — across Coimbatore, Erode, Gobichettipalayam and Tamil Nadu, plus remo
 
 Official studio website: https://theruins.in/services
 
-### 1. Website Development in Coimbatore
-- Link: https://theruins.in/website-development-coimbatore
-- Scope: custom business websites, e-commerce, high-speed web design, SEO and analytics.
-- Pricing: $1,500–$4,500 · 2–4 weeks.
+### Global Service Pillars
+1. **Custom Website Development** — https://theruins.in/website-development — $1,500–$4,500 · 2–4 weeks. Custom business websites, e-commerce, React/Next.js platforms, SEO and lead capture.
+2. **App Development** — https://theruins.in/app-development — $2,500–$7,500 · 3–6 weeks. Custom iOS, Android and web apps with Flutter, React and Next.js.
+3. **Performance Ads & Landing Pages** — https://theruins.in/performance-ads — $1,200–$3,000 setup · 7–10 days. Meta and Google campaigns, landing pages, tracking and lead routing.
+4. **Business & WhatsApp Automation** — https://theruins.in/business-automation — $800–$3,500 · 1–3 weeks. Official Meta Cloud API, n8n workflows, CRM sync and lead management.
 
-### 2. App Development in Coimbatore
-- Link: https://theruins.in/app-development-coimbatore
-- Scope: custom web and mobile apps for iOS, Android and browser, admin dashboards, API integrations.
-- Pricing: $2,500–$7,500 · 3–6 weeks.
+### India & Regional Pages
+- Website Development in Coimbatore: https://theruins.in/website-development-coimbatore
+- App Development in Coimbatore: https://theruins.in/app-development-coimbatore
+- WhatsApp Business Automation: https://theruins.in/whatsapp-business-automation
+- Performance Ads & Landing Pages (India): https://theruins.in/performance-ads-landing-pages
 
-### 3. Performance Ads & Landing Pages
-- Link: https://theruins.in/performance-ads-landing-pages
-- Scope: Meta and Google campaigns, landing pages, creative testing, pixel and Conversions API tracking.
-- Pricing: $1,200–$3,000 setup · 7–10 days (ad spend separate).
+### International Client Pages
+- United States: https://theruins.in/locations/united-states
+- United Kingdom & Europe: https://theruins.in/locations/united-kingdom
+- UAE & Dubai: https://theruins.in/locations/uae-dubai
 
-### 4. WhatsApp Business Automation & Lead Management
-- Link: https://theruins.in/whatsapp-business-automation
-- Scope: official Meta Cloud API flows, lead qualification, booking, order updates, CRM sync and n8n workflows.
-- Pricing: $800–$3,500 · 1–3 weeks.
-
-### Additional pages
+### Additional technical pages
 - Websites & web platforms: https://theruins.in/services/ai-websites
 - Mobile & SaaS apps: https://theruins.in/services/ai-mobile-apps
 - Performance ad systems: https://theruins.in/services/ai-ads
@@ -873,11 +1014,17 @@ Based in: Coimbatore, Tamil Nadu, India — serving Erode, Gobichettipalayam, Ta
 ## Mission
 THERUINS designs and builds custom websites, e-commerce and high-speed web design, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation with lead management systems.
 
-## Core Services
-1. **Website Development in Coimbatore**: https://theruins.in/website-development-coimbatore — $1,500–$4,500, 2–4 weeks.
-2. **App Development in Coimbatore**: https://theruins.in/app-development-coimbatore — $2,500–$7,500, 3–6 weeks.
-3. **WhatsApp Business Automation**: https://theruins.in/whatsapp-business-automation — $800–$3,500, 1–3 weeks.
-4. **Performance Ads & Landing Pages**: https://theruins.in/performance-ads-landing-pages — $1,200–$3,000 setup, 7–10 days.
+## Core Services (Global)
+1. **Custom Website Development**: https://theruins.in/website-development — $1,500–$4,500, 2–4 weeks.
+2. **App Development**: https://theruins.in/app-development — $2,500–$7,500, 3–6 weeks.
+3. **Performance Ads & Landing Pages**: https://theruins.in/performance-ads — $1,200–$3,000 setup, 7–10 days.
+4. **Business & WhatsApp Automation**: https://theruins.in/business-automation — $800–$3,500, 1–3 weeks.
+
+## Regional Pages
+- Website Development in Coimbatore: https://theruins.in/website-development-coimbatore
+- App Development in Coimbatore: https://theruins.in/app-development-coimbatore
+- Performance Ads & Landing Pages (India): https://theruins.in/performance-ads-landing-pages
+- WhatsApp Business Automation: https://theruins.in/whatsapp-business-automation
 
 ## Verified Live Client Work
 - Sweet Golden Giving: https://sweetgoldengiving.org/
@@ -891,6 +1038,11 @@ THERUINS designs and builds custom websites, e-commerce and high-speed web desig
 - How to Build a Mobile App in 2026: https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step
 - How Much Does a Website Cost in India? (2026): https://theruins.in/blog/how-much-does-an-ai-website-cost-in-india-2026
 - AI Chatbot vs n8n WhatsApp Automation (2026): https://theruins.in/blog/ai-chatbot-vs-n8n-whatsapp-automation-2026
+
+## International Client Pages
+- United States: https://theruins.in/locations/united-states
+- United Kingdom & Europe: https://theruins.in/locations/united-kingdom
+- UAE & Dubai: https://theruins.in/locations/uae-dubai
 
 ## Additional Service Pages
 - Custom websites & web platforms: https://theruins.in/services/ai-websites

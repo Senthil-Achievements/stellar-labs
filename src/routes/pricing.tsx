@@ -23,7 +23,7 @@ const PAGE_TITLE = "THERUINS Pricing — Websites, Apps, Ads & Automation";
 const PAGE_DESC =
   "Transparent 2026 pricing from THERUINS: websites $1,500–$4,500, apps $2,500–$7,500, performance ads $1,200–$3,000, and automation $800–$3,500.";
 const PAGE_KEYWORDS =
-  "automation agency pricing, how much does an automation agency cost, website cost 2026, how much does a website cost for a small business, app development cost, how much does it cost to build an app with AI, AI ads cost, AI advertising cost, how much does it cost to build an AI agent, THERUINS pricing";
+  "website development cost, app development cost, performance ads cost, landing page cost, business automation cost, WhatsApp automation cost, how much does a website cost for a small business, custom software pricing, THERUINS pricing";
 
 export const Route = createFileRoute("/pricing")({
   head: () =>
@@ -39,87 +39,87 @@ export const Route = createFileRoute("/pricing")({
 const PACKAGES = [
   {
     key: "websites",
-    title: "Custom AI Website",
+    title: "Custom Website Development",
     price: "$1,500 – $4,500",
     timeline: "2–4 weeks",
-    tag: "Pillar 01 · Websites",
-    href: "/services/ai-websites",
+    tag: "Global · Websites",
+    href: "/website-development",
     guide: "how-to-build-a-website-2026-step-by-step-guide",
     guideLabel: "How to Build a Website in 2026",
     icon: Globe,
     summary:
-      "Bespoke React 19 / Next.js website engineered for sub-second speed, conversion, and search visibility.",
+      "Custom React and Next.js website built for fast load times, conversion and search visibility.",
     deliverables: [
       "Custom UI, motion & responsive design",
-      "Next.js SSR + edge hosting setup",
-      "Technical SEO, JSON-LD, AEO/GEO & llms.txt",
-      "Analytics & conversion events",
+      "React / Next.js build & hosting setup",
+      "Technical SEO, JSON-LD & AEO/GEO foundations",
+      "Analytics & conversion tracking",
       "100% source code & GitHub repo ownership",
     ],
-    bestFor: "Business sites, SaaS marketing sites, portfolios, landing pages & content hubs.",
+    bestFor: "Business sites, e-commerce, SaaS marketing sites, portfolios & content hubs.",
   },
   {
     key: "apps",
-    title: "AI Mobile & SaaS App",
+    title: "App Development (Flutter & Web Apps)",
     price: "$2,500 – $7,500",
     timeline: "3–6 weeks",
-    tag: "Pillar 02 · Apps",
-    href: "/services/ai-mobile-apps",
+    tag: "Global · Apps",
+    href: "/app-development",
     guide: "how-to-build-an-ai-mobile-app-2026-step-by-step",
-    guideLabel: "How to Build an AI Mobile App in 2026",
+    guideLabel: "How to Build a Mobile App in 2026",
     icon: Smartphone,
     summary:
-      "Cross-platform Flutter app for iOS and Android (or full-stack SaaS) with embedded AI capabilities.",
+      "Cross-platform Flutter app for iOS and Android, or a full-stack React/Next.js web app with admin dashboard.",
     deliverables: [
       "Flutter iOS & Android from one codebase",
       "Authentication, cloud sync & offline caching",
-      "LLM chat, vector search or RAG pipelines",
+      "API, payment & practical AI integrations",
       "Analytics, crash reporting & push notifications",
       "App Store / Google Play submission support",
     ],
-    bestFor: "Startup MVPs, AI-powered mobile apps, internal tools & SaaS platforms.",
+    bestFor: "Startup MVPs, mobile apps, internal tools & SaaS platforms.",
   },
   {
     key: "ads",
-    title: "AI Ads & Growth Funnel",
+    title: "Performance Ads & Landing Pages",
     price: "$1,200 – $3,000",
     timeline: "7–10 days",
-    tag: "Pillar 03 · AI Ads",
-    href: "/services/ai-ads",
+    tag: "Global · Performance Ads",
+    href: "/performance-ads",
     guide: "how-to-build-ai-ad-campaign-2026-meta-google",
-    guideLabel: "How to Build an AI Ad Campaign in 2026",
+    guideLabel: "How to Build an Ad Campaign in 2026",
     icon: Sparkles,
     summary:
-      "Automated Meta & Google ad system with multi-angle AI copy, creative briefs, tracking, and ROAS rules.",
+      "Meta and Google ad campaigns with landing pages, creative testing, conversion tracking and lead follow-up.",
     deliverables: [
-      "50+ psychology-tested copy & creative angles",
+      "5–10 ad variants & offer strategy",
       "Meta / Google campaign architecture",
       "Pixel, CAPI, GA4 & UTM conversion tracking",
-      "Testing framework & kill rules",
-      "Landing page conversion recommendations",
+      "Landing page build & conversion optimisation",
+      "Testing framework & reporting dashboard",
     ],
-    bestFor: "Customer acquisition, recruitment advertising & product launches. Ad spend separate.",
+    bestFor: "Lead generation, customer acquisition & product launches. Ad spend separate.",
   },
   {
     key: "automations",
-    title: "AI Automation & Agents",
+    title: "Business & WhatsApp Automation",
     price: "$800 – $3,500",
     timeline: "1–3 weeks",
-    tag: "Pillar 04 · Automations",
-    href: "/services/ai-automations",
+    tag: "Global · Automation",
+    href: "/business-automation",
     guide: "how-to-build-business-automation-2026-n8n-ai-agents",
     guideLabel: "How to Build Business Automation in 2026",
     icon: Workflow,
     summary:
-      "24/7 autonomous AI agents, n8n / Make / Python workflows, CRM sync, ATS screening, and WhatsApp Cloud API.",
+      "Lead management, official WhatsApp Cloud API workflows, n8n automation, CRM sync and reporting.",
     deliverables: [
-      "n8n / Python workflow architecture",
-      "AI agent prompts, tools & guardrails",
-      "CRM, Sheets, Slack, email & WhatsApp integrations",
-      "Error handling, monitoring & dead-letter logs",
+      "n8n / API workflow architecture",
+      "Official WhatsApp Cloud API flows & templates",
+      "CRM, Sheets, Slack, email & booking integrations",
+      "Error handling, monitoring & logging",
       "Team handover, docs & training",
     ],
-    bestFor: "Lead qualification, support triage, appointment booking, invoicing & hiring pipelines.",
+    bestFor: "Lead qualification, booking, customer follow-up, support triage & operations.",
   },
 ];
 
@@ -139,17 +139,17 @@ const PRICING_FAQS = [
   {
     question: "How much does an automation agency cost?",
     answer:
-      "THERUINS automation sprints are $800–$3,500 fixed depending on integrations and AI complexity, delivered in 1–3 weeks. DIY no-code tools cost $20–$100 per month in subscriptions, and freelancers typically charge $500–$2,000 per workflow.",
+      "THERUINS automation sprints are $800–$3,500 fixed depending on integrations and workflow complexity, delivered in 1–3 weeks. DIY no-code tools cost $20–$100 per month in subscriptions, and freelancers typically charge $500–$2,000 per workflow.",
   },
   {
-    question: "How much does it cost to build an AI mobile app?",
+    question: "How much does it cost to build a custom mobile app?",
     answer:
       "A production Flutter app for iOS and Android from THERUINS costs $2,500–$7,500 and ships in 3–6 weeks. Full agencies typically charge $20,000–$80,000+, while no-code prototypes cost $0–$100 per month but are limited for production use.",
   },
   {
-    question: "How much do AI ads cost in 2026?",
+    question: "How much do performance ads and landing pages cost in 2026?",
     answer:
-      "THERUINS AI ad system costs $1,200–$3,000 one-time and is delivered in 7–10 days. Plan a separate ad spend of $500–$2,000 per month for a focused campaign; ad spend is paid directly to Meta or Google, not to us.",
+      "THERUINS performance ad and landing page launches cost $1,200–$3,000 one-time and are delivered in 7–10 days. Plan a separate ad spend of $500–$2,000 per month for a focused campaign; ad spend is paid directly to Meta or Google, not to us.",
   },
   {
     question: "Do you charge hourly rates or monthly retainers?",
@@ -176,8 +176,8 @@ const PRICING_FAQS = [
 const FAQ_LINKS: Record<number, { to: string; label: string }> = {
   0: { to: "/blog/how-to-build-a-website-2026-step-by-step-guide", label: "Read the full website cost guide" },
   1: { to: "/blog/how-to-build-business-automation-2026-n8n-ai-agents", label: "Read the automation pricing playbook" },
-  2: { to: "/blog/how-to-build-an-ai-mobile-app-2026-step-by-step", label: "Read the AI app cost breakdown" },
-  3: { to: "/blog/how-to-build-ai-ad-campaign-2026-meta-google", label: "Read the AI ads step-by-step guide" },
+  2: { to: "/blog/how-to-build-an-ai-mobile-app-2026-step-by-step", label: "Read the mobile app cost breakdown" },
+  3: { to: "/blog/how-to-build-ai-ad-campaign-2026-meta-google", label: "Read the performance ads step-by-step guide" },
 };
 
 function PricingPage() {
@@ -228,10 +228,10 @@ function PricingPage() {
             <span>Fixed-Scope Sprints · 100% Code Ownership</span>
           </div>
           <h1 className="mt-4 max-w-4xl font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-            Simple Pricing for <span className="text-gradient-accent">AI Websites, Apps, Ads & Automations</span>
+            Simple Pricing for <span className="text-gradient-accent">Websites, Apps, Ads & Automation</span>
           </h1>
           <p className="mt-5 max-w-2xl text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
-            No hourly billing. No surprise retainers. Every engagement is a fixed-scope sprint with a written quote, a delivery date, and full source code ownership at handover.
+            No hourly billing. No surprise retainers. Every engagement is a fixed-scope sprint with a written quote, a delivery date, and full source code ownership at handover. Serving clients across India and internationally — USD proposals by default, with GBP, EUR, AED and INR invoicing available.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <MagneticButton href="/contact" primary>
@@ -353,7 +353,7 @@ function PricingPage() {
           <DirectAnswersBlock
             eyebrow="Pricing FAQ · AEO & GEO"
             title="THERUINS Pricing Questions, Answered"
-            subtitle="Direct answers on website, app, AI ads, and automation costs in 2026."
+            subtitle="Direct answers on website, app, performance ads, and automation costs in 2026."
             faqs={PRICING_FAQS.map((f, i) => ({
               question: f.question,
               answer: FAQ_LINKS[i] ? `${f.answer} ${FAQ_LINKS[i].label}: https://theruins.in${FAQ_LINKS[i].to}` : f.answer,

@@ -31,7 +31,7 @@ const N8N_FAQS = [
   {
     question: "How much does n8n automation cost?",
     answer:
-      "The Ruins AI n8n sprints cost $800–$3,500 fixed depending on integrations and AI complexity, delivered in 1–3 weeks. Self-hosted n8n itself is free and open source; n8n Cloud plans start around $20–$24 per month. You pay only for your own hosting and LLM API usage after handover.",
+      "THERUINS n8n sprints cost $800–$3,500 fixed depending on integrations and AI complexity, delivered in 1–3 weeks. Self-hosted n8n itself is free and open source; n8n Cloud plans start around $20–$24 per month. You pay only for your own hosting and LLM API usage after handover.",
   },
   {
     question: "Do you offer n8n consultant and developer services?",
@@ -133,7 +133,7 @@ function N8nAutomationPage() {
             items={[
               { label: "Home", to: "/" },
               { label: "Services", to: "/services" },
-              { label: "AI Automations", to: "/services/ai-automations" },
+              { label: "Business Automation", to: "/services/ai-automations" },
               { label: "n8n Automation" },
             ]}
           />
@@ -142,7 +142,7 @@ function N8nAutomationPage() {
             className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
-            Back to AI Automations
+            Back to Business Automation
           </RouterLink>
 
           <div className="mt-6 max-w-3xl">

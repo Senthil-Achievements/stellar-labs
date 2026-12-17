@@ -14,7 +14,7 @@ const PAGE_TITLE = "WhatsApp Business Automation — Meta Cloud API | THERUINS";
 const PAGE_DESC =
   "Official WhatsApp Business automation via Meta Cloud API: AI replies, appointment booking, order updates and CRM sync — built in 1–3 weeks from $800.";
 const PAGE_KEYWORDS =
-  "WhatsApp automation, WhatsApp automation for business, WhatsApp business automation, WhatsApp automation price, WhatsApp automation services, WhatsApp automation API, WhatsApp Cloud API, how to automate WhatsApp without getting banned, WhatsApp chatbot for business, WhatsApp automation agency, The Ruins AI WhatsApp";
+  "WhatsApp automation, WhatsApp automation for business, WhatsApp business automation, WhatsApp automation price, WhatsApp automation services, WhatsApp automation API, WhatsApp Cloud API, how to automate WhatsApp without getting banned, WhatsApp chatbot for business, WhatsApp automation agency, THERUINS WhatsApp";
 
 export const Route = createFileRoute("/services/whatsapp-automation")({
   head: () =>
@@ -31,12 +31,12 @@ const WHATSAPP_FAQS = [
   {
     question: "How can I automate WhatsApp messages for my business without getting banned?",
     answer:
-      "Use only the official Meta Cloud API (WhatsApp Business Platform) with user opt-in, approved message templates for outbound notifications, and respect for the 24-hour customer service window. Never use browser scrapers or unofficial sender bots — The Ruins AI builds fully compliant Meta Cloud API automations with zero ban risk.",
+      "Use only the official Meta Cloud API (WhatsApp Business Platform) with user opt-in, approved message templates for outbound notifications, and respect for the 24-hour customer service window. Never use browser scrapers or unofficial sender bots — THERUINS builds fully compliant Meta Cloud API automations with zero ban risk.",
   },
   {
     question: "How much does WhatsApp business automation cost?",
     answer:
-      "The Ruins AI WhatsApp automation sprints start at $800 and run up to $3,500 depending on integrations and AI complexity, delivered in 1–3 weeks. DIY bot tools start around $20–$100 per month in subscriptions but usually lack CRM sync, AI guardrails, and compliance support.",
+      "THERUINS WhatsApp automation sprints start at $800 and run up to $3,500 depending on integrations and AI complexity, delivered in 1–3 weeks. DIY bot tools start around $20–$100 per month in subscriptions but usually lack CRM sync, AI guardrails, and compliance support.",
   },
   {
     question: "Can WhatsApp automation answer customer questions 24/7?",
@@ -133,7 +133,7 @@ function WhatsAppAutomationPage() {
             items={[
               { label: "Home", to: "/" },
               { label: "Services", to: "/services" },
-              { label: "AI Automations", to: "/services/ai-automations" },
+              { label: "Business Automation", to: "/services/ai-automations" },
               { label: "WhatsApp Automation" },
             ]}
           />
@@ -142,7 +142,7 @@ function WhatsAppAutomationPage() {
             className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
-            Back to AI Automations
+            Back to Business Automation
           </RouterLink>
 
           <div className="mt-6 max-w-3xl">

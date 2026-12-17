@@ -14,7 +14,7 @@ const PAGE_TITLE = "App Development — Flutter iOS & Android Apps | THERUINS";
 const PAGE_DESC =
   "THERUINS builds custom Flutter iOS and Android apps and web applications from $2,500–$7,500, delivered in 3–6 weeks with full source-code ownership.";
 const PAGE_KEYWORDS =
-  "I need a mobile app, how to build an app, how to build an AI mobile app, build AI mobile app, AI mobile app development company, Flutter iOS Android developers, on-device LLM mobile app, startup MVP app agency, The Ruins AI mobile apps";
+  "custom mobile app development, Flutter app development company, iOS Android app developers, cross-platform app development, startup MVP app development, web app development, THERUINS mobile apps";
 
 export const Route = createFileRoute("/services/ai-mobile-apps")({
   head: () =>
@@ -29,9 +29,9 @@ export const Route = createFileRoute("/services/ai-mobile-apps")({
 
 const MOBILE_APP_FAQS = [
   {
-    question: "How much does it cost to build a custom iOS and Android AI mobile app?",
+    question: "How much does it cost to build a custom iOS and Android app?",
     answer:
-      "At The Ruins AI, cross-platform Flutter MVP builds run $2,500 to $7,500 and launch in 3 to 6 weeks. Using a single Flutter codebase cuts dual-native iOS/Android engineering cost by nearly 45% while delivering 60fps native performance.",
+      "At THERUINS, cross-platform Flutter MVP builds run $2,500 to $7,500 and launch in 3 to 6 weeks. Using a single Flutter codebase cuts dual-native iOS/Android engineering cost by nearly 45% while delivering 60fps native performance.",
   },
   {
     question: "Can my mobile app include ChatGPT/Claude AI features and work offline?",
@@ -84,8 +84,8 @@ function AiMobileAppsPage() {
   ];
 
   const serviceSchema = buildServiceSchema({
-    name: "AI Mobile App Development (Flutter iOS & Android)",
-    serviceType: "Cross-Platform AI Mobile Application Engineering",
+    name: "Custom App Development (Flutter iOS & Android)",
+    serviceType: "Cross-Platform Mobile Application Engineering",
     description: PAGE_DESC,
     path: "/services/ai-mobile-apps",
     priceLow: "2500",
@@ -98,7 +98,7 @@ function AiMobileAppsPage() {
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
-    { name: "AI Mobile Apps", path: "/services/ai-mobile-apps" },
+    { name: "Mobile Apps", path: "/services/ai-mobile-apps" },
   ]);
   const webPageSchema = buildWebPageSchema({
     title: PAGE_TITLE,
@@ -118,7 +118,7 @@ function AiMobileAppsPage() {
             items={[
               { label: "Home", to: "/" },
               { label: "Services", to: "/services" },
-              { label: "AI Mobile Apps" },
+              { label: "Mobile Apps" },
             ]}
           />
           {/* Back link */}
@@ -136,7 +136,7 @@ function AiMobileAppsPage() {
               <span>Pillar 01 · Mobile Engineering</span>
             </div>
             <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-              AI Mobile App Development — <span className="text-gradient-accent">iOS & Android</span>
+              Custom App Development — <span className="text-gradient-accent">iOS & Android</span>
             </h1>
             <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
               We engineer custom, cross-platform mobile apps with Flutter that combine native 60fps fluidity with embedded AI capabilities. From startup MVPs to enterprise platforms, shipped in 3 to 6 weeks.
@@ -225,7 +225,7 @@ function AiMobileAppsPage() {
                 params={{ slug: "how-to-build-an-ai-mobile-app-2026-step-by-step" }}
                 className="font-semibold text-[#F5C76A] underline underline-offset-2 hover:text-white transition-colors"
               >
-                How to Build an AI Mobile App in 2026: Step-by-Step Guide
+                How to Build a Mobile App in 2026: Step-by-Step Guide
               </RouterLink>{" "}
               — MVP scope, Flutter vs native, AI stack, costs, and store launch.
             </p>

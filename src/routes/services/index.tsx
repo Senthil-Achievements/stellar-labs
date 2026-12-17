@@ -4,9 +4,9 @@ import { PageBreadcrumb } from "@/components/GrowthBlocks";
 import { buildBreadcrumbSchema, buildItemListSchema, buildPageHead, buildWebPageSchema } from "@/lib/seo";
 import { Smartphone, Globe, Sparkles, Workflow, ArrowRight } from "lucide-react";
 
-const PAGE_TITLE = "THERUINS Services — Websites, Apps, Ads & Automations";
+const PAGE_TITLE = "THERUINS Services — Websites, Apps, Ads & Automation";
 const PAGE_DESC =
-  "Explore THERUINS services for Coimbatore and beyond: custom websites, web and mobile apps, performance ads, landing pages and WhatsApp automation.";
+  "Explore THERUINS services for clients worldwide: custom websites, apps, performance ads and landing pages, and business and WhatsApp automation.";
 
 export const Route = createFileRoute("/services/")({
   head: () =>
@@ -14,7 +14,7 @@ export const Route = createFileRoute("/services/")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "THERUINS services, I need a website, need a mobile app, performance ads studio, automation agency, Flutter app engineering, Meta recruitment ads, autonomous AI agents, custom Next.js website",
+        "THERUINS services, custom website development, app development company, performance ads and landing pages, business automation agency, WhatsApp business automation, Flutter app development, React Next.js website development, international software studio, Coimbatore software studio",
       path: "/services",
     }),
   component: ServicesPage,
@@ -22,41 +22,56 @@ export const Route = createFileRoute("/services/")({
 
 const DEDICATED_SERVICES = [
   {
-    title: "AI Mobile App Development",
-    slug: "/services/ai-mobile-apps",
-    icon: Smartphone,
-    tag: "Flutter · iOS & Android · On-Device LLM",
-    description:
-      "Native cross-platform mobile apps with local and cloud LLM integrations, offline synchronization, and sub-second UI responsiveness.",
-    badge: "Mobile Pillar",
-  },
-  {
-    title: "Custom AI Websites & Platforms",
-    slug: "/services/ai-websites",
+    title: "Custom Website Development",
+    slug: "/website-development",
     icon: Globe,
-    tag: "React 19 · Next.js · Sub-Second Speed",
+    tag: "React · Next.js · E-Commerce",
     description:
-      "Bespoke web platforms built from zero without template bloat, optimized for maximum conversion, search crawlers, and AI answer engines.",
-    badge: "Web Pillar",
+      "Conversion-focused business websites, e-commerce stores and web platforms for clients in India and internationally.",
+    badge: "Websites",
   },
   {
-    title: "AI Ads & Campaign Systems",
-    slug: "/services/ai-ads",
+    title: "App Development",
+    slug: "/app-development",
+    icon: Smartphone,
+    tag: "Flutter · iOS & Android · Web Apps",
+    description:
+      "Custom mobile and web applications for startups and businesses, from focused MVPs to production platforms.",
+    badge: "Apps",
+  },
+  {
+    title: "Performance Ads & Landing Pages",
+    slug: "/performance-ads",
     icon: Sparkles,
-    tag: "Meta Ads · Google Ads · Copywriting Automation",
+    tag: "Meta & Google Ads · Landing Pages · Tracking",
     description:
-      "Autonomous ad creative engines, dynamic multi-angle copywriting, and high-ROI recruitment and customer acquisition funnels.",
-    badge: "Ad Pillar",
+      "Campaign strategy, ad creative, high-converting landing pages and conversion tracking built for qualified leads.",
+    badge: "Ads",
   },
   {
-    title: "Enterprise AI Automations & Agents",
-    slug: "/services/ai-automations",
+    title: "Business & WhatsApp Automation",
+    slug: "/business-automation",
     icon: Workflow,
-    tag: "n8n · Python · 24/7 Agents · Meta Cloud API",
+    tag: "WhatsApp Cloud API · n8n · CRM",
     description:
-      "Intelligent autonomous workflows, ATS resume screening pipelines, and compliant WhatsApp Meta Cloud API customer agents.",
-    badge: "Automation Pillar",
+      "Lead qualification, booking, follow-up and CRM workflows automated in your accounts, with full documentation.",
+    badge: "Automation",
   },
+];
+
+const LOCAL_AND_SPECIALIST_PAGES = [
+  { label: "Website Development in Coimbatore", to: "/website-development-coimbatore" },
+  { label: "App Development in Coimbatore", to: "/app-development-coimbatore" },
+  { label: "WhatsApp Business Automation", to: "/whatsapp-business-automation" },
+  { label: "Performance Ads & Landing Pages (India)", to: "/performance-ads-landing-pages" },
+  { label: "Websites & Web Platforms (Technical)", to: "/services/ai-websites" },
+  { label: "Mobile & SaaS Apps (Technical)", to: "/services/ai-mobile-apps" },
+  { label: "Performance Ad Systems (Technical)", to: "/services/ai-ads" },
+  { label: "Business Automation & AI Agents", to: "/services/ai-automations" },
+  { label: "WhatsApp Cloud API Engineering", to: "/services/whatsapp-automation" },
+  { label: "n8n Automation Services", to: "/services/n8n-automation" },
+  { label: "Custom AI Agents", to: "/services/ai-agents" },
+  { label: "Global Service Areas: US, UK, UAE", to: "/locations" },
 ];
 
 function ServicesPage() {
@@ -71,7 +86,7 @@ function ServicesPage() {
     type: "CollectionPage",
   });
   const itemListSchema = buildItemListSchema({
-    name: "THERUINS — 4 Core Engineering Services",
+    name: "THERUINS — 4 Core Services",
     description: PAGE_DESC,
     path: "/services",
     items: DEDICATED_SERVICES.map((s) => ({
@@ -90,16 +105,16 @@ function ServicesPage() {
         <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-4 sm:pt-8 pb-8">
           <PageBreadcrumb items={[{ label: "Home", to: "/" }, { label: "Services" }]} />
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/10 px-3 py-1 text-xs font-mono text-[#F5C76A]">
-            <span>4 Core Engineering Pillars</span>
+            <span>4 Core Service Pillars · India &amp; International Clients</span>
           </div>
           <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-            Custom AI Software <span className="text-gradient-accent">Services & Solutions</span>
+            Websites, Apps, Ads &amp; <span className="text-gradient-accent">Automation Services</span>
           </h1>
           <p className="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
-            End-to-end engineering across custom AI mobile apps, high-speed web platforms, automated advertising systems, and autonomous enterprise automations.
+            Fixed-scope websites, mobile and web apps, performance ads and business automation for clients across Coimbatore, Tamil Nadu and India, plus remote teams in the US, UK, UAE, Canada, Australia, Singapore and Europe.
           </p>
 
-          {/* Dedicated Pillar Cards */}
+          {/* Dedicated global pillar cards */}
           <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {DEDICATED_SERVICES.map((s) => {
               const Icon = s.icon;
@@ -129,12 +144,24 @@ function ServicesPage() {
                     </p>
                   </div>
                   <div className="mt-5 flex items-center gap-1.5 text-xs font-semibold text-[#F5C76A]">
-                    <span>View Dedicated Spec</span>
+                    <span>View Service Scope</span>
                     <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                   </div>
                 </RouterLink>
               );
             })}
+          </div>
+
+          <div className="mt-8 flex flex-wrap gap-2">
+            {LOCAL_AND_SPECIALIST_PAGES.map((page) => (
+              <RouterLink
+                key={page.to + page.label}
+                to={page.to}
+                className="rounded-full border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.03)] px-3 py-1.5 text-[11px] font-mono text-[var(--text-secondary)] transition-colors hover:border-[#F5C76A]/50 hover:text-[#F5C76A]"
+              >
+                {page.label}
+              </RouterLink>
+            ))}
           </div>
         </div>
 

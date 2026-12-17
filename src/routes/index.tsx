@@ -14,7 +14,7 @@ const HOME_TITLE = "THERUINS | Custom Websites, Apps, Ads & Automation";
 const HOME_DESCRIPTION =
   "THERUINS builds custom websites, apps, performance ads, landing pages and WhatsApp automation for businesses in Coimbatore, Tamil Nadu and worldwide.";
 const HOME_KEYWORDS =
-  "THERUINS, The Ruins AI, theruins.in, website development Coimbatore, website developer Coimbatore, app development Coimbatore, WhatsApp business automation, performance ads, landing pages, business automation Tamil Nadu, custom websites, web apps, mobile apps, lead management systems, Erode, Gobichettipalayam";
+  "THERUINS, The Ruins AI, theruins.in, custom website development, app development company, performance ads and landing pages, business automation, WhatsApp business automation, remote software studio for US UK UAE clients, website development Coimbatore, app development Coimbatore, landing pages, lead management systems, Erode, Gobichettipalayam";
 
 export const Route = createFileRoute("/")({
   head: () =>
@@ -48,7 +48,7 @@ function HomePage() {
   ]);
 
   const guidesSchema = buildItemListSchema({
-    name: "How to Build Websites, Automation, AI Ads & Apps — 2026 Guides",
+    name: "How to Build Websites, Automation, Performance Ads & Apps — 2026 Guides",
     description:
       "Step-by-step guides for building a website, business automation, AI ad campaigns, and AI mobile apps in 2026.",
     path: "/",

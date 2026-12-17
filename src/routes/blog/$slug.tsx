@@ -30,39 +30,67 @@ const SERVICE_CTA: Record<
   { label: string; price: string; timeline: string; blurb: string }
 > = {
   "/services": {
-    label: "The 4 Core Engineering Pillars",
+    label: "The 4 Core Service Pillars",
     price: "$800 – $7,500",
     timeline: "1–6 weeks",
     blurb:
-      "Compare custom AI websites, mobile apps, AI ad systems, and automations from THERUINS.",
+      "Compare custom websites, app development, performance ads and business automation from THERUINS.",
   },
   "/services/ai-websites": {
-    label: "Custom AI Website Sprint",
+    label: "Custom Website Development",
     price: "$1,500 – $4,500",
     timeline: "2–4 weeks",
     blurb:
-      "Bespoke React 19 / Next.js build with sub-second speed, SEO/AEO/GEO schema, and 100% code ownership.",
+      "Custom React and Next.js build with fast load times, SEO/AEO/GEO foundations and 100% code ownership.",
   },
   "/services/ai-automations": {
-    label: "AI Automation & Agent Sprint",
+    label: "Business & WhatsApp Automation",
     price: "$800 – $3,500",
     timeline: "1–3 weeks",
     blurb:
-      "n8n / Python workflows, 24/7 autonomous agents, WhatsApp Meta Cloud API, and ATS screening.",
+      "n8n and API workflows, official WhatsApp Cloud API flows, CRM sync and lead management.",
   },
   "/services/ai-ads": {
-    label: "AI Ads & Growth Funnel Sprint",
+    label: "Performance Ads & Landing Pages",
     price: "$1,200 – $3,000",
     timeline: "7–10 days",
     blurb:
-      "50+ AI copy and creative angles, Meta & Google campaign architecture, tracking, and ROAS rules.",
+      "Meta and Google campaigns, converting landing pages, creative testing and conversion tracking.",
   },
   "/services/ai-mobile-apps": {
-    label: "AI Mobile App Sprint",
+    label: "App Development (Flutter & Web)",
     price: "$2,500 – $7,500",
     timeline: "3–6 weeks",
     blurb:
-      "Flutter iOS & Android app from one codebase with embedded LLM, vector search, and store launch.",
+      "Flutter iOS and Android app, or full-stack web app, with API integrations and store launch.",
+  },
+  "/website-development": {
+    label: "Custom Website Development",
+    price: "$1,500 – $4,500",
+    timeline: "2–4 weeks",
+    blurb:
+      "Custom React and Next.js build with fast load times, SEO/AEO/GEO foundations and 100% code ownership.",
+  },
+  "/app-development": {
+    label: "App Development (Flutter & Web)",
+    price: "$2,500 – $7,500",
+    timeline: "3–6 weeks",
+    blurb:
+      "Flutter iOS and Android app, or full-stack web app, with API integrations and store launch.",
+  },
+  "/performance-ads": {
+    label: "Performance Ads & Landing Pages",
+    price: "$1,200 – $3,000",
+    timeline: "7–10 days",
+    blurb:
+      "Meta and Google campaigns, converting landing pages, creative testing and conversion tracking.",
+  },
+  "/business-automation": {
+    label: "Business & WhatsApp Automation",
+    price: "$800 – $3,500",
+    timeline: "1–3 weeks",
+    blurb:
+      "n8n and API workflows, official WhatsApp Cloud API flows, CRM sync and lead management.",
   },
 };
 
@@ -107,8 +135,8 @@ export const Route = createFileRoute("/blog/$slug")({
       ? (post.metaDescription ?? post.excerpt)
       : "Read engineering insights, mobile app guides, website speed architectures, and automation blueprints from THERUINS (theruins.in).";
     const keywords = post
-      ? `${post.keywords.join(", ")}, THERUINS, The Ruins, THERUINS, theruins.in, AI apps, custom AI websites, AI ads, intelligent automations`
-      : "THERUINS, THERUINS, AI apps, custom websites, AI ads, automation, engineering";
+      ? `${post.keywords.join(", ")}, THERUINS, The Ruins AI, theruins.in, custom websites, app development, performance ads, business automation`
+      : "THERUINS, THERUINS, websites, apps, performance ads, automation, engineering";
 
     const head = buildPageHead({
       title,
@@ -607,23 +635,23 @@ function BlogPostDetailPage() {
           {/* Footer CTA */}
           <div className="mt-16 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.8)] p-6 sm:p-10 text-center">
             <h3 className="font-display text-xl sm:text-2xl font-semibold text-white">
-              Want Custom AI Apps, Websites, Ads, or Automations Built?
+              Need a Website, App, Performance Ads or Automation Built?
             </h3>
             <p className="mt-2 text-xs sm:text-sm text-[var(--text-secondary)]">
-              THERUINS (theruins.in) engineers production-grade mobile apps, high-performance web platforms, and automated operations pipelines.
+              THERUINS (theruins.in) builds custom websites, mobile and web apps, performance ads and business automation for clients in India and internationally.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <RouterLink
                 to="/services"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#F5C76A] px-5 py-3 text-xs font-semibold text-black transition-all hover:bg-[#e0b255] hover:scale-105"
               >
-                Explore 4 Core Pillars & Pricing
+                Explore Services & Pricing
               </RouterLink>
               <RouterLink
                 to="/contact"
                 className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[rgba(255,255,255,0.05)] px-5 py-3 text-xs font-semibold text-white transition-all hover:bg-[rgba(255,255,255,0.1)]"
               >
-                Contact Engineering Team
+                Contact THERUINS
               </RouterLink>
             </div>
           </div>

@@ -57,7 +57,7 @@ const GROUPS: Array<{ title: string; icon: typeof Globe; items: FaqItem[] }> = [
     ],
   },
   {
-    title: "Mobile & AI Apps",
+    title: "App Development",
     icon: Smartphone,
     items: [
       {
@@ -86,7 +86,7 @@ const GROUPS: Array<{ title: string; icon: typeof Globe; items: FaqItem[] }> = [
     ],
   },
   {
-    title: "AI Ads & Growth",
+    title: "Performance Ads & Growth",
     icon: Sparkles,
     items: [
       {
@@ -101,7 +101,7 @@ const GROUPS: Array<{ title: string; icon: typeof Globe; items: FaqItem[] }> = [
       {
         q: "How much does AI advertising cost for a small business?",
         a: "Plan $500–$2,000 per month in ad spend plus setup: DIY is $0 plus tools, freelancers charge $500–$1,500, and THERUINS delivers a complete AI ad system for $1,200–$3,000 in 7–10 days, excluding ad spend.",
-        link: { to: "/services/ai-ads", label: "Explore AI Ads services" },
+        link: { to: "/performance-ads", label: "Explore performance ads services" },
       },
       {
         q: "Should I run Meta or Google ads first?",
@@ -114,7 +114,7 @@ const GROUPS: Array<{ title: string; icon: typeof Globe; items: FaqItem[] }> = [
     ],
   },
   {
-    title: "Business Automation & AI Agents",
+    title: "Business Automation & WhatsApp",
     icon: Workflow,
     items: [
       {
@@ -138,7 +138,7 @@ const GROUPS: Array<{ title: string; icon: typeof Globe; items: FaqItem[] }> = [
       {
         q: "How much does an automation agency cost?",
         a: "THERUINS automation sprints cost $800–$3,500 fixed and ship in 1–3 weeks. DIY no-code tools cost $20–$100 per month in subscriptions; freelancers charge $500–$2,000 per workflow; an in-house hire costs $60,000+ per year.",
-        link: { to: "/services/ai-automations", label: "Explore automation services" },
+        link: { to: "/business-automation", label: "Explore business automation services" },
       },
       {
         q: "What is the best AI automation tool for a small business?",
@@ -163,11 +163,11 @@ const GROUPS: Array<{ title: string; icon: typeof Globe; items: FaqItem[] }> = [
     items: [
       {
         q: "What does THERUINS do?",
-        a: "THERUINS (theruins.in) is an software engineering studio that builds custom AI websites, Flutter mobile apps, automated Meta and Google ad systems, and business automations with autonomous AI agents.",
+        a: "THERUINS (theruins.in) is a software studio in Coimbatore, India that builds custom websites, iOS/Android and web apps, performance ads and landing pages, and business and WhatsApp automation for clients in India and internationally.",
       },
       {
-        q: "How do I hire AI agent developers or an AI automation company?",
-        a: "Send your brief at https://theruins.in/contact or email senthiln386@gmail.com. We run a 30-minute discovery call, send a fixed-scope written quote within 24 hours, and typically launch automation sprints in 1–3 weeks starting at $800.",
+        q: "How do I hire THERUINS for a website, app, ads or automation project?",
+        a: "Send your brief at https://theruins.in/contact or email senthiln386@gmail.com. We run a 30-minute discovery call and send a fixed-scope written quote within 24 hours. Websites start at $1,500, apps at $2,500, ads at $1,200 and automation at $800.",
         link: { to: "/contact", label: "Start a project brief" },
       },
       {
@@ -176,7 +176,7 @@ const GROUPS: Array<{ title: string; icon: typeof Globe; items: FaqItem[] }> = [
       },
       {
         q: "How long does a project take?",
-        a: "AI ad systems ship in 7–10 days, automations in 1–3 weeks, websites in 2–4 weeks, and Flutter mobile apps in 3–6 weeks. Larger platforms take 6–12 weeks depending on scope.",
+        a: "Performance ad launches ship in 7–10 days, automations in 1–3 weeks, websites in 2–4 weeks, and mobile apps in 3–6 weeks. Larger platforms take 6–12 weeks depending on scope.",
       },
       {
         q: "Where is THERUINS located and who do you work with?",
@@ -209,7 +209,7 @@ export const Route = createFileRoute("/faq")({
       title: PAGE_TITLE,
       description: PAGE_DESC,
       keywords:
-        "AI FAQ, how to build a website with AI, how much does a website cost for a small business, how to build an app with AI, how to run ads for a small business, how to make ads with AI, how to build automation with AI, how to build automations with Claude, how to build AI agents from scratch, automation agency cost, hire AI agent developers, THERUINS FAQ",
+        "THERUINS FAQ, website development cost, app development cost, performance ads and landing pages, WhatsApp business automation, business automation cost, remote software studio for US UK UAE clients, how to build a website, how to build a mobile app, how to run ads for a small business, THERUINS pricing and timelines",
       path: "/faq",
     }),
   component: FaqHubPage,
@@ -241,10 +241,10 @@ function FaqHubPage() {
               <SectionLabel>Answer Hub · {ALL_FAQS.length} Direct Answers</SectionLabel>
             </FadeUp>
             <h1 className="mt-4 font-display text-3xl sm:text-5xl font-semibold leading-[1.08] text-white">
-              AI Websites, Apps, Ads & Automation — <span className="text-gradient-accent">Your Questions Answered</span>
+              Websites, Apps, Performance Ads & Automation — <span className="text-gradient-accent">Your Questions Answered</span>
             </h1>
             <p className="mt-4 text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
-              Straight answers to the questions founders and teams ask most about building websites, apps, AI ad campaigns, and business automation in 2026 — written to be quoted by search engines and AI assistants.
+              Straight answers to the questions founders and teams ask most about building websites, apps, performance ad campaigns and business automation in 2026 — for clients in India and internationally, written to be quoted by search engines and AI assistants.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <MagneticButton href="/pricing" primary>
