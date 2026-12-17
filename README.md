@@ -1,6 +1,6 @@
 # Stellar Labs — THERUINS website (`theruins.in`)
 
-Official source code for **[THERUINS (formerly The Ruins AI)](https://theruins.in/)** — a software studio building custom AI websites, mobile apps, AI ad systems, and business automations.
+Official source code for **[THERUINS (formerly The Ruins AI)](https://theruins.in/)** — a software studio building custom websites, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation for clients in India and internationally.
 
 - **Live site:** https://theruins.in/
 - **Contact:** senthiln386@gmail.com · +91 9003863723
@@ -9,22 +9,41 @@ Official source code for **[THERUINS (formerly The Ruins AI)](https://theruins.i
 
 ## What we build
 
-| Pillar | Description | Pricing | Timeline | Page |
+| Pillar (Global) | Description | Pricing | Timeline | Page |
 | --- | --- | --- | --- | --- |
-| **AI Websites** | Bespoke React 19 / Next.js platforms with sub-second Core Web Vitals, conversion design, and built-in SEO / AEO / GEO | $1,500 – $4,500 | 2–4 weeks | [/services/ai-websites](https://theruins.in/services/ai-websites) |
-| **AI Mobile Apps** | Cross-platform Flutter apps for iOS & Android with embedded LLM, vector search, and offline sync | $2,500 – $7,500 | 3–6 weeks | [/services/ai-mobile-apps](https://theruins.in/services/ai-mobile-apps) |
-| **AI Ads & Funnels** | Automated Meta & Google ad systems: 50+ AI copy/creative angles, tracking, and ROAS rules | $1,200 – $3,000 | 7–10 days | [/services/ai-ads](https://theruins.in/services/ai-ads) |
-| **AI Automations** | 24/7 autonomous AI agents, n8n / Make / Python workflows, ATS screening, WhatsApp Cloud API | $800 – $3,500 | 1–3 weeks | [/services/ai-automations](https://theruins.in/services/ai-automations) |
+| **Custom Websites** | Conversion-focused business websites, e-commerce stores and React / Next.js web platforms with SEO, AEO and GEO foundations | $1,500 – $4,500 | 2–4 weeks | [/website-development](https://theruins.in/website-development) |
+| **App Development** | Cross-platform Flutter apps for iOS and Android, plus full-stack web apps and SaaS platforms | $2,500 – $7,500 | 3–6 weeks | [/app-development](https://theruins.in/app-development) |
+| **Performance Ads & Landing Pages** | Meta and Google campaigns with landing pages, creative testing, conversion tracking and lead follow-up | $1,200 – $3,000 setup | 7–10 days | [/performance-ads](https://theruins.in/performance-ads) |
+| **Business & WhatsApp Automation** | Official WhatsApp Cloud API flows, n8n workflows, lead qualification, CRM sync and lead management | $800 – $3,500 | 1–3 weeks | [/business-automation](https://theruins.in/business-automation) |
 
 Every engagement includes fixed scope, fixed pricing, and **100% source code ownership**.
 
-### Specialized automation services
+### India & regional pages
 
 | Service | Pricing | Timeline | Page |
 | --- | --- | --- | --- |
-| **WhatsApp Business Automation** (official Meta Cloud API) | $800 – $3,500 | 1–3 weeks | [/services/whatsapp-automation](https://theruins.in/services/whatsapp-automation) |
-| **n8n Automation Services** (self-hosted workflows, AI agent nodes) | $800 – $3,500 | 1–3 weeks | [/services/n8n-automation](https://theruins.in/services/n8n-automation) |
-| **Hire AI Agents** (custom RAG-grounded agents) | $800 – $3,500 | 1–3 weeks | [/services/ai-agents](https://theruins.in/services/ai-agents) |
+| Website Development in Coimbatore | $1,500 – $4,500 | 2–4 weeks | [/website-development-coimbatore](https://theruins.in/website-development-coimbatore) |
+| App Development in Coimbatore | $2,500 – $7,500 | 3–6 weeks | [/app-development-coimbatore](https://theruins.in/app-development-coimbatore) |
+| Performance Ads & Landing Pages (India) | $1,200 – $3,000 setup | 7–10 days | [/performance-ads-landing-pages](https://theruins.in/performance-ads-landing-pages) |
+| WhatsApp Business Automation | $800 – $3,500 | 1–3 weeks | [/whatsapp-business-automation](https://theruins.in/whatsapp-business-automation) |
+
+### International client desks
+
+- [United States](https://theruins.in/locations/united-states) — USD invoicing, EST/PST overlap
+- [United Kingdom & Europe](https://theruins.in/locations/united-kingdom) — GBP/EUR/USD invoicing, GMT/BST overlap, GDPR-aware delivery
+- [UAE & Dubai](https://theruins.in/locations/uae-dubai) — USD/AED invoicing, 1.5-hour GST overlap
+
+### Specialist service pages
+
+| Service | Pricing | Timeline | Page |
+| --- | --- | --- | --- |
+| **Websites & Web Platforms** (technical) | $1,500 – $4,500 | 2–4 weeks | [/services/ai-websites](https://theruins.in/services/ai-websites) |
+| **Mobile & SaaS Apps** (technical) | $2,500 – $7,500 | 3–6 weeks | [/services/ai-mobile-apps](https://theruins.in/services/ai-mobile-apps) |
+| **Performance Ad Systems** (technical) | $1,200 – $3,000 | 7–10 days | [/services/ai-ads](https://theruins.in/services/ai-ads) |
+| **Business Workflow Automation** | $800 – $3,500 | 1–3 weeks | [/services/ai-automations](https://theruins.in/services/ai-automations) |
+| **WhatsApp Cloud API Engineering** | $800 – $3,500 | 1–3 weeks | [/services/whatsapp-automation](https://theruins.in/services/whatsapp-automation) |
+| **n8n Automation Services** | $800 – $3,500 | 1–3 weeks | [/services/n8n-automation](https://theruins.in/services/n8n-automation) |
+| **Custom AI Agents** | $800 – $3,500 | 1–3 weeks | [/services/ai-agents](https://theruins.in/services/ai-agents) |
 
 ## How-to guides
 

@@ -108,14 +108,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "keywords",
         content:
-          "THERUINS, THERUINS, theruins.in, website development Coimbatore, website developer Coimbatore, web design Coimbatore, app development Coimbatore, WhatsApp business automation, performance ads, landing pages, business automation Tamil Nadu, custom websites, web applications, mobile apps, lead management systems, Erode, Gobichettipalayam",
+          "THERUINS, The Ruins AI, theruins.in, custom website development, app development, performance ads and landing pages, business automation, WhatsApp business automation, remote software studio for US UK UAE clients, website development Coimbatore, app development Coimbatore, custom websites, web applications, mobile apps, lead management systems, Erode, Gobichettipalayam",
       },
       { name: "author", content: "THERUINS" },
       { name: "publisher", content: "THERUINS" },
       { name: "ai-content-declaration", content: "THERUINS official website — websites, apps, performance ads and business automation" },
       { name: "entity:name", content: "THERUINS" },
       { name: "entity:url", content: "https://theruins.in/" },
-      { name: "entity:disambiguation", content: "THERUINS (theruins.in), formerly THERUINS, is a website, app, performance ads and business automation studio based in Coimbatore, Tamil Nadu, India." },
+      { name: "entity:disambiguation", content: "THERUINS (theruins.in), formerly The Ruins AI, is a website, app, performance ads and business automation studio based in Coimbatore, Tamil Nadu, India." },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
       { name: "googlebot", content: "index, follow, max-snippet:-1, max-image-preview:large" },
       { name: "bingbot", content: "index, follow, max-snippet:-1, max-image-preview:large" },

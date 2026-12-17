@@ -14,7 +14,7 @@ const PAGE_TITLE = "Business Automation & AI Agents — n8n & WhatsApp | THERUIN
 const PAGE_DESC =
   "THERUINS builds fixed-scope business automation: n8n workflows, AI agents, ATS resume screening and official WhatsApp Cloud API bots from $800–$3,500.";
 const PAGE_KEYWORDS =
-  "I need AI automation, how to build business automation, how to build automation, automation agency, hire AI agent, n8n workflow automation, WhatsApp Meta Cloud API automation, ATS resume screening AI, business process automation, The Ruins AI automations";
+  "business automation agency, business process automation, n8n workflow automation, WhatsApp Meta Cloud API automation, CRM automation, lead management automation, workflow automation services, THERUINS automations";
 
 export const Route = createFileRoute("/services/ai-automations")({
   head: () =>
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/services/ai-automations")({
 
 const AUTOMATION_FAQS = [
   {
-    question: "What business workflows can The Ruins AI automate with AI agents?",
+    question: "What business workflows can THERUINS automate?",
     answer:
       "We automate 24/7 inbound lead qualification, calendar booking, customer support triage, official WhatsApp Meta Cloud API replies, semantic ATS resume screening, and bidirectional CRM/Slack/Sheets/database syncing.",
   },
@@ -84,8 +84,8 @@ function AiAutomationsPage() {
   ];
 
   const serviceSchema = buildServiceSchema({
-    name: "Enterprise AI Automations & 24/7 Autonomous Agents",
-    serviceType: "AI Workflow Automation, n8n Pipelines & WhatsApp Cloud API",
+    name: "Business Process Automation, n8n & WhatsApp Workflows",
+    serviceType: "Business Process Automation, n8n Pipelines & WhatsApp Cloud API",
     description: PAGE_DESC,
     path: "/services/ai-automations",
     priceLow: "800",
@@ -98,7 +98,7 @@ function AiAutomationsPage() {
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
-    { name: "AI Automations", path: "/services/ai-automations" },
+    { name: "Business Automation", path: "/services/ai-automations" },
   ]);
   const webPageSchema = buildWebPageSchema({
     title: PAGE_TITLE,
@@ -118,7 +118,7 @@ function AiAutomationsPage() {
             items={[
               { label: "Home", to: "/" },
               { label: "Services", to: "/services" },
-              { label: "AI Automations" },
+              { label: "Business Automation" },
             ]}
           />
           <RouterLink
@@ -134,10 +134,10 @@ function AiAutomationsPage() {
               <span>Pillar 04 · Workflow Automations</span>
             </div>
             <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-              Enterprise AI Automations & <span className="text-gradient-accent">Intelligent Agents</span>
+              Business Automation & <span className="text-gradient-accent">Workflow Systems</span>
             </h1>
             <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
-              Automate repetitive operations, screen job applicants instantly, and engage customers around the clock with autonomous AI agents and compliant WhatsApp Meta Cloud API pipelines.
+              Automate lead handling, customer follow-ups, back-office tasks and routine enquiries with practical n8n workflows, AI-assisted agents and official WhatsApp Meta Cloud API pipelines.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <MagneticButton href="#scope-brief" primary>
@@ -292,7 +292,7 @@ function AiAutomationsPage() {
           </div>
 
           <DirectAnswersBlock
-            title="AI Automation & Autonomous Agent FAQ (AEO)"
+            title="Business Automation & Workflow FAQ (AEO)"
             subtitle="Direct answers on n8n/Python integrations, WhatsApp Meta Cloud API compliance, and pricing."
             faqs={AUTOMATION_FAQS}
           />

@@ -38,7 +38,7 @@ export const PILLAR_SCOPE_MAP: Record<
     priceRange: "$1,500 – $4,500",
     timeline: "2 to 4 weeks",
     summary: "Fast React / Next.js website with built-in SEO, answer-engine optimization and full source-code ownership.",
-    deliverables: ["Custom UI & Motion", "Technical SEO + Schema", "CMS / AI Search Ready"],
+    deliverables: ["Custom UI & Motion", "Technical SEO + Schema", "CMS / Search Ready"],
     icon: Globe,
   },
   apps: {
@@ -47,7 +47,7 @@ export const PILLAR_SCOPE_MAP: Record<
     priceRange: "$2,500 – $7,500",
     timeline: "3 to 6 weeks",
     summary: "Cross-platform Flutter iOS and Android app, or full-stack web application with admin dashboard and API integrations.",
-    deliverables: ["iOS & Android Flutter Build", "Auth & Cloud Sync", "LLM / Vector Integration"],
+    deliverables: ["iOS & Android Flutter Build", "Auth & Cloud Sync", "API / AI Integration"],
     icon: Smartphone,
   },
   ads: {
@@ -65,7 +65,7 @@ export const PILLAR_SCOPE_MAP: Record<
     priceRange: "$800 – $3,500",
     timeline: "1 to 3 weeks",
     summary: "Official Meta Cloud API WhatsApp flows, lead qualification, booking, CRM sync and n8n business automation.",
-    deliverables: ["n8n / Python Pipelines", "WhatsApp Cloud API / CRM", "24/7 Autonomous Triage"],
+    deliverables: ["n8n / Python Pipelines", "WhatsApp Cloud API / CRM", "Lead Routing & CRM Sync"],
     icon: Workflow,
   },
 };
@@ -177,7 +177,7 @@ export function GuidesSection() {
               Learn <span className="text-gradient-accent">how to build</span> it yourself — or hire us to ship it.
             </h2>
             <p className="mt-4 text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
-              Free, step-by-step playbooks for building a website, automating your business, running AI ads, and launching an AI app in 2026 — with real pricing, tools, and launch checklists. Includes India website costs and AI chatbot vs n8n WhatsApp automation.
+              Free, step-by-step playbooks for building a website, automating your business, running performance ads, and launching a mobile app in 2026 — with real pricing, tools, and launch checklists. Includes India website costs and AI chatbot vs n8n WhatsApp automation.
             </p>
           </div>
           <RouterLink
@@ -266,7 +266,7 @@ export function ProjectBriefForm({
     .join("\n");
 
   const whatsappHref = `https://wa.me/${STUDIO_INFO.whatsappNumber}?text=${encodeURIComponent(briefText)}`;
-  const emailSubject = encodeURIComponent(`[Project Inquiry] ${selected.shortLabel} — The Ruins AI`);
+  const emailSubject = encodeURIComponent(`[Project Inquiry] ${selected.shortLabel} — THERUINS`);
   const emailHref = `mailto:${STUDIO_INFO.email}?subject=${emailSubject}&body=${encodeURIComponent(briefText)}`;
 
   const handleCopy = async () => {

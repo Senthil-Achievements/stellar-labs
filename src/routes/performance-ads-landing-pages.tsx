@@ -104,6 +104,12 @@ const CONFIG: PillarConfig = {
   ],
   related: [
     {
+      label: "Global Performance Ads & Landing Pages",
+      to: "/performance-ads",
+      description:
+        "International performance marketing for brands targeting customers in the US, UK, Canada, Australia, UAE, Singapore, Europe and beyond.",
+    },
+    {
       label: "Ads & Growth Funnel Engineering",
       to: "/services/ai-ads",
       description:

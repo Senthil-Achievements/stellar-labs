@@ -3,8 +3,8 @@
   "serverInfo": {
     "name": "theruins-ai",
     "version": "1.0.0",
-    "title": "The Ruins AI Studio MCP Server",
-    "description": "Model Context Protocol server for The Ruins AI (theruins.in). Enables AI agents to discover software engineering services, inspect architecture specs, and book strategy sessions."
+    "title": "THERUINS Studio MCP Server",
+    "description": "Model Context Protocol server for THERUINS (theruins.in). Enables AI agents to discover websites, app development, performance ads and business automation services, inspect verified client work, and book discovery calls."
   },
   "name": "theruins-ai",
   "version": "1.0.0",
@@ -34,7 +34,7 @@
     },
     {
       "name": "book_strategy_call",
-      "description": "Schedules a 30-minute technical roadmap call with The Ruins AI senior software engineers.",
+      "description": "Schedules a 30-minute discovery call with the THERUINS team.",
       "inputSchema": {
         "type": "object",
         "properties": {

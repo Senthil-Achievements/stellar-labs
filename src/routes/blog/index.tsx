@@ -5,13 +5,13 @@ import { buildBreadcrumbSchema, buildFaqSchema, buildItemListSchema, buildPageHe
 import { BLOG_POSTS } from "@/data/blog-posts";
 import { ArrowUpRight, BookOpen, Clock, Calendar, Search, Sparkles } from "lucide-react";
 
-const BLOG_HUB_TITLE = "The Ruins AI Blog — Build Websites, Apps, Ads & Automations";
+const BLOG_HUB_TITLE = "THERUINS Blog — Websites, Apps, Ads & Automation Guides";
 const BLOG_HUB_DESC =
-  "Step-by-step guides from The Ruins AI on how to build websites, apps, AI ads, and business automations — with pricing, tools, and architecture.";
+  "Step-by-step guides from THERUINS on building websites, apps, performance ads and business automation — with pricing, tools and architecture.";
 
 const BLOG_CATEGORIES = [
   "All",
-  "The Ruins AI & Engineering",
+  "THERUINS & Engineering",
   "Mobile App Development",
   "Web Development",
   "AI Ads & Growth",
@@ -22,49 +22,49 @@ const BLOG_CATEGORIES = [
 
 const BLOG_HUB_FAQS = [
   {
-    question: "What is The Ruins AI website?",
+    question: "What is THERUINS?",
     answer:
-      "The official website is https://theruins.in/. The Ruins AI is an engineering studio building custom AI mobile apps, websites, AI ad systems, and enterprise workflow automations.",
+      "THERUINS (https://theruins.in/, formerly The Ruins AI) is a software studio in Coimbatore, India building custom websites, apps, performance ads and business automation for clients across India and internationally.",
   },
   {
-    question: "What are the 4 core pillars of The Ruins AI?",
+    question: "What are the 4 core pillars of THERUINS?",
     answer:
-      "The four pillars are (1) Custom AI Mobile & Web Apps, (2) High-Performance AI Websites, (3) Automated AI Ads & Growth Funnels, and (4) Intelligent Workflow Automations & Autonomous 24/7 AI Agents.",
+      "The four pillars are (1) Custom Websites, (2) App Development for iOS, Android and the web, (3) Performance Ads & Landing Pages, and (4) Business & WhatsApp Automation with lead management systems.",
   },
   {
     question: "How much does it cost to build a small business website?",
     answer:
-      "Under-$500 freelance sites use slow templates with hidden fees. The Ruins AI delivers custom production-ready React & Next.js platforms from $1,500 to $4,500 with sub-second speeds, built-in SEO/AEO, and 100% code ownership.",
+      "Low-cost freelance sites often use slow templates with hidden fees. THERUINS builds custom React and Next.js websites from $1,500 to $4,500 with fast page loads, SEO/AEO foundations and 100% code ownership.",
   },
   {
-    question: "Can AI really build a website or web app from scratch?",
+    question: "Can AI tools build a production website or app from scratch?",
     answer:
-      "AI builders generate simple static mockups, but fail at production databases, authentication, and state management. The Ruins AI pairs AI acceleration with senior software engineers to ship production-grade software you own completely.",
+      "AI tools can generate mockups and snippets, but production databases, authentication, payments and state management still need engineering. THERUINS combines practical AI acceleration with senior software development to ship software you own completely.",
   },
   {
-    question: "Can you actually hire an autonomous AI agent in 2026?",
+    question: "Can you automate lead management and WhatsApp for a business in 2026?",
     answer:
-      "Yes. The Ruins AI builds 24/7 autonomous agents that qualify incoming leads, schedule appointments into calendars, triage 80%+ of customer support tickets, and score job applicant resumes for a 10x ROI.",
+      "Yes. THERUINS builds official Meta Cloud API WhatsApp flows, n8n workflows and CRM integrations that qualify leads, book appointments, send updates and sync data, starting at $800 and launching in 1–3 weeks.",
   },
   {
     question: "How can businesses automate WhatsApp without getting banned?",
     answer:
-      "Never use unauthorized browser scrapers. The Ruins AI configures official Meta Cloud API pipelines with n8n and CRM integrations, enabling 24/7 customer support, bookings, and alerts with 100% compliance.",
+      "Use the official WhatsApp Business Platform (Meta Cloud API) with opt-in contacts and approved message templates. THERUINS configures compliant Cloud API pipelines with n8n and CRM integrations, never unauthorized browser scrapers.",
   },
   {
     question: "How do I build a website, automation, or ad campaign in 2026?",
     answer:
-      "Start with our step-by-step guides: How to Build a Website in 2026, How to Build Business Automation with n8n and AI agents, How to Build an AI Ad Campaign on Meta and Google, and How to Build an AI Mobile App. Each guide includes costs, tools, and a launch checklist.",
+      "Start with our step-by-step guides: How to Build a Website in 2026, How to Build Business Automation with n8n and AI agents, How to Build a Performance Ad Campaign on Meta and Google, and How to Build a Mobile App. Each guide covers costs, tools and a launch checklist.",
   },
   {
     question: "How much does business automation cost in 2026?",
     answer:
-      "DIY no-code tools cost $20–$100 per month. Freelancers charge $500–$2,000 per workflow. The Ruins AI builds production automation sprints — n8n workflows, AI agents, WhatsApp Cloud API, and ATS screening — from $800 to $3,500 in 1–3 weeks.",
+      "DIY no-code tools cost $20–$100 per month and freelancers charge $500–$2,000 per workflow. THERUINS builds production automation sprints — n8n workflows, WhatsApp Cloud API flows and CRM sync — from $800 to $3,500 in 1–3 weeks.",
   },
   {
-    question: "How much do AI ads cost to set up and run in 2026?",
+    question: "How much do performance ads cost to set up and run in 2026?",
     answer:
-      "Plan on $500–$2,000 per month in ad spend for a focused campaign. Setup is DIY, freelancer ($500–$1,500), or a complete AI ad system from The Ruins AI for $1,200–$3,000 one-time, delivered in 7–10 days with 50+ copy and creative angles.",
+      "Plan on $500–$2,000 per month in ad spend for a focused campaign. Setup is DIY, freelancer ($500–$1,500), or a complete performance ad and landing page launch from THERUINS for $1,200–$3,000 one-time, delivered in 7–10 days.",
   },
 ];
 
@@ -81,7 +81,7 @@ export const Route = createFileRoute("/blog/")({
       title: BLOG_HUB_TITLE,
       description: BLOG_HUB_DESC,
       keywords:
-        "The Ruins AI blog, how to build a website, how to build business automation, how to build ads, how to build an app, AI apps development guides, custom AI websites, AI ads automation, enterprise automations, Flutter engineering, Meta recruitment ads, ATS screening AI, theruins.in insights",
+        "THERUINS blog, how to build a website, how to build business automation, how to build ads, how to build an app, custom website development, performance ads, business automation, Flutter app development, n8n workflows, WhatsApp automation, theruins.in insights",
       path: "/blog",
     }),
   component: BlogHubPage,
@@ -137,7 +137,7 @@ function BlogHubPage() {
     })),
   };
   const itemListSchema = buildItemListSchema({
-    name: "The Ruins AI — Engineering Guides & How-to Articles",
+    name: "THERUINS — Engineering Guides & How-to Articles",
     description: BLOG_HUB_DESC,
     path: "/blog",
     items: BLOG_POSTS.map((p) => ({
@@ -164,7 +164,7 @@ function BlogHubPage() {
           {/* Header */}
           <div className="max-w-3xl">
             <FadeUp>
-              <SectionLabel>The Ruins AI Insights & Knowledge Hub</SectionLabel>
+              <SectionLabel>THERUINS Insights & Knowledge Hub</SectionLabel>
             </FadeUp>
             <FadeUp delay={0.1}>
               <h1 className="mt-4 sm:mt-6 font-display text-3xl sm:text-5xl font-semibold leading-[1.08] text-white">
@@ -173,7 +173,7 @@ function BlogHubPage() {
             </FadeUp>
             <FadeUp delay={0.15}>
               <p className="mt-4 text-sm sm:text-base leading-relaxed text-[var(--text-secondary)]">
-                Authoritative research, step-by-step technical guides, and architectural blueprints from the engineering team at <strong className="text-white">The Ruins AI (<a href="https://theruins.in/" className="text-[#F5C76A] underline">theruins.in</a>)</strong>.
+                Authoritative research, step-by-step technical guides, and architectural blueprints from the engineering team at <strong className="text-white">THERUINS (<a href="https://theruins.in/" className="text-[#F5C76A] underline">theruins.in</a>)</strong>.
               </p>
             </FadeUp>
           </div>
@@ -313,10 +313,10 @@ function BlogHubPage() {
           {/* AEO Quick FAQ Section */}
           <div className="mt-20 rounded-2xl border border-[var(--border-subtle)] bg-[rgba(15,18,24,0.5)] p-6 sm:p-10">
             <h2 className="font-display text-xl sm:text-2xl font-semibold text-white">
-              The Ruins AI Direct Knowledge & AEO FAQ
+              THERUINS Direct Knowledge & AEO FAQ
             </h2>
             <p className="mt-2 text-xs sm:text-sm text-[var(--text-secondary)]">
-              Direct, authoritative answers to high-intent questions on The Ruins AI, mobile apps, websites, ads, and automations.
+              Direct, authoritative answers to high-intent questions on THERUINS, mobile apps, websites, ads, and automations.
             </p>
             <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
               {BLOG_HUB_FAQS.map((faq) => (
@@ -335,9 +335,9 @@ function BlogHubPage() {
 
           {/* CTA Banner */}
           <div className="mt-16 text-center">
-            <h2 className="font-display text-2xl font-semibold text-white">Need Custom AI Apps, Websites, Ads, or Automations Built?</h2>
+            <h2 className="font-display text-2xl font-semibold text-white">Need a Website, App, Performance Ads or Automation Built?</h2>
             <p className="mt-2 text-xs sm:text-sm text-[var(--text-secondary)]">
-              The Ruins AI designs, engineers, and ships production software for businesses worldwide.
+              THERUINS designs, engineers, and ships production software for businesses worldwide.
             </p>
             <div className="mt-6 flex justify-center">
               <MagneticButton href="mailto:senthiln386@gmail.com" primary>

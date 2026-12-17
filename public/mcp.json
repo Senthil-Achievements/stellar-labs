@@ -1,13 +1,13 @@
 {
   "$schema": "https://modelcontextprotocol.io/schema/server-card.json",
   "name": "theruins-ai",
-  "title": "The Ruins AI Studio MCP Server",
-  "description": "Model Context Protocol server for The Ruins AI (theruins.in). Enables AI agents to discover software engineering services, query architecture specs, inspect case studies, and book strategy sessions.",
+  "title": "THERUINS Studio MCP Server",
+  "description": "Model Context Protocol server for THERUINS (theruins.in). Enables AI agents to discover websites, app development, performance ads and business automation services, inspect verified client work, and book discovery calls.",
   "version": "1.0.0",
   "homepage": "https://theruins.in",
   "repository": "https://github.com/Senthil-Achievements/stellar-labs",
   "author": {
-    "name": "The Ruins AI",
+    "name": "THERUINS",
     "email": "senthiln386@gmail.com",
     "url": "https://theruins.in"
   },
@@ -23,7 +23,7 @@
   "tools": [
     {
       "name": "get_services_catalog",
-      "description": "Returns the full scope of engineering services: Flutter mobile apps, Next.js web development, automated Meta/Google AI ads, and enterprise automations.",
+      "description": "Returns the full scope of services: custom websites, iOS/Android and web apps, performance ads and landing pages, and business/WhatsApp automation.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -37,7 +37,7 @@
     },
     {
       "name": "get_case_studies",
-      "description": "Retrieves verified case studies including Faculty Mark Register, ResumeScan, and Vastra & Co.",
+      "description": "Retrieves verified live client work including Sweet Golden Giving and CitizenShift.",
       "inputSchema": {
         "type": "object",
         "properties": {}
@@ -45,7 +45,7 @@
     },
     {
       "name": "book_strategy_call",
-      "description": "Schedules a 30-minute technical roadmap call with The Ruins AI senior software engineers.",
+      "description": "Schedules a 30-minute discovery call with the THERUINS team.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -62,7 +62,7 @@
     {
       "uri": "theruins://entity/factsheet",
       "name": "Official Entity Factsheet",
-      "description": "Authoritative entity and knowledge ground-truth for The Ruins AI",
+      "description": "Authoritative entity and knowledge ground-truth for THERUINS",
       "mimeType": "application/json"
     },
     {

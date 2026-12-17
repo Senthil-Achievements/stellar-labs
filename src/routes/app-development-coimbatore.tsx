@@ -104,6 +104,12 @@ const CONFIG: PillarConfig = {
   ],
   related: [
     {
+      label: "Global App Development (US, UK, UAE & Worldwide)",
+      to: "/app-development",
+      description:
+        "International version of this service for startups and businesses in the US, UK, Canada, Australia, UAE, Singapore, Europe and worldwide.",
+    },
+    {
       label: "Mobile & SaaS App Engineering",
       to: "/services/ai-mobile-apps",
       description:

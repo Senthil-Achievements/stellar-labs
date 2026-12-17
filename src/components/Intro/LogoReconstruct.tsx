@@ -363,7 +363,7 @@ const LogoReconstruct = forwardRef<LogoDustHandle, LogoReconstructProps>(
                 viewBox={logoData.viewBox}
                 fill="none"
                 role="img"
-                aria-label="The Ruins AI logo"
+                aria-label="THERUINS logo"
               >
                 <defs>
                   <linearGradient id={`metal-${gradId}`} x1="0%" y1="0%" x2="100%" y2="80%">

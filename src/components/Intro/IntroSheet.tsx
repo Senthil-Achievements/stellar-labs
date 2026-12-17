@@ -42,7 +42,7 @@ export default function IntroSheet() {
         backgroundColor: INTRO_CONFIG.colors.bgDeep,
       }}
       role="region"
-      aria-label="The Ruins AI intro sequence"
+      aria-label="THERUINS intro sequence"
     >
       {/* Purely invisible path geometry for MotionPathPlugin & torn-edge sampling */}
       <svg

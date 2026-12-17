@@ -1,49 +1,49 @@
 {
   "$schema": "https://agentskills.org/schema/v1.json",
   "name": "theruins-ai-skills",
-  "title": "The Ruins AI Agent Skills Index",
-  "description": "Exposes standardized agent skills and tool capabilities provided by The Ruins AI studio (theruins.in).",
+  "title": "THERUINS Agent Skills Index",
+  "description": "Standardized agent skills and tool capabilities provided by THERUINS (theruins.in) for websites, app development, performance ads and business automation.",
   "version": "1.0.0",
   "skills": [
     {
-      "id": "consult-ai-apps",
-      "name": "Consult AI Apps",
-      "description": "Review custom mobile app architectures (iOS/Android with Flutter), LLM vector integrations, and offline inference capabilities.",
+      "id": "consult-app-development",
+      "name": "Consult App Development",
+      "description": "Scope custom iOS, Android and web apps (Flutter, React, Next.js), APIs, payments, dashboards and store launch for international teams.",
       "category": "engineering",
-      "endpoint": "https://theruins.in/services/ai-mobile-apps",
+      "endpoint": "https://theruins.in/app-development",
       "input": {
         "platform": "ios | android | cross-platform",
         "features": "array of strings"
       }
     },
     {
-      "id": "consult-ai-websites",
-      "name": "Consult AI Websites",
-      "description": "Audit web platforms for sub-second Core Web Vitals, conversion engineering, and Next.js / React 19 architecture.",
+      "id": "consult-website-development",
+      "name": "Consult Website Development",
+      "description": "Scope custom websites, e-commerce stores and React/Next.js web platforms with SEO, conversion and lead capture.",
       "category": "engineering",
-      "endpoint": "https://theruins.in/services/ai-websites",
+      "endpoint": "https://theruins.in/website-development",
       "input": {
         "url": "string"
       }
     },
     {
-      "id": "consult-ai-ads",
-      "name": "Consult AI Ads & Creative Scaling",
-      "description": "Explore autonomous multi-angle ad copywriting and dynamic Meta/Google creative generation.",
+      "id": "consult-performance-ads",
+      "name": "Consult Performance Ads & Landing Pages",
+      "description": "Plan Meta and Google ad campaigns, landing pages, offer strategy, conversion tracking and lead follow-up.",
       "category": "marketing",
-      "endpoint": "https://theruins.in/services/ai-ads"
+      "endpoint": "https://theruins.in/performance-ads"
     },
     {
-      "id": "consult-workflow-automations",
-      "name": "Consult Workflow Automations & AI Agents",
-      "description": "Design 24/7 autonomous agents, ATS candidate screening pipelines, and WhatsApp Meta Cloud API integrations.",
+      "id": "consult-business-automation",
+      "name": "Consult Business & WhatsApp Automation",
+      "description": "Design lead management, booking, CRM sync, n8n workflows and official WhatsApp Cloud API automation in client-owned accounts.",
       "category": "automation",
-      "endpoint": "https://theruins.in/services/ai-automations"
+      "endpoint": "https://theruins.in/business-automation"
     },
     {
       "id": "book-discovery-call",
-      "name": "Book Engineering Strategy Call",
-      "description": "Schedule a direct consultation with The Ruins AI engineering team for project estimation and execution roadmaps.",
+      "name": "Book Discovery Call",
+      "description": "Schedule a 30-minute discovery call with THERUINS for project scoping and fixed-price estimation.",
       "category": "scheduling",
       "endpoint": "https://theruins.in/contact"
     },

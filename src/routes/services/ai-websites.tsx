@@ -14,7 +14,7 @@ const PAGE_TITLE = "Custom Websites & Web Platforms — React & Next.js | THERUI
 const PAGE_DESC =
   "THERUINS builds fast, custom React and Next.js websites from $1,500–$4,500 in 2–4 weeks, with SEO, analytics and 100% source-code ownership.";
 const PAGE_KEYWORDS =
-  "I need a website, how to build a website, build AI website, custom website development agency, Next.js web development, React 19 engineering studio, high speed web platforms, SEO AEO GEO website, The Ruins AI websites";
+  "custom website development, React website development, Next.js web development agency, high speed web platforms, SEO AEO GEO website, e-commerce website development, THERUINS websites";
 
 export const Route = createFileRoute("/services/ai-websites")({
   head: () =>
@@ -31,10 +31,10 @@ const WEBSITE_FAQS = [
   {
     question: "I need a custom website built fast — how much does it cost and how long does it take?",
     answer:
-      "At The Ruins AI, production React 19 & Next.js websites range from $1,500 to $4,500 and ship in 2 to 4 weeks. You get sub-second Core Web Vitals, zero template bloat, built-in SEO/GEO/AEO indexing, and 100% source code ownership.",
+      "At THERUINS, production React 19 & Next.js websites range from $1,500 to $4,500 and ship in 2 to 4 weeks. You get sub-second Core Web Vitals, zero template bloat, built-in SEO/GEO/AEO indexing, and 100% source code ownership.",
   },
   {
-    question: "Should I use an AI website builder (Wix/Framer AI) or hire an AI web agency?",
+    question: "Should I use a website builder or hire a custom web development studio?",
     answer:
       "AI site builders generate quick visual mockups but trap you in monthly fees and lack database state, secure auth, custom APIs, and technical SEO/AEO schema graphs. We use AI-assisted workflows paired with senior engineers so you own clean, high-converting production code.",
   },
@@ -84,7 +84,7 @@ function AiWebsitesPage() {
   ];
 
   const serviceSchema = buildServiceSchema({
-    name: "Custom AI Websites & Next.js Platforms",
+    name: "Custom Websites & Web Platforms (React & Next.js)",
     serviceType: "Custom AI Web Development & SEO/GEO Engineering",
     description: PAGE_DESC,
     path: "/services/ai-websites",
@@ -98,7 +98,7 @@ function AiWebsitesPage() {
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
-    { name: "AI Websites", path: "/services/ai-websites" },
+    { name: "Websites & Platforms", path: "/services/ai-websites" },
   ]);
   const webPageSchema = buildWebPageSchema({
     title: PAGE_TITLE,
@@ -118,7 +118,7 @@ function AiWebsitesPage() {
             items={[
               { label: "Home", to: "/" },
               { label: "Services", to: "/services" },
-              { label: "AI Websites" },
+              { label: "Websites & Platforms" },
             ]}
           />
           <RouterLink
@@ -134,10 +134,10 @@ function AiWebsitesPage() {
               <span>Pillar 02 · Web Engineering</span>
             </div>
             <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-              Custom Next.js & AI <span className="text-gradient-accent">Web Development</span>
+              Custom Next.js & <span className="text-gradient-accent">Web Development</span>
             </h1>
             <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
-              We design and code production-grade web applications with zero template bloat, sub-second speed, and built-in AI search engine optimization.
+              We design and code production-grade web applications with zero template bloat, sub-second speed, and built-in SEO, AEO and GEO foundations.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <MagneticButton href="#scope-brief" primary>
@@ -230,7 +230,7 @@ function AiWebsitesPage() {
                 params={{ slug: "how-much-does-an-ai-website-cost-in-india-2026" }}
                 className="font-semibold text-[#F5C76A] underline underline-offset-2 hover:text-white transition-colors"
               >
-                2026 AI website cost guide for India
+                2026 website cost guide for India
               </RouterLink>
               .
             </p>

@@ -14,7 +14,7 @@ const PAGE_TITLE = "Performance Ads & Landing Pages — Meta & Google | THERUINS
 const PAGE_DESC =
   "THERUINS builds Meta and Google performance ad campaigns with high-converting landing pages and tracking — fixed-scope launches from $1,200 in 7–10 days.";
 const PAGE_KEYWORDS =
-  "I need AI ads, how to build ads, how to build an ad campaign, AI ads agency, Meta ads automation, Google ads creative automation, automated ad copywriting, Meta recruitment ads, lower CPA with AI ads, The Ruins AI ads";
+  "performance ads agency, Meta ads agency, Google Ads agency, landing page design, high-converting landing pages, lead generation campaigns, ad funnel development, conversion tracking, THERUINS performance ads";
 
 export const Route = createFileRoute("/services/ai-ads")({
   head: () =>
@@ -29,12 +29,12 @@ export const Route = createFileRoute("/services/ai-ads")({
 
 const ADS_FAQS = [
   {
-    question: "How do The Ruins AI ad systems differ from a regular marketing agency?",
+    question: "How do THERUINS ad systems differ from a regular marketing agency?",
     answer:
       "Traditional agencies sell slow monthly retainers with 2–4 static ads. We engineer complete acquisition infrastructure in 7 to 10 days ($1,200–$3,000): 50+ multi-angle creative variants, Meta CAPI / Google tracking, fast conversion landing pages, and direct CRM webhook routing.",
   },
   {
-    question: "Can AI ads work for hiring and high-volume recruitment?",
+    question: "Can performance ads work for hiring and high-volume recruitment?",
     answer:
       "Yes. Meta (Facebook & Instagram) recruitment funnels paired with automated candidate pre-qualification typically cut cost-per-qualified-applicant compared to passive job boards.",
   },
@@ -84,8 +84,8 @@ function AiAdsPage() {
   ];
 
   const serviceSchema = buildServiceSchema({
-    name: "Meta & Google AI Ads Automation Systems",
-    serviceType: "AI Advertising Creative & Growth Funnel Engineering",
+    name: "Meta & Google Performance Ad Systems",
+    serviceType: "Performance Advertising, Landing Pages & Growth Funnel Engineering",
     description: PAGE_DESC,
     path: "/services/ai-ads",
     priceLow: "1200",
@@ -98,7 +98,7 @@ function AiAdsPage() {
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
-    { name: "AI Ads", path: "/services/ai-ads" },
+    { name: "Performance Ads", path: "/services/ai-ads" },
   ]);
   const webPageSchema = buildWebPageSchema({
     title: PAGE_TITLE,
@@ -118,7 +118,7 @@ function AiAdsPage() {
             items={[
               { label: "Home", to: "/" },
               { label: "Services", to: "/services" },
-              { label: "AI Ads & Funnels" },
+              { label: "Performance Ads & Funnels" },
             ]}
           />
           <RouterLink
@@ -134,10 +134,10 @@ function AiAdsPage() {
               <span>Pillar 03 · Ads & Growth</span>
             </div>
             <h1 className="mt-4 font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-white">
-              Meta & Google AI <span className="text-gradient-accent">Ads Automation</span>
+              Meta & Google Performance <span className="text-gradient-accent">Ads &amp; Landing Pages</span>
             </h1>
             <p className="mt-5 text-sm sm:text-base md:text-lg leading-relaxed text-[var(--text-secondary)]">
-              Stop burning budget on slow agency retainers. We deploy automated creative generation systems, psychological copywriting funnels, and high-ROI recruitment campaigns.
+              Stop burning budget on slow retainers. We build Meta and Google performance campaigns, high-converting landing pages, creative testing and lead follow-up for measurable results.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <MagneticButton href="#scope-brief" primary>
@@ -153,7 +153,7 @@ function AiAdsPage() {
             <FadeUp>
               <SectionLabel>System Capabilities</SectionLabel>
               <h2 className="mt-3 font-display text-2xl sm:text-4xl font-semibold text-white">
-                How our AI ad engines outperform traditional agencies
+                How our performance ad systems outperform traditional agencies
               </h2>
             </FadeUp>
 
@@ -228,7 +228,7 @@ function AiAdsPage() {
           </div>
 
           <DirectAnswersBlock
-            title="AI Ads & Growth Funnel FAQ (AEO)"
+            title="Performance Ads & Growth Funnel FAQ (AEO)"
             subtitle="Direct answers on Meta/Google AI creative systems, CAPI tracking, and turnaround speed."
             faqs={ADS_FAQS}
           />

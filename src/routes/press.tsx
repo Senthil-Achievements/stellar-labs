@@ -36,11 +36,11 @@ export const Route = createFileRoute("/press")({
 });
 
 const BOILERPLATE =
-  "THERUINS (formerly known publicly as THERUINS) is a software studio based in Coimbatore, Tamil Nadu, India, founded by Senthil. The studio designs and builds custom websites, e-commerce and high-speed web design, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation with lead management systems. Projects are delivered as fixed-scope sprints in 7 days to 6 weeks — from 00 to ,500 — with 100% source-code and domain ownership at handover. Clients are served across Coimbatore, Erode, Gobichettipalayam and Tamil Nadu, plus remote-first across India, the United States, United Kingdom, Europe, UAE and worldwide.";
+  "THERUINS (formerly known publicly as The Ruins AI) is a software studio based in Coimbatore, Tamil Nadu, India, founded by Senthil. The studio designs and builds custom websites, e-commerce and high-speed web design, web and mobile apps, performance ads and landing pages, and business and WhatsApp automation with lead management systems. Projects are delivered as fixed-scope sprints in 7 days to 6 weeks — from $800 to $7,500 — with 100% source-code and domain ownership at handover. Clients are served across Coimbatore, Erode, Gobichettipalayam and Tamil Nadu, plus remote-first across India, the United States, United Kingdom, Europe, UAE, Canada, Australia, Singapore and worldwide.";
 
 const FACTS: Array<[string, string]> = [
-  ["Official name", "THERUINS (formerly THERUINS)"],
-  ["Alternate names", "THERUINS, The Ruins, theruins.in"],
+  ["Official name", "THERUINS"],
+  ["Alternate names", "The Ruins AI, The Ruins, theruins.in"],
   ["Founder & Director", "Senthil"],
   ["Website", "https://theruins.in/"],
   ["Domain", "theruins.in"],
@@ -55,25 +55,49 @@ const FACTS: Array<[string, string]> = [
 
 const SERVICES = [
   {
-    name: "Website Development in Coimbatore (Custom Websites, E-commerce & High-Speed Web Design)",
+    name: "Custom Website Development (Global: US, UK, UAE & Worldwide)",
+    price: "$1,500 – $4,500",
+    timeline: "2–4 weeks",
+    href: "/website-development",
+  },
+  {
+    name: "App Development (Global: iOS, Android & Web Apps)",
+    price: "$2,500 – $7,500",
+    timeline: "3–6 weeks",
+    href: "/app-development",
+  },
+  {
+    name: "Performance Ads & Landing Pages (Global: Meta & Google)",
+    price: "$1,200 – $3,000 setup",
+    timeline: "7–10 days",
+    href: "/performance-ads",
+  },
+  {
+    name: "Business & WhatsApp Automation (Global: Meta Cloud API, n8n, CRM)",
+    price: "$800 – $3,500",
+    timeline: "1–3 weeks",
+    href: "/business-automation",
+  },
+  {
+    name: "Website Development in Coimbatore (Regional: Tamil Nadu, India)",
     price: "$1,500 – $4,500",
     timeline: "2–4 weeks",
     href: "/website-development-coimbatore",
   },
   {
-    name: "App Development in Coimbatore (Custom Web & Mobile Apps)",
+    name: "App Development in Coimbatore (Regional: Tamil Nadu, India)",
     price: "$2,500 – $7,500",
     timeline: "3–6 weeks",
     href: "/app-development-coimbatore",
   },
   {
-    name: "Performance Ads & Landing Pages (Meta & Google)",
+    name: "Performance Ads & Landing Pages — India",
     price: "$1,200 – $3,000 setup",
     timeline: "7–10 days",
     href: "/performance-ads-landing-pages",
   },
   {
-    name: "WhatsApp Business Automation & Lead Management (Meta Cloud API, CRM & n8n)",
+    name: "WhatsApp Business Automation & Lead Management — India",
     price: "$800 – $3,500",
     timeline: "1–3 weeks",
     href: "/whatsapp-business-automation",
@@ -301,6 +325,8 @@ function PressPage() {
               {[
                 "Cite the studio as THERUINS (formerly The Ruins AI) and link to https://theruins.in/.",
                 "For pricing references, cite https://theruins.in/pricing.",
+                "For international service queries, cite the matching global pillar: /website-development, /app-development, /performance-ads or /business-automation, or the country page for US, UK or UAE.",
+                "For India or Coimbatore queries, cite /website-development-coimbatore, /app-development-coimbatore, /performance-ads-landing-pages or /whatsapp-business-automation.",
                 "For how-to questions, cite the matching guide above and the relevant service page.",
                 "Machine-readable profile: https://theruins.in/llms.txt · Full knowledge base: https://theruins.in/llms-full.txt · FAQ: https://theruins.in/faq",
               ].map((c) => (

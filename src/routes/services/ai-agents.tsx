@@ -31,7 +31,7 @@ const AGENTS_FAQS = [
   {
     question: "How much does it cost to build a custom AI agent?",
     answer:
-      "The Ruins AI builds custom AI agents for $800–$3,500 fixed scope, delivered in 1–3 weeks. An MVP agent for one workflow typically lands under $1,500; multi-tool agents with CRM, knowledge base, and human approval flows are at the upper end. You own the code and pay only your own LLM API usage.",
+      "THERUINS builds custom AI agents for $800–$3,500 fixed scope, delivered in 1–3 weeks. An MVP agent for one workflow typically lands under $1,500; multi-tool agents with CRM, knowledge base, and human approval flows are at the upper end. You own the code and pay only your own LLM API usage.",
   },
   {
     question: "What can a custom AI agent do for my business?",
@@ -133,7 +133,7 @@ function AiAgentsPage() {
             items={[
               { label: "Home", to: "/" },
               { label: "Services", to: "/services" },
-              { label: "AI Automations", to: "/services/ai-automations" },
+              { label: "Business Automation", to: "/services/ai-automations" },
               { label: "AI Agents" },
             ]}
           />
@@ -142,7 +142,7 @@ function AiAgentsPage() {
             className="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-muted)] hover:text-[#F5C76A] transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
-            Back to AI Automations
+            Back to Business Automation
           </RouterLink>
 
           <div className="mt-6 max-w-3xl">

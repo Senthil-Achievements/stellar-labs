@@ -104,6 +104,12 @@ const CONFIG: PillarConfig = {
   ],
   related: [
     {
+      label: "Global Business & WhatsApp Automation",
+      to: "/business-automation",
+      description:
+        "International business automation for teams in the US, UK, Canada, Australia, UAE, Singapore, Europe and worldwide.",
+    },
+    {
       label: "WhatsApp Cloud API Engineering",
       to: "/services/whatsapp-automation",
       description:
