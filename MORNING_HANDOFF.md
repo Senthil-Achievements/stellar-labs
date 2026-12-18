@@ -246,3 +246,25 @@ Asked Gemini to review everything done; it returned 5 priorities which we treate
 
 - Chrome has two profiles: **Profile 1** (window `2492068`, `senthiln386@gmail.com`) used for Gemini, GSC, Bing WMT and IndexNow-related checks; **Default / "Summa (P.)"** window (`132476`, `summapa605@gmail.com`) used for GBP and Bing Places. The two windows are both part of pid 4180 and are toggled via `SetForegroundWindow`. Click/type helper scripts used during this pass live in the session `tmp/` folder (not committed): `click.ps1`, `keys.ps1`, `scroll.ps1`, `inspect.ps1`, `gsc-do.ps1`, `navigate.ps1`, `screen.ps1`.
 - The Search-embedded GBP "Edit profile" panel does not respond to wheel/keyboard scroll; reaching rows below the fold required Tab traversal. Hovering a row reveals its pencil edit icon at the right edge of the card.
+
+---
+
+## 7. AI Chat Assistant (added later the same day)
+
+### 7.1 What shipped (main commit `db95aac`, live)
+
+| Item | Detail |
+| --- | --- |
+| Widget | `src/components/ChatWidget.tsx` — floating gold launcher bottom-right, dark glass panel, header ("THERUINS Assistant · Online · instant answers"), `role="dialog"` with `aria-labelledby`, `role="log" aria-live="polite"` message list, quick-reply chips, streaming assistant bubbles with safe markdown rendering (`**bold**`, `[label](url)`, bare URLs, bullet lists), composer with Enter-to-send / Shift+Enter newline, "New chat" reset, Escape-to-close + focus return, `sessionStorage` persistence (`theruins-chat-v1`), mobile bottom-sheet layout, `data-streaming` attribute for state. Mounted globally in `SiteChrome` (`src/components/Portfolio.tsx`) after `<Footer />`. |
+| API | `POST /api/chat` handled in `src/server.ts` → `src/lib/chat-handler.ts` (before agent endpoints). Accepts `{ messages: [{role:"user"\|"assistant", content}], stream?: boolean }`; returns SSE `data: {"delta":"…"}` … `data: [DONE]` (or `{reply, source}` JSON when `stream:false`). `OPTIONS` 204, non-POST 405, invalid body 400, >64 KB 413, rate limit 429 with `Retry-After`. |
+| LLM | OpenAI-compatible streaming via TokenRouter (`CHAT_API_BASE_URL` default `https://api.tokenrouter.com/v1`, `CHAT_MODEL` default `deepseek/deepseek-v4.1-flash-1214-free`, server-side `CHAT_API_KEY`). Env vars were added to the Vercel project `stellar-labs` for **Production, Preview and Development**. Key never reaches the browser and is not committed. |
+| Knowledge + guardrails | `src/lib/chat-knowledge.ts` — `CHAT_SYSTEM_PROMPT` (facts only: service ranges, timelines, process, verified work, contact; no #1 ranking/AI-recommendation guarantees; never "AI agency") and `LOCAL_KB` with 30 keyword-scored answers. When no key is configured or upstream fails, the handler streams the curated local answer + a note pointing to WhatsApp, so the widget always works. |
+| Abuse controls | In-memory per-IP limit 25 requests / 10 minutes, message count ≤16, message length ≤2,000 chars, total ≤8,000 chars. |
+| Docs | README "AI chat assistant" section + project structure updated. |
+
+### 7.2 Verification
+
+- Local build (`npm run build`) **PASS**; `npx eslint` clean on all new/changed files; `npx tsc --noEmit` shows no errors in the new files (pre-existing errors remain in unrelated routes).
+- Local preview (`srvx` on 4174 with env key): `POST /api/chat` streamed an LLM answer; Playwright e2e passed (launcher → dialog → quick reply "Website pricing" → reply → typed "Do you build apps?" → reply → Esc closes).
+- Fallback preview (4175 without key): SSE + JSON responses from `LOCAL_KB`; validation 400, GET 405, OPTIONS 204; rate limit returned 429 after the 25-request budget; Playwright e2e passed and follow-up "Do you build apps?" correctly returned the app answer after a "Website pricing" turn.
+- Live production after push (`db95aac`): homepage HTML includes the launcher (`Open THERUINS chat assistant`); `POST https://theruins.in/api/chat` streams an LLM reply (env var active); GET 405 and empty-messages 400 confirmed; live Playwright e2e passed (`E2E OK`).
