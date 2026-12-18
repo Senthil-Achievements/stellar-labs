@@ -3,6 +3,7 @@ import "./lib/error-capture";
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 import { handleAgentRequest, RFC_8288_LINK_HEADER } from "./lib/agent-endpoints";
+import { handleChatRequest } from "./lib/chat-handler";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -48,6 +49,12 @@ function isH3SwallowedErrorBody(body: string): boolean {
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      // 0. AI chat assistant endpoint (POST /api/chat)
+      const chatResponse = await handleChatRequest(request);
+      if (chatResponse) {
+        return chatResponse;
+      }
+
       // 1. Intercept AI agent endpoints & content negotiation (Accept: text/markdown)
       const agentResponse = handleAgentRequest(request);
       if (agentResponse) {
