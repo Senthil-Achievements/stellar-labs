@@ -72,6 +72,7 @@ import IntroSheet from "./Intro/IntroSheet";
 import ThemeToggle from "./ThemeToggle";
 import CoverflowCarousel from "./CoverflowCarousel";
 import { GuidesSection, ProjectBriefForm } from "./GrowthBlocks";
+import { ChatWidget } from "./ChatWidget";
 import { useIsMobile } from "@/hooks/use-mobile";
 
 /* ============================================================
@@ -2487,6 +2488,7 @@ export function SiteChrome({
         </div>
       </main>
       <Footer />
+      <ChatWidget />
     </div>
   );
 }

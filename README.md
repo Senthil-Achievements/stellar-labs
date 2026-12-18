@@ -80,6 +80,16 @@ This repository is engineered to be found — and cited — by Google, Bing, AI 
 - **AI / agent discovery:** `llms.txt`, `llms-full.txt`, `press-kit.md`, `robots.txt` with explicit AI crawler allowances and content signals, RFC 8288 `Link` headers, Markdown content negotiation (`Accept: text/markdown`), MCP server card, agent skills index, OAuth discovery metadata under `/.well-known/`, and IndexNow submission for faster Bing/Copilot indexing.
 - **Search experience (SXO):** mobile-first responsive layout, skip link, semantic landmarks, breadcrumbs, table of contents, related guides, contextual service CTAs, accessible 404 with recovery links, RSS feed, sitemap (`public/sitemap.xml`), and fast sub-second SSR.
 
+## AI chat assistant
+
+A floating chat widget (`src/components/ChatWidget.tsx`) is mounted globally in `SiteChrome` and talks to `POST /api/chat` (handled in `src/server.ts` → `src/lib/chat-handler.ts`).
+
+- **LLM answers (streaming):** any OpenAI-compatible chat-completions endpoint can be used through server-side env vars (never sent to the browser): `CHAT_API_KEY` (required for LLM answers), `CHAT_API_BASE_URL` (default `https://api.tokenrouter.com/v1`), `CHAT_MODEL` (default `deepseek/deepseek-v4.1-flash-1214-free`). These are set in the Vercel project for Production, Preview and Development (set locally with `CHAT_API_KEY=... npm run dev`).
+- **Always-on fallback:** if no key is configured or the upstream API errors, the endpoint streams a curated answer from `src/lib/chat-knowledge.ts` (`LOCAL_KB`) with a note pointing to WhatsApp. Nothing is invented.
+- **Guardrails:** the system prompt and knowledge base restrict answers to THERUINS facts (services, pricing ranges, timelines, process, verified client work, contact), refuse #1-ranking or AI-recommendation guarantees, and forbid "AI agency" positioning.
+- **Abuse controls:** per-IP in-memory rate limit (25 requests / 10 minutes), 64 KB body cap, ≤16 turns and ≤2,000 characters per message.
+- **API contract:** `POST /api/chat` accepts `{ "messages": [{ "role": "user" | "assistant", "content": "…" }], "stream": true }` and returns Server-Sent Events (`data: {"delta":"…"}` … `data: [DONE]`) — or JSON `{ "reply": "…", "source": "llm" | "knowledge-base" }` when `stream: false`. `OPTIONS` → 204, non-POST → 405, invalid body → 400, rate limit → 429.
+
 ## Local development
 
 ```bash
@@ -95,10 +105,13 @@ npm run format   # prettier
 ```text
 src/
   routes/                # /, /services/* (+ whatsapp/n8n/ai-agents), /blog/*, /locations/*, /pricing, /faq, /press, /about, /work, /process, /contact
-  components/            # Portfolio (home stack), GrowthBlocks, BrandMark, Intro, UI chrome
+  components/            # Portfolio (home stack), GrowthBlocks, ChatWidget, BrandMark, Intro, UI chrome
   data/blog-posts.ts     # 32 blog posts: content, FAQs, HowTo steps, meta fields
   lib/seo.ts             # SITE_URL, buildPageHead, JSON-LD builders
   lib/agent-endpoints.ts # llms.txt / markdown negotiation / MCP / OAuth endpoints
+  lib/chat-knowledge.ts  # Chat system prompt, knowledge base and local fallback engine
+  lib/chat-handler.ts    # POST /api/chat: validation, rate limit, LLM streaming, fallback
+  server.ts              # Server entry: /api/chat + agent endpoints + SSR
 docs/                    # public-presence-playbook, backlink-strategy, GBP & local citation guides
 public/
   llms.txt, llms-full.txt, press-kit.md, feed.xml, sitemap.xml, robots.txt
