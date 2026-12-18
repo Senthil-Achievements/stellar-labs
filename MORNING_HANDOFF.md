@@ -2,7 +2,7 @@
 
 **Mission:** SEO / AEO / GEO / AIO / SXO upgrade for `https://theruins.in` and its external entity footprint  
 **Date:** 2026-12-17  
-**Status:** Code shipped, merged to `main`, and live on `https://theruins.in`. Search Console sitemap submission confirmed. Remaining blockers are authenticated dashboard actions, CAPTCHAs, and paid directory tiers — listed below under **Human Action Needed**.
+**Status:** Code shipped, merged to `main`, and live on `https://theruins.in`. Search Console sitemap submission confirmed. International expansion, niche wedge pages, verified case-study pages and IndexNow are live (commit `46e60fc`, 68 sitemap URLs). Second-pass browser work completed: GSC Request Indexing for 9 unindexed URLs, Bing Webmaster sitemap added, GBP primary category set to **Website designer**. Remaining blockers are authenticated dashboard actions, Google sign-in popups, CAPTCHAs, and paid directory tiers — listed below under **Human Action Needed** and **Section 6**.
 
 ---
 
@@ -183,3 +183,66 @@ Priority order:
 ### Closing status
 
 The on-site SEO/AEO/GEO/AIO/SXO foundation is live and verified. The largest remaining upside is human-completed indexing requests, Google Business Profile cleanup, Bing Places sync, and factual directory/list coverage. No fake addresses, reviews, client names, credentials, or rankings were invented.
+
+---
+
+## 6. International Expansion + Gemini Follow-Up (Second Pass)
+
+### 6.1 What shipped (commit `46e60fc`, live)
+
+| Item | Detail |
+| --- | --- |
+| Git | `feat/international-apps-ads-automation` (`03316ac` → merge `7f1edb0`), then `feat/geo-wedge-case-studies` (`5f6a3e1` → merge `46e60fc`) — all pushed to `main` of `Senthil-Achievements/stellar-labs` |
+| Global service pillars | `/website-development`, `/app-development`, `/performance-ads`, `/business-automation` — title 50–60 chars, description 140–155, one H1, 40–55-word direct answer, 5 visible FAQs matched 1:1 to `FAQPage`, Service/WebPage/BreadcrumbList JSON-LD, WhatsApp + Book-a-Call CTAs, fixed-scope pricing ($800–$7,500) |
+| International location pages | `/locations/united-states`, `/locations/united-kingdom`, `/locations/uae-dubai` rewritten using `InternationalLocationPage` (features, 4 global service links, verified client case-study cards, direct answers, FAQ schema, ProjectBriefForm) |
+| Niche wedge pages | `/nonprofit-website-development`, `/whatsapp-automation-for-real-estate-uae`, `/nextjs-website-rebuild-agency`, `/n8n-workflow-automation-agency` (all using `ServicePillarPage` with `ctaNote`) |
+| Verified case studies | `/case-studies/sweet-golden-giving` and `/case-studies/citizenshift` built on new `CaseStudyPage` component (Article + WebPage + BreadcrumbList + FAQPage JSON-LD, verified-facts-only, no traffic/revenue claims) |
+| Discovery surfaces | `public/sitemap.xml` now **68 URLs**; `public/llms.txt` and `public/llms-full.txt` updated with global pillars, wedges, case studies and direct-answer citation lines; `public/press-kit.md`, `public/mcp.json`, `.well-known` payloads and `src/lib/agent-endpoints.ts` markdown handlers updated |
+| Schema | `src/lib/schema.ts` `SERVICE_CATALOG` includes global pillars, wedge pages, local pillars and technical pages; `knowsAbout` adds International Software Delivery / Remote App Development / Remote Performance Marketing. `PROFILE_SAME_AS` unchanged: GitHub + `https://theruins.in/` |
+| IndexNow | `scripts/indexnow-submit.mjs` added (reads sitemap XML, `--dry-run`, `--sitemap URL`). Key file `https://theruins.in/theruins2026indexnowkey7c4f9a2e.txt` returns 200. Submitted all **68 URLs** to `api.indexnow.org` → **HTTP 200** |
+| Legacy wording cleanup | Removed remaining "AI agency"-era copy in `Portfolio.tsx`, `GrowthBlocks.tsx`, `pricing.tsx`, `faq.tsx`, `blog`, `press.tsx`, service pages, `__root.tsx` keywords, `Intro` aria labels, README |
+
+### 6.2 Verification (live, 2026-12-17)
+
+- Live `200 OK` for all 6 new routes (`/nonprofit-website-development`, `/whatsapp-automation-for-real-estate-uae`, `/nextjs-website-rebuild-agency`, `/n8n-workflow-automation-agency`, `/case-studies/sweet-golden-giving`, `/case-studies/citizenshift`) with `<title>`, `FAQPage`, direct-answer paragraph present.
+- Live `sitemap.xml` = 68 URLs; all 6 new routes present in live sitemap and `llms.txt`.
+- Local pre-push verifier (`verify-wedges.mjs`): `PROBLEMS: 0`; sitemap check `bad 0`; internal links no broken links.
+- Lighthouse mobile (local prod build): nonprofit pillar **91 / 96 / 100 / 100**, Sweet Golden Giving case study **92 / 96 / 100 / 100** (Performance / Accessibility / Best Practices / SEO).
+
+### 6.3 Gemini review (senthiln386@gmail.com)
+
+Asked Gemini to review everything done; it returned 5 priorities which we treated as the execution plan:
+
+1. Minutes 0–30 — verify Bing Webmaster manually + deploy IndexNow + request GSC indexing top 10 URLs + fix "THE RUINS" GBP and sync Bing Places.
+2. Minutes 30–90 — register free profiles (Clutch Basic is **free** at `clutch.co/get-listed`, hourly $25–$49, min project $1,000+; GoodFirms, Contra, DesignRush, TechBehemoths, Sortlist, LinkedIn Company Page, Crunchbase).
+3. Minutes 90–120 — add new profile URLs to JSON-LD `sameAs`, send Clutch review link to completed clients; do **not** create duplicate doorway location pages for Canada/Australia/Singapore.
+4. Filter `OUTREACH_LISTICLES.csv` to top 15–20 targets and pitch editors; publish weekly engineering teardowns off-site (Dev.to, Hashnode, LinkedIn, Reddit).
+5. Outbound 20 prospects/week with personalized teardowns + optimize founder LinkedIn.
+
+**Status of Gemini plan:**
+
+| Priority | Status | Notes |
+| --- | --- | --- |
+| Wedge pages + case studies (code part of #3/#4) | **Done** | 4 wedge pages + 2 case studies live; `sameAs` loop still needs live profile URLs |
+| IndexNow | **Done** | 68 URLs → HTTP 200 |
+| GSC Request Indexing | **Done** | Requested for: `/nonprofit-website-development` (already queued), `/whatsapp-automation-for-real-estate-uae`, `/nextjs-website-rebuild-agency`, `/n8n-workflow-automation-agency`, `/case-studies/sweet-golden-giving`, `/case-studies/citizenshift`, `/locations/united-states` (Discovered – not indexed), `/locations/united-kingdom` (Crawled – not indexed), `/locations/uae-dubai` (Crawled – not indexed). Verified already indexed: `/`, `/website-development`, `/app-development`, `/performance-ads`, `/business-automation`. All 9 show "Indexing requested — submitted to the indexing queue". |
+| Bing Webmaster | **Done (sitemap)** | Dashboard for `theruins.in` confirmed (signed in via Google). Sitemaps tab showed "Sitemaps are not added"; added `https://theruins.in/sitemap.xml` → row **Success**, "64 Pages discovered, 0 Errors", Added 12/17/26. Existing items needing attention: 52 redirect errors, 10 crawl errors, 7 blocked by robots.txt, 7 4xx (old URLs; review in Bing → Site Explorer). |
+| Google Business Profile | **Partially done** | In Chrome profile `summapa605@gmail.com` (window "Summa (P.)") the GBP for **THERUINS** exists and is marked Verified (Google Business Profile ID `10622915570212951797`, fid `7671138792659475417`). **Primary category was blank → set to "Website designer" and saved.** The profile page also shows Reviews 5.0 (9) but Search views/Calls/Messages 0 this month, and a Google Maps search for "THERUINS Coimbatore" did not surface the listing. Remaining fields (phone, website, business description, services, areas served, hours) were not fully editable through the Search-embedded "Edit profile" UI in automation. |
+| Bing Places sync | **Blocked — Google sign-in** | `https://www.bingplaces.com/` signed in (Senthil), shows "Add a new business" / "Import from Google Business Profile" with no existing business. Clicking **Import from Google Business Profile** opened Google's "Sign in with Google — to continue to Bing Places" popup listing only `senthiln386@gmail.com`; choosing "Use another account" and typing `summapa605@gmail.com` returned **"Couldn't find your Google Account"** on the sign-in form. **Human action:** complete the Google import using the account that owns the GBP (`summapa605@gmail.com`, verified on myaccount.google.com in the Summa (P.) Chrome profile), or add the business manually at Bing Places with the same NAP. |
+| Free directory profiles | **Not done — pending manual login/CAPTCHA** | Clutch (`https://clutch.co/get-listed`) Basic tier is free per Gemini; GoodFirms registration has CAPTCHA; TechBehemoths / DesignRush returned 403; Contra needs sign-up. No accounts were created and no `sameAs` URLs added. |
+| Off-site teardowns / outreach / LinkedIn | **Not done** | Requires publishing accounts and outreach email; no messages sent. |
+
+### 6.4 Remaining human actions (second pass)
+
+1. **Google Business Profile (5–10 min):** open `https://business.google.com/locations` in the `summapa605@gmail.com` Chrome profile → THERUINS → complete **Website** (`https://theruins.in/`), **Phone** (`+91 9003863723`), **Business description** (text in `docs/google-business-profile-optimization.md` — strip the old "formerly The Ruins AI" phrasing if preferred), **Services** (4 cards), **Areas served** (Coimbatore, Erode, Gobichettipalayam + US/UK/UAE), **Opening hours**. Primary category **Website designer** is already saved. Then check why the listing does not appear in Google Maps for "THERUINS Coimbatore" (verification/suspension/address state) and re-request Google review if needed.
+2. **Bing Places (5 min):** at `https://www.bingplaces.com/` complete **Import from Google Business Profile** while signed into `summapa605@gmail.com` in the popup, or add the business manually; confirm the imported NAP.
+3. **Bing Webmaster errors (10 min):** in `https://www.bing.com/webmasters/` → `theruins.in` → review the 52 redirect errors, 10 crawl errors, 7 robots-blocked and 7 4xx URLs (mostly legacy URLs) and confirm crawler access.
+4. **Free directories (30–60 min):** create Clutch Basic (free), GoodFirms, Contra, DesignRush, TechBehemoths, Sortlist, LinkedIn Company Page and Crunchbase profiles manually; then append each live URL to `PROFILE_SAME_AS` in `src/lib/schema.ts`, rebuild and deploy. Stop and log any CAPTCHA/OTP/paid gate.
+5. **Clutch review:** send the Clutch review link to the two verified clients (Sweet Golden Giving, CitizenShift) once the Clutch profile is live.
+6. **Off-site authority:** publish the engineering teardown series (Dev.to / Hashnode / LinkedIn / Reddit) and run the 20-prospects/week teardown outreach using `OUTREACH_LISTICLES.csv` top 15–20 targets.
+7. **Re-run IndexNow after future content changes:** `node scripts/indexnow-submit.mjs --sitemap https://theruins.in/sitemap.xml` (expects HTTP 200).
+
+### 6.5 Notes on Chrome automation this pass
+
+- Chrome has two profiles: **Profile 1** (window `2492068`, `senthiln386@gmail.com`) used for Gemini, GSC, Bing WMT and IndexNow-related checks; **Default / "Summa (P.)"** window (`132476`, `summapa605@gmail.com`) used for GBP and Bing Places. The two windows are both part of pid 4180 and are toggled via `SetForegroundWindow`. Click/type helper scripts used during this pass live in the session `tmp/` folder (not committed): `click.ps1`, `keys.ps1`, `scroll.ps1`, `inspect.ps1`, `gsc-do.ps1`, `navigate.ps1`, `screen.ps1`.
+- The Search-embedded GBP "Edit profile" panel does not respond to wheel/keyboard scroll; reaching rows below the fold required Tab traversal. Hovering a row reveals its pencil edit icon at the right edge of the card.
